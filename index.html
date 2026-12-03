@@ -6335,7 +6335,7 @@
         cardMeta: "Class 11 Statistics (FSc)",
         base: "assets/statistics11/",
         chapters: [
-          { n: 1, title: "Introduction to Statistics", notes: [["Theory", "stats11-ch01-theory.pdf"], ["Shorts", "stats11-ch01-shorts.pdf"]] },
+          { n: 1, title: "Introduction to Statistics", notes: [["Theory", "stats11-ch01-theory.pdf"], ["Shorts", "stats11-ch01-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch01-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch01-exercise-solutions.pdf"]] },
           { n: 2, title: "Presentation of Data", notes: [["Theory", "stats11-ch02-theory.pdf"], ["Shorts", "stats11-ch02-shorts.pdf"]] },
           { n: 3, title: "Measures of Location", notes: [["Theory", "stats11-ch03-theory.pdf"], ["Numericals", "stats11-ch03-numericals.pdf"], ["Shorts", "stats11-ch03-shorts.pdf"]] },
           { n: 4, title: "Measures of Dispersion", notes: [["Theory", "stats11-ch04-theory.pdf"], ["Numericals", "stats11-ch04-numericals.pdf"], ["Shorts", "stats11-ch04-shorts.pdf"]] },
@@ -6367,9 +6367,9 @@
           course.chapters.forEach(function (ch) { n += ch.notes.length; });
           return n;
         }
-        function entryRow(label, sub, file, base) {
+        function entryRow(label, sub, file, base, kind) {
           var li = document.createElement("li");
-          li.className = "entry-row"; li.setAttribute("data-kind", "chapter");
+          li.className = "entry-row"; li.setAttribute("data-kind", kind || "chapter");
           var icon = document.createElement("span"); icon.className = "entry-icon"; icon.setAttribute("aria-hidden", "true"); icon.innerHTML = DOC_ICON;
           var text = document.createElement("span"); text.className = "entry-text";
           var b = document.createElement("b"); b.textContent = label;
@@ -6396,6 +6396,12 @@
           var body = document.createElement("ul"); body.className = "entry-list"; body.hidden = true;
           ch.notes.forEach(function (nt) {
             body.appendChild(entryRow(nt[0] + " — Notes", "Chapter " + ch.n + " notes PDF · " + nt[0], nt[1], course.base));
+          });
+          if (ch.examples) ch.examples.forEach(function (ex) {
+            body.appendChild(entryRow(ex[0], "Chapter " + ch.n + " worked examples PDF · Statistics 11", ex[1], course.base, "examples"));
+          });
+          if (ch.exsol) ch.exsol.forEach(function (sx) {
+            body.appendChild(entryRow(sx[0], "Chapter " + ch.n + " exercise solutions PDF · Statistics 11", sx[1], course.base, "exsol"));
           });
           var empty = document.createElement("li"); empty.className = "entry-empty"; empty.hidden = true;
           body.appendChild(empty);
