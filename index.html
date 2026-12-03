@@ -356,6 +356,9 @@
       .cover-msg.show { display: block; }
 
       .notes-btn { margin-top: 12px; font-size: .9rem; padding: 7px 13px; }
+      .notes-sol { margin: 8px 0 4px; display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+      .notes-sol-head { flex-basis: 100%; font-size: .86rem; font-weight: 700; color: var(--accent-dark, var(--accent)); }
+      .notes-sol .sol-btn { margin-top: 0; margin-left: 0; font-size: .84rem; padding: 6px 11px; }
       .level-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 34px; }
       .level-head h3 { font-size: 1.35rem; font-weight: 800; color: var(--ink); }
       .level-head .btn { margin-left: auto; }
@@ -515,7 +518,7 @@
          thin lines. flex:none keeps each page at its full rendered height
          and the box scrolls, as intended. */
       .pdf-viewer > * { flex-shrink: 0; }
-      .pdf-viewer canvas { flex: none; width: 100%; max-width: 100%; height: auto; background: #fff; border-radius: 3px; box-shadow: 0 2px 10px rgba(0,0,0,.35); }
+      .pdf-viewer canvas { flex: none; display: block; width: 100%; max-width: 100%; height: auto; background: #fff; border-radius: 3px; box-shadow: 0 2px 10px rgba(0,0,0,.35); }
       .pdf-viewer-status { color: #e8eaed; font-size: .92rem; margin: 6px 0; text-align: center; }
       .pdf-panel pre { display: none; width: 100%; max-height: 52vh; overflow: auto; border: 1px solid var(--line); border-radius: 10px; padding: 14px; font-size: .85rem; white-space: pre-wrap; margin: 0; background: var(--bg-soft); color: var(--ink); }
       .pdf-panel-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
@@ -554,7 +557,6 @@
           <a href="#solver">Solver</a>
           <a href="#all-maths">All Maths</a>
           <a href="#books">Files</a>
-          <a href="#smart-syllabus">Smart Syllabus</a>
           <a href="#mcq-book">MCQ Book</a>
           <a href="#lessons">Lessons</a>
           <a href="#quiz">Quiz</a>
@@ -711,11 +713,6 @@
             <a class="dash-card" href="#ugc-net">
               <span class="dash-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/><path d="M22 9v5"/></svg></span>
               <span class="dash-text"><b>UGC NET</b><small>Paper-I — 27 solved papers, about 6,000 MCQs</small></span>
-              <span class="dash-arrow" aria-hidden="true">›</span>
-            </a>
-            <a class="dash-card" href="#smart-syllabus">
-              <span class="dash-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></span>
-              <span class="dash-text"><b>Smart Syllabus</b><small>PECTAA Grade 12 ALP scope, pairing scheme &amp; model paper</small></span>
               <span class="dash-arrow" aria-hidden="true">›</span>
             </a>
             <a class="dash-card" href="#statistics">
@@ -1103,89 +1100,6 @@
           </div>
         </section>
 
-        <section class="block" id="smart-syllabus" aria-labelledby="smart-heading">
-          <div class="sec-head">
-            <h2 id="smart-heading">PECTAA Smart Syllabus 2026-27 — Mathematics Grade 12 (ALP)</h2>
-            <p><b>Smart Syllabus (ALP) · Mathematics · Grade 12 · Academic Session 2026-27 · BISE Exam 2027.</b> This is the reduced syllabus for the 2027 BISE exam: prepare only the ALP scope of the 11 units below. Content, examples and exercise questions listed as <b>excluded</b> for a unit in the ALP are out of the exam — do not spend preparation time on excluded material. Full Grade 12 lessons for these units are in the <a href="#all-maths">All Maths library</a> and the <a href="#fsc-part2-complete">FSc Part 2 lesson</a> above.</p>
-            <p style="margin-top:12px;"><button class="btn primary" type="button" data-notes="smart-syllabus-12">Download Smart Syllabus notes (PDF)</button></p>
-          </div>
-
-          <div class="level-head"><h3>The 11 Units — ALP scope &amp; excluded content</h3></div>
-          <div class="lib-grid">
-            <div class="lib-card"><span class="lib-tag">Unit 1</span><h3>Graphical Representation of Functions</h3><p><b>Prepare:</b> graphs of common functions (polynomial, rational, modulus, square-root, exponential and logarithmic), domain &amp; range from a graph, intercepts, symmetry and asymptotes.</p><div class="excl"><b>Excluded in ALP — do not prepare:</b><ul><li>Example 3 (p. 3)</li><li>Ex 1.1 — Q1(v), Q2</li><li>Exponential Function Strictly Increasing / Decreasing (1.4) (p. 7)</li><li>Horizontal Asymptote of Exponential Function (p. 8), Examples 6 &amp; 7</li><li>1.5.2 Graphs of Hyperbolic Functions (pp. 10–12)</li><li>Ex 1.2 — Q1, 2, 3, 4, 6</li><li>1.6.1 Graphical behavior of logarithmic functions</li><li>Ex 1.3 — Q1, 3, 5, 7, 8, 9</li><li>Example 20 (pp. 27–28)</li><li>Ex 1.4 — Q1(iii, v), Q2(v, vi)</li><li>1.11 Applications — Examples 21–27 (pp. 28–32)</li><li>Ex 1.5 — Q4, 7, 8, 11, 12</li></ul></div><span class="fx">y = 1/(x − 2): vertical asymptote x = 2, domain x ≠ 2</span><div class="result"><b>Key result</b>Domain of √(4 − x²) is [−2, 2], because 4 − x² ≥ 0.</div><button class="btn notes-btn" type="button" data-unit-solutions="1">Open worked solutions</button></div>
-            <div class="lib-card"><span class="lib-tag">Unit 2</span><h3>Further Differentiation</h3><p><b>Prepare:</b> chain, product and quotient rules in depth, implicit differentiation, parametric differentiation, higher derivatives, derivatives of inverse trigonometric and exponential/logarithmic functions, maxima &amp; minima.</p><div class="excl"><b>Excluded in ALP — do not prepare:</b><ul><li>Ex 2.3 — Q2, 6</li><li>Ex 2.4 — Q1(iv), Q2(iv, v), Q3, 5</li><li>Ex 2.5 — Q2(b), Q3(ii), Q4(i)</li><li>Ex 2.6 — Q2(ii), Q3(i, iii), Q5</li><li>Ex 2.7 — Q1, 4, 5, 7</li></ul></div><span class="fx">d/dx e<sup>3x</sup> = 3e<sup>3x</sup> &nbsp;·&nbsp; d/dx ln(5x) = 1/x</span><div class="result"><b>Key result</b>d/dx sin⁻¹x = 1/√(1 − x²).</div><button class="btn notes-btn" type="button" data-unit-solutions="2">Open worked solutions</button></div>
-            <div class="lib-card"><span class="lib-tag">Unit 3</span><h3>Integration</h3><p><b>Prepare:</b> standard integrals, substitution, integration by parts, definite integrals and areas under curves.</p><div class="excl"><b>Excluded in ALP — do not prepare:</b><ul><li>Examples 11, 12</li><li>Ex 3.1 — Q3(viii, ix, x, xii)</li><li>Ex 3.2 — Q1(iii, v, viii), Q2(v, ix, xi, xiii, xiv)</li><li>Examples 35, 38, 39 (Integration by Parts)</li><li>Ex 3.3 — Q11, 15, 16, 20, 23</li><li>Ex 3.4 — Q4, 5, 6, 9, 12, 13, 14, 15</li><li>Examples 49–56 (Definite Integral)</li><li>Ex 3.5 — Q1(vi, vii, ix), Q3, Q6(iii), Q7, 10, 12, 14, Q15(i, iv), Q16(iv)</li><li>Ex 3.6 — Q2, Q3(iii, iv), Q11, 12, 13, 14, 15</li><li>Ex 3.7 — Q1, 2, 7, 10, 11, 12</li></ul></div><span class="fx">∫₀¹ 3x² dx = [x³]₀¹ = 1</span><div class="result"><b>Key result</b>∫ x·eˣ dx = eˣ(x − 1) + C (by parts).</div><button class="btn notes-btn" type="button" data-unit-solutions="3">Open worked solutions</button></div>
-            <div class="lib-card"><span class="lib-tag">Unit 4</span><h3>Differential Equations</h3><p><b>Prepare:</b> order and degree, forming a differential equation, solving by separation of variables, and growth/decay models.</p><div class="excl"><b>Excluded in ALP — do not prepare:</b><ul><li>Ex 4.1 — Q1(v), Q2, 3, 4, 5, 6</li><li>4.5 Applications — Examples 8–12 (pp. 138–142)</li><li>Ex 4.3 — Q5, 6, 7, 8, 9, 10</li></ul></div><span class="fx">dy/dx = 2y ⇒ ∫ dy/y = ∫ 2 dx ⇒ y = A·e<sup>2x</sup></span><div class="result"><b>Key result</b>Order = highest derivative present; d²y/dx² + y = 0 has order 2.</div><button class="btn notes-btn" type="button" data-unit-solutions="4">Open worked solutions</button></div>
-            <div class="lib-card"><span class="lib-tag">Unit 5</span><h3>Analytical Geometry</h3><p><b>Prepare:</b> straight line (slope, equations, angle between lines, distance of a point from a line), and tangents/normals in coordinate form.</p><div class="excl"><b>Excluded in ALP — do not prepare:</b><ul><li>Ex 5.1 — Q4, 5, Q7(vi), Q8, 11</li><li>Ex 5.2 — Q6, 7, 9</li><li>Ex 5.3 — Q11, 12</li></ul></div><span class="fx">Distance from (0, 0) to 3x + 4y − 10 = 0 is 2</span><div class="result"><b>Key result</b>Perpendicular lines: m₁ × m₂ = −1.</div><button class="btn notes-btn" type="button" data-unit-solutions="5">Open worked solutions</button></div>
-            <div class="lib-card"><span class="lib-tag">Unit 6</span><h3>Conics</h3><p><b>Prepare:</b> circle, parabola, ellipse and hyperbola — standard equations, focus, directrix, eccentricity, tangents and normals.</p><div class="excl"><b>Excluded in ALP — do not prepare:</b><ul><li>Examples 8, 9 (Circle)</li><li>Ex 6.1 — Q4, 8, 10, 12</li><li>Example 14 (Tangent and Normal)</li><li>Ex 6.2 — Q5, 6</li><li>Ex 6.3 — Q5, 6, 7</li><li>Ex 6.4 — Q5, 6, 7, 11, 12, 13</li><li>Ex 6.5 — Q3, 6, 9, 11, 12, 14, 18, 19, 20</li><li>Ex 6.6 — Q6–11</li></ul></div><span class="fx">Parabola y² = 4ax: focus (a, 0) · Ellipse: e = c/a &lt; 1</span><div class="result"><b>Key result</b>x²/25 + y²/9 = 1 has e = 4/5, foci (±4, 0).</div><button class="btn notes-btn" type="button" data-unit-solutions="6">Open worked solutions</button></div>
-            <div class="lib-card"><span class="lib-tag">Unit 7</span><h3>Kinematics</h3><p><b>Prepare:</b> displacement s, velocity v = ds/dt, acceleration a = dv/dt = d²s/dt², motion with constant and variable acceleration, velocity/displacement from integration.</p><div class="excl"><b>Excluded in ALP — do not prepare:</b><ul><li>Exercise 7 — Q1–5</li></ul></div><span class="fx">s = t² ⇒ v = 2t, so v = 6 at t = 3</span><div class="result"><b>Key result</b>v = 3t² ⇒ a = 6t, so a = 12 at t = 2.</div><button class="btn notes-btn" type="button" data-unit-solutions="7">Open worked solutions</button></div>
-            <div class="lib-card"><span class="lib-tag">Unit 8</span><h3>Numerical Solutions of Nonlinear Equations</h3><p><b>Prepare:</b> locating a root from a sign change, the bisection idea, and the Newton–Raphson iteration.</p><div class="excl"><b>Excluded in ALP — do not prepare:</b><ul><li>Ex 8.2 — Q1(i, iii), Q2(ii, iii), Q3(iv, v)</li><li>Ex 8.3 — Q1, 2, 7, 8</li><li>Ex 8.4 — complete</li></ul></div><span class="fx">Newton–Raphson: xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)</span><div class="result"><b>Key result</b>For x² − 2 = 0 from x₀ = 1.5: x₁ = 1.5 − 0.25/3 ≈ 1.417 (√2 ≈ 1.414).</div><button class="btn notes-btn" type="button" data-unit-solutions="8">Open worked solutions</button></div>
-            <div class="lib-card"><span class="lib-tag">Unit 9</span><h3>Inverse Trigonometric Functions &amp; Their Graphs</h3><p><b>Prepare:</b> definitions, domains, principal-value ranges and graphs of sin⁻¹, cos⁻¹ and tan⁻¹, and their derivatives.</p><div class="excl"><b>Excluded in ALP — do not prepare:</b><ul><li>Graphs of Inverse Trigonometric Functions (Figures 9.1–9.15), Section 9.1 (pp. 259–269)</li><li>Ex 9.2 — Q11, 12, 13, 17, 18, 20, 21</li></ul></div><span class="fx">sin⁻¹x: domain [−1, 1], range [−π/2, π/2]</span><div class="result"><b>Key result</b>sin⁻¹(1/2) = π/6 (30°).</div><button class="btn notes-btn" type="button" data-unit-solutions="9">Open worked solutions</button></div>
-            <div class="lib-card"><span class="lib-tag">Unit 10</span><h3>Solution of Trigonometric Equations</h3><p><b>Prepare:</b> solving sin, cos and tan equations in a given interval, and general solutions.</p><div class="excl"><b>Excluded in ALP — do not prepare:</b><ul><li>Ex 10.1 — Q14, 19–24</li><li>Ex 10.2 — Q1–5</li></ul></div><span class="fx">sin x = sin α ⇒ x = nπ + (−1)ⁿα</span><div class="result"><b>Key result</b>sin x = 1/2 in [0, 2π): x = π/6 or 5π/6.</div><button class="btn notes-btn" type="button" data-unit-solutions="10">Open worked solutions</button></div>
-            <div class="lib-card"><span class="lib-tag">Unit 11</span><h3>Vector Valued Functions &amp; Their Derivatives</h3><p><b>Prepare:</b> r(t) in 2D and 3D, domain &amp; range, and differentiating r(t) component by component — the full Exercise 11.1 lesson is on MathsGuru.</p><div class="excl"><b>Excluded in ALP — do not prepare:</b><ul><li>Exercise 11.3 — complete</li></ul></div><span class="fx">r(t) = cos t î + sin t ĵ ⇒ r′(t) = −sin t î + cos t ĵ, |r′(t)| = 1</span><div class="result"><b>Key result</b><a href="#exercise-11-1">Exercise 11.1 Q1–Q7 solutions →</a></div><button class="btn notes-btn" type="button" data-unit-solutions="11">Open worked solutions</button></div>
-          </div>
-
-          <article class="lesson" aria-labelledby="pairing-heading">
-            <span class="lesson-tag">PECTAA Smart Syllabus 2026-27 · Pairing Scheme / Paper Pattern</span>
-            <h3 id="pairing-heading">Pairing Scheme &amp; Paper Pattern — BISE Exam 2027, Grade 12 Maths</h3>
-            <p class="lesson-sub">Total <b>100 marks</b> · Time <b>3 hours</b>.</p>
-            <table class="mini-table">
-              <tr><th>Section</th><th>Pattern</th><th>Marks</th></tr>
-              <tr><td><b>Objective</b></td><td><b>20 MCQs</b> — one from the Smart Syllabus scope, 1 mark each</td><td>20</td></tr>
-              <tr><td><b>Part-I — Short Questions</b></td><td><b>Q2, Q3 and Q4</b> — short questions from across the 11 units; attempt the number required as printed on the paper</td><td>50</td></tr>
-              <tr><td><b>Part-II — Long Questions</b></td><td><b>Q5, Q6, Q7, Q8 and Q9</b> — attempt <b>any THREE</b>. Each question has two parts, <b>(a) 5 marks + (b) 5 marks</b></td><td>3 × 10 = 30</td></tr>
-              <tr><td><b>Total</b></td><td>Objective 20 + Part-I 50 + Part-II 30</td><td><b>100</b></td></tr>
-            </table>
-            <div class="result" style="background:var(--green-soft);border-radius:10px;padding:11px 15px;margin:9px 0;"><b style="display:block;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;color:var(--accent-dark);">Exam strategy</b>Long questions carry 10 marks each and only three of Q5–Q9 are needed — prepare at least four long-question units well, and never spend time on ALP-excluded examples or questions.</div>
-          </article>
-
-          <article class="lesson" aria-labelledby="modelpaper-heading">
-            <span class="lesson-tag">PECTAA Smart Syllabus 2026-27 · Model Paper Practice</span>
-            <h3 id="modelpaper-heading">Model Paper — Practice Questions with Answers</h3>
-            <p class="lesson-sub">Practice in the exact model-paper pattern: <b>20 MCQs</b>, then <b>Part-I short questions (Q2–Q4)</b>, then <b>Part-II long questions (Q5–Q9, attempt any three, each 5 + 5)</b>. Open each answer to check yourself.</p>
-            <p style="margin-top:14px;"><button class="btn" type="button" data-notes="smart-syllabus-12">Download Smart Syllabus notes (PDF)</button></p>
-
-            <div class="qa"><h4>Objective — 20 MCQs (1 mark each)</h4>
-              <p>1. Domain of √(4 − x²) is: A) R &nbsp;B) [−2, 2] &nbsp;C) (0, ∞) &nbsp;D) x ≠ 2</p>
-              <p>2. y = 1/(x − 2) is undefined at: A) 0 &nbsp;B) 1 &nbsp;C) 2 &nbsp;D) −2</p>
-              <p>3. d/dx e<sup>3x</sup> = A) e<sup>3x</sup> &nbsp;B) 3e<sup>3x</sup> &nbsp;C) 3e<sup>x</sup> &nbsp;D) e<sup>3</sup></p>
-              <p>4. d/dx ln(5x) = A) 5/x &nbsp;B) 1/(5x) &nbsp;C) 1/x &nbsp;D) ln 5</p>
-              <p>5. d/dx sin⁻¹x = A) 1/√(1 − x²) &nbsp;B) −1/√(1 − x²) &nbsp;C) cos⁻¹x &nbsp;D) 1/(1 + x²)</p>
-              <p>6. ∫ cos x dx = A) −sin x + C &nbsp;B) sin x + C &nbsp;C) tan x + C &nbsp;D) −cos x + C</p>
-              <p>7. ∫₀¹ 3x² dx = A) 0 &nbsp;B) 1 &nbsp;C) 3 &nbsp;D) 9</p>
-              <p>8. The general solution of dy/dx = 2y is: A) y = 2x + C &nbsp;B) y = A·e<sup>2x</sup> &nbsp;C) y = e<sup>x</sup> &nbsp;D) y = Ax²</p>
-              <p>9. The order of d²y/dx² + y = 0 is: A) 0 &nbsp;B) 1 &nbsp;C) 2 &nbsp;D) 3</p>
-              <p>10. Slope of the line through (0, 0) and (2, 6) is: A) 1/3 &nbsp;B) 2 &nbsp;C) 3 &nbsp;D) 6</p>
-              <p>11. Distance from (0, 0) to 3x + 4y − 10 = 0 is: A) 1 &nbsp;B) 2 &nbsp;C) 5 &nbsp;D) 10</p>
-              <p>12. Eccentricity of x²/25 + y²/9 = 1 is: A) 3/5 &nbsp;B) 4/5 &nbsp;C) 5/4 &nbsp;D) 1</p>
-              <p>13. Focus of the parabola y² = 4ax is: A) (0, a) &nbsp;B) (−a, 0) &nbsp;C) (a, 0) &nbsp;D) (0, 0)</p>
-              <p>14. If s = t², velocity at t = 3 is: A) 3 &nbsp;B) 6 &nbsp;C) 9 &nbsp;D) 2</p>
-              <p>15. If v = 3t², acceleration at t = 2 is: A) 6 &nbsp;B) 12 &nbsp;C) 24 &nbsp;D) 3</p>
-              <p>16. Newton–Raphson iteration is: A) xₙ₊₁ = xₙ + f/f′ &nbsp;B) xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ) &nbsp;C) xₙ₊₁ = f(xₙ) &nbsp;D) xₙ₊₁ = (a + b)/2 always</p>
-              <p>17. Bisection can start when, on [a, b]: A) f(a) = f(b) &nbsp;B) f(a) and f(b) have opposite signs &nbsp;C) f′(a) = 0 &nbsp;D) a = b</p>
-              <p>18. sin⁻¹(1/2) = A) π/3 &nbsp;B) π/4 &nbsp;C) π/6 &nbsp;D) π/2</p>
-              <p>19. sin x = 1/2 in [0, 2π) gives: A) π/6 only &nbsp;B) π/6, 5π/6 &nbsp;C) π/3, 2π/3 &nbsp;D) π/2</p>
-              <p>20. If r(t) = cos t î + sin t ĵ, then r′(t) = A) sin t î + cos t ĵ &nbsp;B) −sin t î + cos t ĵ &nbsp;C) −cos t î − sin t ĵ &nbsp;D) cos t î − sin t ĵ</p>
-              <details class="faq-item" style="margin-top:10px;"><summary>Show MCQ answer key</summary><p><b>1-B, 2-C, 3-B, 4-C, 5-A, 6-B, 7-B, 8-B, 9-C, 10-C, 11-B, 12-B, 13-C, 14-B, 15-B, 16-B, 17-B, 18-C, 19-B, 20-B.</b> Workings: Q4 — ln(5x) = ln 5 + ln x, derivative 1/x. Q7 — [x³]₀¹ = 1. Q11 — |−10|/√(9+16) = 2. Q12 — c = √(25−9) = 4, e = 4/5. Q14 — v = ds/dt = 2t = 6. Q15 — a = dv/dt = 6t = 12.</p></details>
-            </div>
-
-            <div class="qa"><h4>Part-I — Short Questions (Q2, Q3, Q4 pattern)</h4>
-              <p><b>Q2 (Units 1–4):</b> (i) State the domain and range of y = √x. (ii) Differentiate (2x + 1)⁵. (iii) Evaluate ∫ (3x² + 2x) dx. (iv) Write the order and degree of (d²y/dx²) + 5(dy/dx) = x.</p>
-              <p><b>Q3 (Units 5–8):</b> (i) Find the equation of the line through (1, 2) with slope 2. (ii) For x²/25 + y²/9 = 1, write a, b, c and e. (iii) If s = t³, find v and a at t = 1. (iv) Write the Newton–Raphson formula and one condition for bisection.</p>
-              <p><b>Q4 (Units 9–11):</b> (i) State the domain and range of sin⁻¹x. (ii) Solve sin x = 1/2 in [0°, 360°). (iii) For r(t) = √t î + ln t ĵ, state the domain. (iv) Differentiate r(t) = (t² + 1) î + √t ĵ.</p>
-              <details class="faq-item" style="margin-top:10px;"><summary>Show short-question answers</summary><p><b>Q2:</b> (i) Domain [0, ∞), range [0, ∞). (ii) 10(2x + 1)⁴ (chain rule). (iii) x³ + x² + C. (iv) Order 2, degree 1. <b>Q3:</b> (i) y − 2 = 2(x − 1), i.e. y = 2x. (ii) a = 5, b = 3, c = 4, e = 4/5. (iii) v = 3t² = 3, a = 6t = 6 at t = 1. (iv) xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ); bisection needs f(a)·f(b) &lt; 0. <b>Q4:</b> (i) Domain [−1, 1], range [−π/2, π/2]. (ii) x = 30° or 150°. (iii) (0, ∞) — √t needs t ≥ 0 and ln t needs t &gt; 0. (iv) r′(t) = 2t î + (1/(2√t)) ĵ.</p></details>
-            </div>
-
-            <div class="qa"><h4>Part-II — Long Questions (Q5–Q9 · attempt any THREE · each 5 + 5 marks)</h4>
-              <p><b>Q5.</b> (a) Differentiate y = x·eˣ and y = sin(x²). &nbsp;(b) Evaluate ∫ x·eˣ dx by parts and verify by differentiation.</p>
-              <p><b>Q6.</b> (a) Solve dy/dx = 2y with y = 3 when x = 0. &nbsp;(b) Find the area under y = x² from x = 0 to x = 2.</p>
-              <p><b>Q7.</b> (a) Find the distance of (0, 0) from the line 3x + 4y − 10 = 0 and the equation of the line through (1, 2), (3, 6). &nbsp;(b) For the ellipse x²/25 + y²/9 = 1, find the foci and eccentricity.</p>
-              <p><b>Q8.</b> (a) A particle has s = t³ − 3t. Find when its velocity is zero and its acceleration then. &nbsp;(b) Use one Newton–Raphson iteration from x₀ = 1.5 to approximate √2.</p>
-              <p><b>Q9.</b> (a) Solve sin x = 1/2 and cos x = √3/2 in [0, 2π). &nbsp;(b) For r(t) = cos t î + sin t ĵ, find r′(t), |r′(t)| and the curve traced.</p>
-              <details class="faq-item" style="margin-top:10px;"><summary>Show long-question answers &amp; key steps</summary><p><b>Q5:</b> (a) d/dx (x·eˣ) = eˣ(1 + x); d/dx sin(x²) = 2x·cos(x²). (b) eˣ(x − 1) + C; differentiating gives eˣ(x − 1) + eˣ = x·eˣ ✓. <b>Q6:</b> (a) y = A·e<sup>2x</sup>, and y(0) = 3 gives A = 3, so y = 3e<sup>2x</sup>. (b) [x³/3]₀² = 8/3. <b>Q7:</b> (a) Distance = 2; slope = 2, line y = 2x. (b) c = 4, foci (±4, 0), e = 4/5. <b>Q8:</b> (a) v = 3t² − 3 = 0 at t = 1 (t ≥ 0); a = 6t = 6 at t = 1. (b) x₁ = 1.5 − 0.25/3 ≈ 1.417. <b>Q9:</b> (a) sin: π/6, 5π/6; cos: π/6, 11π/6. (b) r′(t) = −sin t î + cos t ĵ, |r′(t)| = 1, and x² + y² = 1 — the unit circle.</p></details>
-            </div>
-          </article>
-        </section>
 
         
         <section class="block" id="mcq-book" aria-labelledby="mcqbook-heading">
@@ -1228,14 +1142,16 @@
 
 <section class="block" id="books" aria-labelledby="books-heading">
           <div class="sec-head">
-            <h2 id="books-heading">📁 Files — PECTAA Maths Books, Chapters &amp; Exercises</h2>
-            <p>The Punjab (PECTAA / Punjab Textbook Board) maths books, class by class. For the Class 9 and Class 10 books, MathsGuru's own chapter notes — key ideas, formulas and a solved example for each chapter — are downloadable as PDF for every chapter, and as one combined PDF for each whole book; the complete Class 10 PECTAA textbook (248 pages) is also here in full. In the <b>Maths</b> area below, the Math 11 and Math 12 books are given chapter by chapter: read a whole chapter as one PDF, or open any single exercise as its own PDF.</p>
+            <h2 id="books-heading">📁 Files — PECTAA Maths Books, Chapters, Exercises &amp; Solutions</h2>
+            <p>The Punjab (PECTAA / Punjab Textbook Board) maths books, arranged class by class — <b>Math 9, Math 10, Math 11 and Math 12</b>. Start with <b>My Courses</b>: open a course and every chapter keeps its chapter PDF, exercise PDFs, worked-solution PDFs and video lectures together in one place. Below the courses are the <b>Class 9 and Class 10 chapter notes</b>: MathsGuru's own notes — key ideas, formulas and a must-know result for each chapter — with the worked solutions for the chapter's topic attached underneath, plus the complete Class 10 PECTAA textbook (248 pages) in full.</p>
           </div>
-          <div id="bookList"></div>
-          <h3 style="font-size:1.45rem;font-weight:800;margin:38px 0 0;color:var(--accent);">My Courses — Maths</h3>
-          <p style="color:var(--ink-soft);margin:8px 0 0;">Your four maths courses, book by book. Open a course, then pick a chapter to read the whole chapter as one PDF, open a single exercise, or read its worked solutions &mdash; each file is its own PDF.</p>
+          <h3 style="font-size:1.45rem;font-weight:800;margin:6px 0 0;color:var(--accent);">My Courses — Maths (Classes 9–12)</h3>
+          <p style="color:var(--ink-soft);margin:8px 0 0;">Your four maths courses, book by book, in class order. Open a course, pick a chapter, then use its tabs: <b>Chapters</b> for the whole-chapter PDF, <b>Exercises</b> for single exercises, <b>Solutions</b> for the worked solutions, and <b>Lectures</b> for the video lectures.</p>
           <div id="fileBookList"></div>
-          <p style="color:var(--ink-soft);margin:18px 0 0;"><b>Note:</b> every chapter and exercise PDF opens in a new tab. If a PDF shows blank inside WhatsApp, open this page in Chrome (&#8943; menu &rarr; &ldquo;Open in browser&rdquo;) and tap the link there.</p>
+          <h3 style="font-size:1.45rem;font-weight:800;margin:38px 0 0;color:var(--accent);">Chapter Notes — Class 9 &amp; 10</h3>
+          <p style="color:var(--ink-soft);margin:8px 0 0;">Chapter-by-chapter notes for the Matric Class 9 and Class 10 books. Download the notes for any single chapter or the whole book in one PDF — and open the worked solutions attached under a chapter to practise from them.</p>
+          <div id="bookList"></div>
+          <p style="color:var(--ink-soft);margin:18px 0 0;"><b>Note:</b> every PDF opens in the reader on this page — nothing opens in a new tab. Inside the reader, use <b>Download PDF</b> to save the file to your phone.</p>
         </section>
 
         <section class="block" id="quiz" aria-labelledby="quiz-heading">
@@ -1817,7 +1733,6 @@
           <a href="#solver">Question Solver</a>
           <a href="#all-maths">All Maths by Level</a>
           <a href="#books">PECTAA Books</a>
-          <a href="#smart-syllabus">Smart Syllabus 2026-27 — Grade 12</a>
           <a href="#exercise-11-1">Exercise 11.1 Solutions</a>
           <a href="#linear-algebra">Linear Algebra</a>
           <a href="#group-theory">Group Theory</a>
@@ -5740,7 +5655,6 @@
         "fsc-analytic": { t: "FSc Part 2 Ch 4 - Analytic Geometry: Straight Line", lines: ["Slope m = (y2 - y1)/(x2 - x1). Line: y = mx + c; point-slope: y - y1 = m(x - x1); two-point form uses the slope from both points.", "Parallel: m1 = m2. Perpendicular: m1 x m2 = -1. Angle between lines: tan = |(m1 - m2)/(1 + m1 m2)|.", "Distance from (x1, y1) to ax + by + c = 0: |a x1 + b y1 + c| / sqrt(a^2 + b^2). Example: (0,0) to 3x + 4y - 10 = 0 gives 10/5 = 2.", "Example: line through (1, 2) and (3, 6) has m = 2, equation y = 2x.", "Midpoint = ((x1+x2)/2, (y1+y2)/2)."] },
         "fsc-linearprog": { t: "FSc Part 2 Ch 5 - Linear Inequalities and Linear Programming", lines: ["Graph each inequality: solid line for <= or >=, dashed for < or >. Shade the correct half-plane (test (0,0) when it is not on the line).", "The feasible region is the overlap of all half-planes, including x >= 0, y >= 0 when stated.", "Corner-point method: a linear objective Z = ax + by over a polygonal feasible region is optimum at a corner. List corners, evaluate Z at each.", "Worked example: maximise Z = 3x + 2y with x + y <= 4, 2x + y <= 5, x, y >= 0. Corners (0,0)=0, (0,4)=8, (1,3)=9, (2.5,0)=7.5. Maximum 9 at (1, 3).", "Minimise example: C = 2x + 3y with x + y >= 4, x, y >= 0: corners (4,0)=8, (0,4)=12, so minimum 8 at (4, 0). Unbounded regions may have no maximum."] },
         "fsc-vectors": { t: "FSc Part 2 Ch 7 - Vectors", lines: ["Vector a = (a1, a2, a3). Magnitude |a| = sqrt(a1^2 + a2^2 + a3^2). Unit vector = a / |a|.", "Dot product: a.b = a1 b1 + a2 b2 + a3 b3 = |a||b| cos(theta). a.b = 0 exactly when a and b are perpendicular (non-zero vectors).", "Cross product: |a x b| = |a||b| sin(theta), direction perpendicular to both a and b; area of parallelogram = |a x b|.", "Examples: (1,2,3).(4,-1,2) = 4 - 2 + 6 = 8. |(3,4)| = 5, unit vector (3/5, 4/5).", "Vector-valued functions r(t) are covered in the Exercise 11.1 lesson on MathsGuru."] },
-        "smart-syllabus-12": { t: "PECTAA Smart Syllabus (ALP) - Mathematics Grade 12, Session 2026-27, BISE Exam 2027", lines: ["11 UNITS: 1 Graphical Representation of Functions; 2 Further Differentiation; 3 Integration; 4 Differential Equations; 5 Analytical Geometry; 6 Conics; 7 Kinematics; 8 Numerical Solutions of Nonlinear Equations; 9 Inverse Trigonometric Functions and Their Graphs; 10 Solution of Trigonometric Equations; 11 Vector Valued Functions and Their Derivatives.", "PAPER PATTERN / PAIRING SCHEME: Total 100 marks, time 3 hours.", "Objective: 20 MCQs x 1 mark = 20 marks.", "Part-I (Short Questions): Q2, Q3 and Q4 - short questions, attempt the required number from each as printed on the paper.", "Part-II (Long Questions): Q5 to Q9 - attempt any THREE. Each long question has two parts (a) and (b), 5 + 5 = 10 marks per question, so Part-II = 30 marks from the attempted questions within the 100-mark scheme as printed on the BISE model paper.", "EXCLUDED CONTENT - DO NOT PREPARE (exact ALP lists):", "Unit 1 Graphical Representation of Functions: Example 3 p3; Ex 1.1 Q1(v), Q2; Exponential Function Strictly Increasing/Decreasing (1.4) p7; Horizontal Asymptote of Exponential Function p8, Examples 6 & 7; 1.5.2 Graphs of Hyperbolic Functions p10-12; Ex 1.2 Q1,2,3,4,6; 1.6.1 Graphical behavior of logarithmic functions; Ex 1.3 Q1,3,5,7,8,9; Example 20 p27-28; Ex 1.4 Q1(iii,v), Q2(v,vi); 1.11 Applications Examples 21-27 p28-32; Ex 1.5 Q4,7,8,11,12.", "Unit 2 Further Differentiation: Ex 2.3 Q2,6; Ex 2.4 Q1(iv), Q2(iv,v), Q3,5; Ex 2.5 Q2(b), Q3(ii), Q4(i); Ex 2.6 Q2(ii), Q3(i,iii), Q5; Ex 2.7 Q1,4,5,7.", "Unit 3 Integration: Examples 11,12; Ex 3.1 Q3(viii,ix,x,xii); Ex 3.2 Q1(iii,v,viii), Q2(v,ix,xi,xiii,xiv); Examples 35,38,39 (Integration by Parts); Ex 3.3 Q11,15,16,20,23; Ex 3.4 Q4,5,6,9,12,13,14,15; Examples 49-56 (Definite Integral); Ex 3.5 Q1(vi,vii,ix), Q3, Q6(iii), Q7,10,12,14, Q15(i,iv), Q16(iv); Ex 3.6 Q2, Q3(iii,iv), Q11,12,13,14,15; Ex 3.7 Q1,2,7,10,11,12.", "Unit 4 Differential Equations: Ex 4.1 Q1(v), Q2,3,4,5,6; 4.5 Applications Examples 8-12 p138-142; Ex 4.3 Q5,6,7,8,9,10.", "Unit 5 Analytical Geometry: Ex 5.1 Q4,5, Q7(vi), Q8,11; Ex 5.2 Q6,7,9; Ex 5.3 Q11,12.", "Unit 6 Conics: Examples 8,9 (Circle); Ex 6.1 Q4,8,10,12; Example 14 (Tangent and Normal); Ex 6.2 Q5,6; Ex 6.3 Q5,6,7; Ex 6.4 Q5,6,7,11,12,13; Ex 6.5 Q3,6,9,11,12,14,18,19,20; Ex 6.6 Q6-11.", "Unit 7 Kinematics: Exercise 7 Q1-5.", "Unit 8 Numerical Solutions of Nonlinear Equations: Ex 8.2 Q1(i,iii), Q2(ii,iii), Q3(iv,v); Ex 8.3 Q1,2,7,8; Ex 8.4 complete.", "Unit 9 Inverse Trigonometric Functions: Graphs of Inverse Trigonometric Functions (Figures 9.1-9.15), Section 9.1 p259-269; Ex 9.2 Q11,12,13,17,18,20,21.", "Unit 10 Solution of Trigonometric Equations: Ex 10.1 Q14,19-24; Ex 10.2 Q1-5.", "Unit 11 Vector Valued Functions: Exercise 11.3 complete.", "Use the model paper practice in the Smart Syllabus section on MathsGuru: 20 MCQs, Part-I short questions and Part-II long questions with answers where given."] },
         "alevel-pure": { t: "A-Level - Differentiation, Integration and Series", lines: ["Product rule: (uv)' = u'v + uv'. Quotient rule: (u/v)' = (u'v - uv')/v^2.", "Chain rule: d/dx sin(x^2) = 2x cos(x^2).", "Integration by parts: integral u dv = uv - integral v du. Example: integral x e^x dx = e^x (x - 1) + C.", "Binomial series: (1 + x)^-1 = 1 - x + x^2 - x^3 + ... valid for |x| < 1.", "GP sum to infinity: S = a/(1 - r) for |r| < 1. Example: 8 + 4 + 2 + ... = 16.", "Partial fractions and substitution are the two workhorse integration techniques."] },
         "alevel-complex": { t: "A-Level - Complex Numbers", lines: ["z = a + bi where i^2 = -1. Real part a, imaginary part b.", "Conjugate: z* = a - bi. z x z* = a^2 + b^2 = |z|^2.", "Modulus: |z| = sqrt(a^2 + b^2). Example: |3 + 4i| = 5.", "Argument: the angle of z in the Argand diagram, usually in (-pi, pi]. Example: arg(1 + i) = pi/4.", "Example: (2 + i)(2 - i) = 4 - i^2 = 5.", "Modulus-argument form: z = r (cos t + i sin t) where r = |z| and t = arg z."] },
         "alevel-de": { t: "A-Level - Differential Equations", lines: ["A differential equation contains derivatives. Order = highest derivative present.", "Separation of variables: get all y terms with dy, all x terms with dx, then integrate.", "Example: dy/dx = 2y -> integral dy/y = integral 2 dx -> ln|y| = 2x + c -> y = A e^(2x).", "Check: dy/dx of A e^(2x) is 2A e^(2x) = 2y. Correct.", "Use the given condition (initial value) to find the constant A.", "Growth and decay: dy/dx = ky gives y = A e^(kx); k > 0 growth, k < 0 decay."] },
@@ -5968,7 +5882,7 @@
           art.className = "lesson";
           var tag = document.createElement("span"); tag.className = "lesson-tag"; tag.textContent = "PECTAA Textbook";
           var h = document.createElement("h3"); h.textContent = book.title;
-          var sub = document.createElement("p"); sub.className = "lesson-sub"; sub.textContent = book.chapters.length + " chapters. Download MathsGuru's notes for any single chapter, or the whole book in one PDF.";
+          var sub = document.createElement("p"); sub.className = "lesson-sub"; sub.textContent = book.chapters.length + " chapters. Download MathsGuru's notes for any single chapter, open the worked solutions attached under a chapter, or download the whole book's notes in one PDF.";
           var btnWrap = document.createElement("p"); btnWrap.style.marginTop = "14px";
           var allBtn = document.createElement("button"); allBtn.className = "btn primary"; allBtn.type = "button"; allBtn.setAttribute("data-notes", "book:" + book.id); allBtn.textContent = "Download all chapter notes (PDF)";
           btnWrap.appendChild(allBtn);
@@ -5986,6 +5900,7 @@
           var ol = document.createElement("ol"); ol.style.margin = "18px 0 0"; ol.style.paddingLeft = "22px"; ol.style.display = "grid"; ol.style.gap = "9px";
           book.chapters.forEach(function (ch, idx) {
             var li = document.createElement("li");
+            li.setAttribute("data-notes-chapter", book.id + ":" + idx);
             var name = document.createElement("b"); name.textContent = ch[0];
             var b = document.createElement("button"); b.className = "btn notes-btn"; b.type = "button"; b.style.marginTop = "0"; b.style.marginLeft = "10px"; b.setAttribute("data-notes", "ch:" + book.id + ":" + idx); b.textContent = "PDF notes";
             li.appendChild(name); li.appendChild(b);
@@ -6007,7 +5922,7 @@
          linked. Math 10 (12 chapters) has no chapter or exercise PDFs,
          so its chapters list solution PDFs only (see FILE_SOLUTIONS). */
       var FILE_BOOKS = [
-        { title: "Math 9 — FSc Class 9 Maths (PECTAA): 13 units", chapters: [
+        { title: "Math 9 — Matric Class 9 Maths (PECTAA): 13 chapters", chapters: [
           { n: 1, title: "Real Numbers", pdf: "9th-ch01-real-numbers.pdf", exercises: [["Exercise 1.1", "9th-ch01-ex1-1-real-numbers.pdf"], ["Exercise 1.2", "9th-ch01-ex1-2-real-numbers.pdf"], ["Exercise 1.3", "9th-ch01-ex1-3-real-numbers.pdf"], ["Review", "9th-ch01-review-real-numbers.pdf"]] },
           { n: 2, title: "Logarithms", pdf: "9th-ch02-logarithms.pdf", exercises: [["Exercise 2.1", "9th-ch02-ex2-1-logarithms.pdf"], ["Exercise 2.2", "9th-ch02-ex2-2-logarithms.pdf"], ["Exercise 2.3", "9th-ch02-ex2-3-logarithms.pdf"], ["Exercise 2.4", "9th-ch02-ex2-4-logarithms.pdf"], ["Review", "9th-ch02-review-logarithms.pdf"]] },
           { n: 3, title: "Set and Functions", pdf: "9th-ch03-set-and-functions.pdf", exercises: [["Exercise 3.1", "9th-ch03-ex3-1-set-and-functions.pdf"], ["Exercise 3.2", "9th-ch03-ex3-2-set-and-functions.pdf"], ["Exercise 3.3", "9th-ch03-ex3-3-set-and-functions.pdf"], ["Review", "9th-ch03-review-set-and-functions.pdf"]] },
@@ -6022,7 +5937,7 @@
           { n: 12, title: "Information Handling", pdf: "9th-ch12-information-handling.pdf", exercises: [["Exercise 12.1", "9th-ch12-ex12-1-information-handling.pdf"], ["Exercise 12.2", "9th-ch12-ex12-2-information-handling.pdf"], ["Review", "9th-ch12-review-information-handling.pdf"]] },
           { n: 13, title: "Probability", pdf: "9th-ch13-probability.pdf", exercises: [["Exercise 13.1", "9th-ch13-ex13-1-probability.pdf"], ["Exercise 13.2", "9th-ch13-ex13-2-probability.pdf"], ["Review", "9th-ch13-review-probability.pdf"]] }
         ] },
-        { title: "Math 10 — Class 10 Maths (PECTAA): 12 chapters", chapters: [
+        { title: "Math 10 — Matric Class 10 Maths (PECTAA): 12 chapters", chapters: [
           { n: 1, title: "Complex Numbers", pdf: null, solKey: "10th-ch01-complex-numbers", exercises: [] },
           { n: 2, title: "Quadratic Equations and Inequalities", pdf: null, solKey: "10th-ch02-quadratic-equations-and-inequalities", exercises: [] },
           { n: 3, title: "Matrices and Determinants", pdf: null, solKey: "10th-ch03-matrices-and-determinants", exercises: [] },
@@ -6036,7 +5951,7 @@
           { n: 11, title: "Information Handling", pdf: null, solKey: "10th-ch11-information-handling", exercises: [] },
           { n: 12, title: "Probability", pdf: null, solKey: "10th-ch12-probability", exercises: [] }
         ] },
-        { title: "Math 11 — FSc Class 11 Maths (PECTAA)", chapters: [
+        { title: "Math 11 — FSc Class 11 Maths (PECTAA): 14 chapters", chapters: [
           { n: 1, title: "Complex Numbers", pdf: "11th-ch01-complex-numbers.pdf", exercises: [["Exercise 1.1", "11th-ch01-ex1-1-complex-numbers.pdf"], ["Exercise 1.2", "11th-ch01-ex1-2-complex-numbers.pdf"], ["Exercise 1.3", "11th-ch01-ex1-3-complex-numbers.pdf"], ["Exercise 1.4", "11th-ch01-ex1-4-complex-numbers.pdf"], ["Exercise 1.5", "11th-ch01-ex1-5-complex-numbers.pdf"]] },
           { n: 2, title: "Functions and Graphs", pdf: "11th-ch02-functions-and-graphs.pdf", exercises: [["Exercise 2.1", "11th-ch02-ex2-1-functions-and-graphs.pdf"], ["Exercise 2.2", "11th-ch02-ex2-2-functions-and-graphs.pdf"]] },
           { n: 3, title: "Theory of Quadratic Functions", pdf: "11th-ch03-theory-of-quadratic-functions.pdf", exercises: [["Exercise 3.1", "11th-ch03-ex3-1-theory-of-quadratic-functions.pdf"], ["Exercise 3.2", "11th-ch03-ex3-2-theory-of-quadratic-functions.pdf"]] },
@@ -6052,7 +5967,7 @@
           { n: 13, title: "Differentiation", pdf: "11th-ch13-differentiation.pdf", exercises: [["Exercise 13.1", "11th-ch13-ex13-1-differentiation.pdf"], ["Exercise 13.2", "11th-ch13-ex13-2-differentiation.pdf"], ["Exercise 13.3", "11th-ch13-ex13-3-differentiation.pdf"]] },
           { n: 14, title: "Vectors in Space", pdf: "11th-ch14-vectors-in-space.pdf", exercises: [["Exercise 14.1", "11th-ch14-ex14-1-vectors-in-space.pdf"], ["Exercise 14.2", "11th-ch14-ex14-2-vectors-in-space.pdf"], ["Exercise 14.3", "11th-ch14-ex14-3-vectors-in-space.pdf"], ["Exercise 14.4", "11th-ch14-ex14-4-vectors-in-space.pdf"]] }
         ] },
-        { title: "Math 12 — FSc Class 12 Maths (PECTAA)", chapters: [
+        { title: "Math 12 — FSc Class 12 Maths (PECTAA): 11 chapters", chapters: [
           { n: 1, title: "Graphical Representation of Functions", pdf: "12th-ch01-graphical-representation-of-functions.pdf", exercises: [["Exercise 1.1", "12th-ch01-ex1-1-graphical-representation-of-functions.pdf"], ["Exercise 1.2", "12th-ch01-ex1-2-graphical-representation-of-functions.pdf"], ["Exercise 1.3", "12th-ch01-ex1-3-graphical-representation-of-functions.pdf"], ["Exercise 1.4", "12th-ch01-ex1-4-graphical-representation-of-functions.pdf"], ["Exercise 1.5", "12th-ch01-ex1-5-graphical-representation-of-functions.pdf"]] },
           { n: 2, title: "Further Differentiation", pdf: "12th-ch02-further-differentiation.pdf", exercises: [["Exercise 2.1", "12th-ch02-ex2-1-further-differentiation.pdf"], ["Exercise 2.2", "12th-ch02-ex2-2-further-differentiation.pdf"], ["Exercise 2.3", "12th-ch02-ex2-3-further-differentiation.pdf"], ["Exercise 2.4", "12th-ch02-ex2-4-further-differentiation.pdf"], ["Exercise 2.5", "12th-ch02-ex2-5-further-differentiation.pdf"], ["Exercise 2.6", "12th-ch02-ex2-6-further-differentiation.pdf"], ["Exercise 2.7", "12th-ch02-ex2-7-further-differentiation.pdf"]] },
           { n: 3, title: "Integration", pdf: "12th-ch03-integration.pdf", exercises: [["Exercise 3.1", "12th-ch03-ex3-1-integration.pdf"], ["Exercise 3.2", "12th-ch03-ex3-2-integration.pdf"], ["Exercise 3.3", "12th-ch03-ex3-3-integration.pdf"], ["Exercise 3.4", "12th-ch03-ex3-4-integration.pdf"], ["Exercise 3.5", "12th-ch03-ex3-5-integration.pdf"], ["Exercise 3.6", "12th-ch03-ex3-6-integration.pdf"], ["Exercise 3.7", "12th-ch03-ex3-7-integration.pdf"]] },
@@ -6129,12 +6044,77 @@
         "10th-ch11-information-handling": { exercises: [["Exercise 11.1", "10th-ch11-ex11-1-solution-information-handling.pdf"], ["Exercise 11.2", "10th-ch11-ex11-2-solution-information-handling.pdf"]], review: "10th-ch11-review-solution-information-handling.pdf", examples: "10th-ch11-examples-solutions-information-handling.pdf", extras: [["Skilled Practice & Challenge", "10th-ch11-skilled-practice-challenge-solutions-information-handling.pdf"]] },
         "10th-ch12-probability": { exercises: [["Exercise 12.1", "10th-ch12-ex12-1-solution-probability.pdf"], ["Exercise 12.2", "10th-ch12-ex12-2-solution-probability.pdf"], ["Exercise 12.3", "10th-ch12-ex12-3-solution-probability.pdf"]], review: "10th-ch12-review-solution-probability.pdf", examples: "10th-ch12-examples-solutions-probability.pdf", extras: [["Skilled Practice & Challenge", "10th-ch12-skilled-practice-challenge-solutions-probability.pdf"]] }
       };
+      /* ---------- Notes books: worked solutions attached per chapter ----------
+         The chapter-notes books (Matric Class 9 & 10, rendered earlier from
+         BOOKS) follow the previous PECTAA chapter order, so their chapters
+         carried no solution links of their own — a notes chapter showed its
+         notes PDF and nothing else. Where the same topic is covered by one
+         of the Math 9–12 courses above, that course chapter's worked
+         solution PDFs (from FILE_SOLUTIONS) are attached under the notes
+         chapter here, labelled with the course chapter they come from, and
+         opened in the same in-page PDF reader (data-view-pdf). Chapters
+         whose topic has no published solution set — the Class 9 geometry
+         theorem chapters (Congruent Triangles, Parallelograms and
+         Triangles, Line and Angle Bisectors, Sides and Angles of a
+         Triangle, Ratio and Proportion, Pythagoras Theorem, Theorems
+         Related with Area, Practical Geometry — Triangles), Class 10
+         Variations and Projection of a Side of a Triangle — get none. */
+      var NOTES_CHAPTER_SOLUTIONS = {
+        "m9:0": ["10th-ch03-matrices-and-determinants", "Math 10 · Chapter 3 — Matrices and Determinants"],
+        "m9:1": ["9th-ch01-real-numbers.pdf", "Math 9 · Chapter 1 — Real Numbers"],
+        "m9:2": ["9th-ch02-logarithms.pdf", "Math 9 · Chapter 2 — Logarithms"],
+        "m9:3": ["9th-ch04-factorization-and-algebraic-manipulation.pdf", "Math 9 · Chapter 4 — Factorization and Algebraic Manipulation"],
+        "m9:4": ["9th-ch04-factorization-and-algebraic-manipulation.pdf", "Math 9 · Chapter 4 — Factorization and Algebraic Manipulation"],
+        "m9:5": ["9th-ch04-factorization-and-algebraic-manipulation.pdf", "Math 9 · Chapter 4 — Factorization and Algebraic Manipulation"],
+        "m9:6": ["9th-ch05-linear-equations-and-inequalities.pdf", "Math 9 · Chapter 5 — Linear Equations and Inequalities"],
+        "m9:7": ["9th-ch10-graphs-of-functions.pdf", "Math 9 · Chapter 10 — Graphs of Functions"],
+        "m9:8": ["9th-ch07-coordinate-geometry.pdf", "Math 9 · Chapter 7 — Coordinate Geometry"],
+        "m10:0": ["10th-ch02-quadratic-equations-and-inequalities", "Math 10 · Chapter 2 — Quadratic Equations and Inequalities"],
+        "m10:1": ["10th-ch02-quadratic-equations-and-inequalities", "Math 10 · Chapter 2 — Quadratic Equations and Inequalities"],
+        "m10:3": ["11th-ch05-partial-fractions.pdf", "Math 11 · Chapter 5 — Partial Fractions"],
+        "m10:4": ["9th-ch03-set-and-functions.pdf", "Math 9 · Chapter 3 — Set and Functions"],
+        "m10:5": ["10th-ch11-information-handling", "Math 10 · Chapter 11 — Information Handling"],
+        "m10:6": ["9th-ch06-trigonometry.pdf", "Math 9 · Chapter 6 — Trigonometry"],
+        "m10:8": ["10th-ch08-chords-and-arcs-of-a-circle", "Math 10 · Chapter 8 — Chords and Arcs of a Circle"],
+        "m10:9": ["10th-ch09-tangent-and-angles-of-a-circle", "Math 10 · Chapter 9 — Tangent and Angles of a Circle"],
+        "m10:10": ["10th-ch08-chords-and-arcs-of-a-circle", "Math 10 · Chapter 8 — Chords and Arcs of a Circle"],
+        "m10:11": ["10th-ch09-tangent-and-angles-of-a-circle", "Math 10 · Chapter 9 — Tangent and Angles of a Circle"],
+        "m10:12": ["10th-ch10-practical-geometry-of-circles", "Math 10 · Chapter 10 — Practical Geometry of Circles"]
+      };
+      (function attachNotesSolutions() {
+        var GH_SOLUTIONS = "https://faisale1994-hub.github.io/mathsguru/assets/solutions/";
+        var items = document.querySelectorAll("[data-notes-chapter]");
+        for (var i = 0; i < items.length; i++) {
+          var li = items[i];
+          var map = NOTES_CHAPTER_SOLUTIONS[li.getAttribute("data-notes-chapter")];
+          if (!map) continue;
+          var sol = FILE_SOLUTIONS[map[0]];
+          if (!sol) continue;
+          var wrap = document.createElement("div"); wrap.className = "notes-sol";
+          var head = document.createElement("span"); head.className = "notes-sol-head";
+          head.textContent = "Worked solutions — " + map[1] + " (new PECTAA book):";
+          wrap.appendChild(head);
+          var addSol = function (label, file) {
+            var b = document.createElement("button"); b.type = "button"; b.className = "btn notes-btn sol-btn";
+            b.setAttribute("data-view-pdf", GH_SOLUTIONS + file);
+            b.setAttribute("data-view-title", label + " — Solutions (" + map[1] + ")");
+            b.textContent = label + " solutions";
+            wrap.appendChild(b);
+          };
+          sol.exercises.forEach(function (sx) { addSol(sx[0], sx[1]); });
+          if (sol.review) addSol("Review", sol.review);
+          if (sol.examples) addSol("Worked Examples", sol.examples);
+          if (sol.extras) sol.extras.forEach(function (xt) { addSol(xt[0], xt[1]); });
+          li.appendChild(wrap);
+        }
+      })();
+
       /* ---------- Files: Maths books — video lecture links ----------
          The published MathsGuru English channel lectures, keyed exactly
          like FILE_SOLUTIONS (by chapter PDF filename), then by exercise
          label. Each exercise maps to an array of lecture parts, each part
-         a [part label, YouTube watch URL] pair. 41 lectures are live so
-         far (Class 12 chapters 1, 2, 5, 7, 9, 10 and 11); exercises with
+         a [part label, YouTube watch URL] pair. 51 lectures are live so
+         far (Class 12 chapters 1, 2, 3, 5, 7, 9, 10 and 11); exercises with
          no live lecture yet simply have no entry and show no rows. The
          rows open the lecture in the in-page video panel (a
          youtube-nocookie embed) and also carry the plain watch link. */
@@ -6154,10 +6134,17 @@
           "Exercise 2.6": [["Lecture", "https://youtu.be/T6HOYqz4XT4"]],
           "Exercise 2.7": [["Lecture", "https://youtu.be/ZM6MxKmVIDY"]]
         },
+        "12th-ch03-integration.pdf": {
+          "Exercise 3.1": [["Lecture Part 1", "https://youtu.be/Dqo0oU3upTo"], ["Lecture Part 2", "https://youtu.be/zSYGFWzHSyk"]],
+          "Exercise 3.2": [["Lecture Part 1", "https://youtu.be/5RFkV5jy3QY"], ["Lecture Part 2", "https://youtu.be/nGRN2vCs8Nk"]],
+          "Exercise 3.3": [["Lecture Part 1", "https://youtu.be/cr0TyaZWJP4"], ["Lecture Part 2", "https://youtu.be/_dTHH1_4J58"]],
+          "Exercise 3.4": [["Lecture Part 1", "https://youtu.be/4xCHUcQCkAQ"], ["Lecture Part 2", "https://youtu.be/Nf-IsgVqRY4"]],
+          "Exercise 3.5": [["Lecture Part 1", "https://youtu.be/WAfLbC9rU4g"]]
+        },
         "12th-ch05-analytical-geometry.pdf": {
           "Exercise 5.1": [["Lecture Part 1", "https://youtu.be/Pd41F0239aY"], ["Lecture Part 2", "https://youtu.be/VeDnEgQgSls"], ["Lecture Part 3", "https://youtu.be/wJ8R0vjsrms"], ["Lecture Part 4", "https://youtu.be/UpESKhv6myY"]],
           "Exercise 5.2": [["Lecture Part 1", "https://youtu.be/BdYqwQPECHg"], ["Lecture Part 2", "https://youtu.be/QlgwKxsG3RM"], ["Lecture Part 3", "https://youtu.be/TJDlZ832jv8"]],
-          "Exercise 5.3": [["Lecture Part 1", "https://youtu.be/y0bMiwKRBPw"]]
+          "Exercise 5.3": [["Lecture Part 1", "https://youtu.be/y0bMiwKRBPw"], ["Lecture Part 2", "https://youtu.be/0ciNED2h9VA"]]
         },
         "12th-ch07-kinematics.pdf": {
           "Exercise 7.1": [["Lecture Part 1", "https://youtu.be/AP3LLbvevUQ"], ["Lecture Part 2", "https://youtu.be/9GsQE_pFsh4"]]
@@ -6433,34 +6420,6 @@
         });
         host.appendChild(grid); host.appendChild(detail);
 
-        /* Smart Syllabus unit cards jump straight to that unit's worked
-           solutions — the Math 12 course opened on its Solutions tab with
-           the matching chapter expanded. The Smart Syllabus units are the
-           Math 12 chapters in the same order. */
-        document.addEventListener("click", function (ev) {
-          var btn = ev.target && ev.target.closest ? ev.target.closest("[data-unit-solutions]") : null;
-          if (!btn) return;
-          var n = parseInt(btn.getAttribute("data-unit-solutions"), 10);
-          if (!n || n < 1) return;
-          var book = null;
-          for (var i = 0; i < FILE_BOOKS.length; i++) {
-            if (FILE_BOOKS[i].title.indexOf("Math 12") === 0) { book = FILE_BOOKS[i]; break; }
-          }
-          if (!book) return;
-          openCourse(book);
-          var tabs = detail.querySelectorAll(".course-tab");
-          for (var j = 0; j < tabs.length; j++) {
-            if (tabs[j].textContent === "Solutions") { tabs[j].click(); break; }
-          }
-          var row = detail.querySelectorAll(".chapter-row")[n - 1];
-          if (!row) return;
-          var list = row.querySelector(".entry-list");
-          if (list && list.hidden) {
-            var headText = row.querySelector(".chapter-head-text");
-            if (headText) headText.click();
-          }
-          row.scrollIntoView({ behavior: "smooth", block: "start" });
-        });
       })();
 
       /* ---------- PDF generation (built in the browser, no server) ---------- */
@@ -6708,19 +6667,26 @@
            padding, so a page is never scaled from a bogus width. */
         var avail = viewer.clientWidth - 24;
         if (!avail || avail < 200) avail = Math.min(window.innerWidth - 68, 812);
-        var width = Math.max(avail, 260);
+        /* The rendered width is capped at the viewer's inner width: a
+           page can never be wider than the viewer on any phone or
+           webview (no fixed minimum width may push it past `avail`). */
+        var width = avail;
         var viewport = page.getViewport({ scale: width / base.width });
         var canvas = document.createElement("canvas");
         var dpr = Math.min(window.devicePixelRatio || 1, 2);
         canvas.width = Math.floor(viewport.width * dpr);
         canvas.height = Math.floor(viewport.height * dpr);
-        /* Pin the DISPLAY size explicitly to the full viewport size. Relying
-           on the canvas's intrinsic size alone let the height-capped flex
-           viewer squash the page into a thin line; an explicit CSS width and
-           height at the page's true aspect ratio keeps it full-size and
-           readable, and the viewer scrolls instead of shrinking it. */
+        /* Display size: width pinned to the viewport width computed
+           above (the viewer's inner width), but NO fixed pixel height —
+           height stays auto and max-width stays 100%, so the browser
+           preserves the aspect ratio from the canvas width/height
+           attributes and shrinks the page proportionally if the viewer
+           is ever narrower than the pinned width, instead of letting
+           the page overflow or squashing it into a thin line. The
+           viewer scrolls vertically; a page is never wider than it. */
         canvas.style.width = Math.floor(viewport.width) + "px";
-        canvas.style.height = Math.floor(viewport.height) + "px";
+        canvas.style.maxWidth = "100%";
+        canvas.style.height = "auto";
         viewer.appendChild(canvas);
         return page.render({ canvasContext: canvas.getContext("2d"), viewport: viewport, transform: [dpr, 0, 0, dpr, 0, 0] }).promise.catch(function () {
           var note = document.createElement("p");
@@ -6993,7 +6959,25 @@
       }
       function downloadPDF(title, lines, filename) {
         var wrapped = [];
-        wrapped.push(title);
+        /* The title is drawn at Helvetica-Bold 15pt from x=48 on a 595pt
+           A4 page, so it must be wrapped to fit the printable width
+           (about 60 characters at that size) — an unwrapped long title
+           ran off the right edge of the generated page. All wrapped
+           title lines keep the title font; the subtitle and body then
+           follow as before, and because the extra title line(s) are
+           part of `wrapped` before pagination, the 45-lines-per-page
+           slicing accounts for them automatically. */
+        var titleLines = wrapLine(title, 60);
+        /* Safety net: a single word longer than the wrap width would
+           survive wrapLine unsplit, so hard-break any such line too —
+           no title line may exceed the printable width. */
+        titleLines = titleLines.reduce(function (acc, ln) {
+          while (ln.length > 60) { acc.push(ln.slice(0, 60)); ln = ln.slice(60); }
+          if (ln) acc.push(ln);
+          return acc;
+        }, []);
+        var titleLineCount = titleLines.length;
+        titleLines.forEach(function (w) { wrapped.push(w); });
         wrapped.push("MathsGuru - free maths notes");
         wrapped.push("");
         lines.forEach(function (ln) { wrapLine(ln, 92).forEach(function (w) { wrapped.push(w); }); });
@@ -7011,8 +6995,10 @@
           var stream = "", globalIdx = pi * perPage;
           pl.forEach(function (ln, li) {
             var y = 790 - li * 15.5;
-            var isTitle = (globalIdx + li) === 0;
-            var font = isTitle ? "/F2 15" : ((globalIdx + li) === 1 ? "/F1 9.5" : "/F1 10.5");
+            var lineIdx = globalIdx + li;
+            var isTitle = lineIdx < titleLineCount;
+            var isSubtitle = lineIdx === titleLineCount;
+            var font = isTitle ? "/F2 15" : (isSubtitle ? "/F1 9.5" : "/F1 10.5");
             stream += "BT " + font + " Tf 1 0 0 1 48 " + y.toFixed(1) + " Tm (" + pdfEscape(ln) + ") Tj ET\n";
           });
           bodies[contentNums[pi]] = "<< /Length " + stream.length + " >>\nstream\n" + stream + "endstream";
