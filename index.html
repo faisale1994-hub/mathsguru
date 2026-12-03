@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.gstatic.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://faisale1994-hub.github.io; frame-src 'self' https://mathsguru-7491c.firebaseapp.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.gstatic.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://faisale1994-hub.github.io; frame-src 'self' https://mathsguru-7491c.firebaseapp.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <link rel="icon" href="data:," />
     <title>MathsGuru — All Maths: Class 9 to 12 Complete Notes, Formulas &amp; Solved Questions</title>
@@ -534,6 +534,11 @@
       .pdf-nav-btn:hover { background: var(--accent-dark); }
       .pdf-dl-status { margin: 10px 0 0; font-size: .9rem; color: var(--ink-soft); }
       .pdf-dl-status:empty { display: none; }
+      /* Video lecture player — same full-page panel shell as the PDF
+         reader, with a 16:9 YouTube (youtube-nocookie) embed inside. */
+      .video-frame-wrap { position: relative; width: 100%; max-width: 900px; margin: 0 auto; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; overflow: hidden; flex: none; }
+      .video-frame-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+      .video-note { margin: 12px 0 0; color: var(--ink-soft); font-size: .93rem; }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
         .progress i { transition: none; }
@@ -6124,6 +6129,53 @@
         "10th-ch11-information-handling": { exercises: [["Exercise 11.1", "10th-ch11-ex11-1-solution-information-handling.pdf"], ["Exercise 11.2", "10th-ch11-ex11-2-solution-information-handling.pdf"]], review: "10th-ch11-review-solution-information-handling.pdf", examples: "10th-ch11-examples-solutions-information-handling.pdf", extras: [["Skilled Practice & Challenge", "10th-ch11-skilled-practice-challenge-solutions-information-handling.pdf"]] },
         "10th-ch12-probability": { exercises: [["Exercise 12.1", "10th-ch12-ex12-1-solution-probability.pdf"], ["Exercise 12.2", "10th-ch12-ex12-2-solution-probability.pdf"], ["Exercise 12.3", "10th-ch12-ex12-3-solution-probability.pdf"]], review: "10th-ch12-review-solution-probability.pdf", examples: "10th-ch12-examples-solutions-probability.pdf", extras: [["Skilled Practice & Challenge", "10th-ch12-skilled-practice-challenge-solutions-probability.pdf"]] }
       };
+      /* ---------- Files: Maths books — video lecture links ----------
+         The published MathsGuru English channel lectures, keyed exactly
+         like FILE_SOLUTIONS (by chapter PDF filename), then by exercise
+         label. Each exercise maps to an array of lecture parts, each part
+         a [part label, YouTube watch URL] pair. 41 lectures are live so
+         far (Class 12 chapters 1, 2, 5, 7, 9, 10 and 11); exercises with
+         no live lecture yet simply have no entry and show no rows. The
+         rows open the lecture in the in-page video panel (a
+         youtube-nocookie embed) and also carry the plain watch link. */
+      var FILE_LECTURES = {
+        "12th-ch01-graphical-representation-of-functions.pdf": {
+          "Exercise 1.2": [["Lecture Part 1", "https://youtu.be/CtMwGxMWRCY"], ["Lecture Part 2", "https://youtu.be/HpcwMZgipQk"]],
+          "Exercise 1.3": [["Lecture Part 1", "https://youtu.be/vPhdEhbcbXE"], ["Lecture Part 2", "https://youtu.be/LViewdPQrzA"], ["Lecture Part 3", "https://youtu.be/OpDPiis-vZg"], ["Lecture Part 4", "https://youtu.be/ff1eljKKCBQ"]],
+          "Exercise 1.4": [["Lecture Part 1", "https://youtu.be/0evAqxuj1Vg"], ["Lecture Part 2", "https://youtu.be/HzDFSNWzm8Y"]],
+          "Exercise 1.5": [["Lecture Part 1", "https://youtu.be/THm7GNWnliQ"], ["Lecture Part 2", "https://youtu.be/gLh5RBDj418"], ["Lecture Part 3", "https://youtu.be/vLRPRUohI8c"]]
+        },
+        "12th-ch02-further-differentiation.pdf": {
+          "Exercise 2.1": [["Lecture", "https://youtu.be/T5Z81ip8e0E"]],
+          "Exercise 2.2": [["Lecture", "https://youtu.be/A1-a8XZngKE"]],
+          "Exercise 2.3": [["Lecture Part 1", "https://youtu.be/-BgNBRWJRsI"], ["Lecture Part 2", "https://youtu.be/U-oPew6_owc"]],
+          "Exercise 2.4": [["Lecture", "https://youtu.be/r8BmAnL-TTI"]],
+          "Exercise 2.5": [["Lecture", "https://youtu.be/jr1qnVX9b0Q"]],
+          "Exercise 2.6": [["Lecture", "https://youtu.be/T6HOYqz4XT4"]],
+          "Exercise 2.7": [["Lecture", "https://youtu.be/ZM6MxKmVIDY"]]
+        },
+        "12th-ch05-analytical-geometry.pdf": {
+          "Exercise 5.1": [["Lecture Part 1", "https://youtu.be/Pd41F0239aY"], ["Lecture Part 2", "https://youtu.be/VeDnEgQgSls"], ["Lecture Part 3", "https://youtu.be/wJ8R0vjsrms"], ["Lecture Part 4", "https://youtu.be/UpESKhv6myY"]],
+          "Exercise 5.2": [["Lecture Part 1", "https://youtu.be/BdYqwQPECHg"], ["Lecture Part 2", "https://youtu.be/QlgwKxsG3RM"], ["Lecture Part 3", "https://youtu.be/TJDlZ832jv8"]],
+          "Exercise 5.3": [["Lecture Part 1", "https://youtu.be/y0bMiwKRBPw"]]
+        },
+        "12th-ch07-kinematics.pdf": {
+          "Exercise 7.1": [["Lecture Part 1", "https://youtu.be/AP3LLbvevUQ"], ["Lecture Part 2", "https://youtu.be/9GsQE_pFsh4"]]
+        },
+        "12th-ch09-inverse-trigonometric-functions.pdf": {
+          "Exercise 9.1": [["Lecture", "https://youtu.be/c9_w2N1aV14"]],
+          "Exercise 9.2": [["Lecture Part 1", "https://youtu.be/xq-dUPxyHkg"], ["Lecture Part 2", "https://youtu.be/et_g7YFcuCg"]]
+        },
+        "12th-ch10-solution-of-trigonometric-equations.pdf": {
+          "Exercise 10.1": [["Lecture Part 1", "https://youtu.be/BuLgAXjwz2k"], ["Lecture Part 2", "https://youtu.be/eH6IYLGSbaE"]],
+          "Exercise 10.2": [["Lecture Part 1", "https://youtu.be/vjw5OksfLZE"], ["Lecture Part 2", "https://youtu.be/VUPeMocRZOU"]]
+        },
+        "12th-ch11-vector-valued-functions.pdf": {
+          "Exercise 11.1": [["Lecture Part 1", "https://youtu.be/D88HtJYJaSg"], ["Lecture Part 2", "https://youtu.be/YITPxBDfalU"]],
+          "Exercise 11.2": [["Lecture Part 1", "https://youtu.be/Iiq1mtrG3So"], ["Lecture Part 2", "https://youtu.be/mXU82z4r-hQ"]],
+          "Exercise 11.3": [["Lecture Part 1", "https://youtu.be/XSj_8NEIDbE"]]
+        }
+      };
       (function renderFileBooks() {
         var host = $("fileBookList");
         if (!host) return;
@@ -6142,8 +6194,20 @@
           + '<circle cx="14" cy="14" r="3" fill="#1b7ec2" opacity=".3"/>'
           + '</svg>';
         var DOC_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M14 2v6h6"/></svg>';
+        var PLAY_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
 
         function solOf(ch) { return FILE_SOLUTIONS[ch.solKey || ch.pdf]; }
+        function lecOf(ch) { return FILE_LECTURES[ch.solKey || ch.pdf]; }
+        function lecParts(lec) {
+          var n = 0;
+          if (lec) for (var k in lec) { if (Object.prototype.hasOwnProperty.call(lec, k)) n += lec[k].length; }
+          return n;
+        }
+        function lecCount(book) {
+          var n = 0;
+          book.chapters.forEach(function (ch) { n += lecParts(lecOf(ch)); });
+          return n;
+        }
         function exCount(book) { var n = 0; book.chapters.forEach(function (ch) { n += ch.exercises.length; }); return n; }
         function solCount(book) {
           var n = 0;
@@ -6183,6 +6247,26 @@
           return li;
         }
 
+        /* One video lecture row, styled exactly like the PDF entry rows:
+           play icon, title, subtitle, and a Watch pill that opens the
+           lecture in the in-page video panel (data-view-video /
+           showVideoPanel, a youtube-nocookie embed). The watch URL is
+           kept on the row so the panel can also offer the plain YouTube
+           link for contexts where an embed cannot play. */
+        function lectureRow(label, sub, watchUrl) {
+          var li = document.createElement("li");
+          li.className = "entry-row"; li.setAttribute("data-kind", "lecture");
+          var icon = document.createElement("span"); icon.className = "entry-icon"; icon.setAttribute("aria-hidden", "true"); icon.innerHTML = PLAY_ICON;
+          var text = document.createElement("span"); text.className = "entry-text";
+          var b = document.createElement("b"); b.textContent = label;
+          var small = document.createElement("small"); small.textContent = sub;
+          text.appendChild(b); text.appendChild(small);
+          var a = document.createElement("button"); a.type = "button"; a.className = "open-pill";
+          a.setAttribute("data-view-video", watchUrl); a.setAttribute("data-view-title", label); a.textContent = "Watch";
+          li.appendChild(icon); li.appendChild(text); li.appendChild(a);
+          return li;
+        }
+
         /* One expandable chapter row (like the app's Levels), holding every
            chapter / exercise / solution link the chapter has. */
         function chapterRow(ch) {
@@ -6199,6 +6283,8 @@
             var sc = sol.exercises.length + (sol.review ? 1 : 0) + (sol.examples ? 1 : 0) + (sol.extras ? sol.extras.length : 0);
             counts.push(sc + (sc === 1 ? " solution" : " solutions"));
           }
+          var lecTotal = lecParts(lecOf(ch));
+          if (lecTotal) counts.push(lecTotal + (lecTotal === 1 ? " lecture" : " lectures"));
           if (counts.length) {
             var small = document.createElement("small"); small.textContent = counts.join(" · ");
             titleBtn.appendChild(small);
@@ -6221,6 +6307,16 @@
             if (sol.examples) body.appendChild(entryRow("solution", "Worked Examples — Solutions", "Worked solutions PDF", "assets/solutions/" + sol.examples));
             if (sol.extras) sol.extras.forEach(function (xt) {
               body.appendChild(entryRow("solution", xt[0] + " — Solutions", "Worked solutions PDF", "assets/solutions/" + xt[1]));
+            });
+          }
+          var lec = lecOf(ch);
+          if (lec) {
+            ch.exercises.forEach(function (ex) {
+              var parts = lec[ex[0]];
+              if (!parts) return;
+              parts.forEach(function (p) {
+                body.appendChild(lectureRow(ex[0] + " — " + p[0], "Video lecture · YouTube", p[1]));
+              });
             });
           }
           var empty = document.createElement("li"); empty.className = "entry-empty"; empty.hidden = true;
@@ -6259,7 +6355,9 @@
                 ? "This book has no chapter PDFs — its chapters are covered in the Solutions tab."
                 : kind === "exercise"
                   ? "No exercise PDFs for this chapter — see the Solutions tab."
-                  : "No solution PDFs for this chapter yet.";
+                  : kind === "lecture"
+                    ? "No video lectures for this chapter yet — lectures are added here as they are published."
+                    : "No solution PDFs for this chapter yet.";
             }
           }
         }
@@ -6297,7 +6395,7 @@
           tabs.setAttribute("role", "tablist"); tabs.setAttribute("aria-label", "Course content");
           var listWrap = document.createElement("div"); listWrap.className = "chapter-list";
           book.chapters.forEach(function (ch) { listWrap.appendChild(chapterRow(ch)); });
-          [["chapter", "Chapters"], ["exercise", "Exercises"], ["solution", "Solutions"]].forEach(function (t, idx) {
+          [["chapter", "Chapters"], ["exercise", "Exercises"], ["solution", "Solutions"], ["lecture", "Lectures"]].forEach(function (t, idx) {
             var btn = document.createElement("button"); btn.type = "button"; btn.className = "course-tab"; btn.textContent = t[1];
             btn.setAttribute("role", "tab"); btn.setAttribute("aria-selected", idx === 0 ? "true" : "false");
             btn.addEventListener("click", function () {
@@ -6322,10 +6420,11 @@
           var bodyEl = document.createElement("div"); bodyEl.className = "course-body";
           var h = document.createElement("h3"); h.textContent = courseName(book);
           var meta = document.createElement("p"); meta.className = "course-meta";
-          var ex = exCount(book), so = solCount(book);
+          var ex = exCount(book), so = solCount(book), lc = lecCount(book);
           meta.textContent = courseSub(book) + " · " + book.chapters.length + " chapters"
             + (ex ? " · " + ex + " exercises" : " · solutions only")
-            + (so ? " · " + so + " solution PDFs" : "");
+            + (so ? " · " + so + " solution PDFs" : "")
+            + (lc ? " · " + lc + " video lectures" : "");
           var open = document.createElement("button"); open.type = "button"; open.className = "btn primary course-open"; open.textContent = "Open Course";
           open.addEventListener("click", function () { openCourse(book); });
           bodyEl.appendChild(h); bodyEl.appendChild(meta); bodyEl.appendChild(open);
@@ -6839,6 +6938,59 @@
         if (viewer) viewer.innerHTML = "";
         if (pdfPanelUrl) { URL.revokeObjectURL(pdfPanelUrl); pdfPanelUrl = null; }
       }
+      /* ---------- Video lecture panel ----------
+         The course lecture rows open here: a full-page panel in the same
+         shell as the PDF reader, holding a YouTube embed served from
+         www.youtube-nocookie.com (the only YouTube origin the page CSP
+         allows in a frame). The panel also carries the plain YouTube
+         watch link, for any context where the embed itself cannot play.
+         Closing the panel clears the iframe src so playback stops. */
+      var videoPanel = null;
+      function ensureVideoPanel() {
+        if (videoPanel) return videoPanel;
+        var overlay = document.createElement("div");
+        overlay.className = "pdf-panel-overlay";
+        overlay.setAttribute("role", "dialog");
+        overlay.setAttribute("aria-modal", "true");
+        overlay.setAttribute("aria-label", "Video lecture player");
+        overlay.innerHTML =
+          '<div class="pdf-panel">' +
+            '<div class="pdf-reader-bar">' +
+              '<button class="btn" type="button" id="videoPanelBack">← Back to course</button>' +
+              '<h3 id="videoPanelTitle">Video lecture</h3>' +
+            '</div>' +
+            '<div class="video-frame-wrap"><iframe id="videoPanelFrame" title="Video lecture" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' +
+            '<div class="pdf-panel-actions">' +
+              '<a class="btn primary" id="videoPanelWatch" href="#" target="_blank" rel="noopener">Watch on YouTube</a>' +
+              '<button class="btn" type="button" id="videoPanelClose">← Back to course</button>' +
+            '</div>' +
+            '<p class="video-note">If the video does not play here, tap <b>Watch on YouTube</b> to open it in the YouTube app instead.</p>' +
+          '</div>';
+        document.body.appendChild(overlay);
+        overlay.querySelector("#videoPanelClose").addEventListener("click", closeVideoPanel);
+        overlay.querySelector("#videoPanelBack").addEventListener("click", closeVideoPanel);
+        overlay.addEventListener("click", function (ev) { if (ev.target === overlay) closeVideoPanel(); });
+        videoPanel = overlay;
+        return overlay;
+      }
+      function showVideoPanel(title, watchUrl) {
+        var id = watchUrl.split("/").pop().split(/[?&#]/)[0];
+        if (!id) return;
+        var panel = ensureVideoPanel();
+        panel.querySelector("#videoPanelTitle").textContent = title;
+        var watch = panel.querySelector("#videoPanelWatch");
+        watch.href = watchUrl;
+        panel.querySelector("#videoPanelFrame").src = "https://www.youtube-nocookie.com/embed/" + id + "?rel=0";
+        panel.classList.add("open");
+        document.body.classList.add("pdf-open");
+      }
+      function closeVideoPanel() {
+        if (!videoPanel) return;
+        videoPanel.classList.remove("open");
+        document.body.classList.remove("pdf-open");
+        var frame = videoPanel.querySelector("#videoPanelFrame");
+        if (frame) frame.removeAttribute("src");
+      }
       function downloadPDF(title, lines, filename) {
         var wrapped = [];
         wrapped.push(title);
@@ -6918,6 +7070,14 @@
         var url = b.getAttribute("data-view-pdf");
         var title = b.getAttribute("data-view-title") || "MathsGuru PDF";
         showAssetPdfPanel(title, url, url.split("/").pop());
+      });
+
+      document.addEventListener("click", function (ev) {
+        var b = ev.target && ev.target.closest ? ev.target.closest("[data-view-video]") : null;
+        if (!b) return;
+        var url = b.getAttribute("data-view-video");
+        var title = b.getAttribute("data-view-title") || "Video lecture";
+        showVideoPanel(title, url);
       });
 
       /* Inline book Download links are plain, direct downloads of the real
