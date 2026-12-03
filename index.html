@@ -359,6 +359,7 @@
       .notes-sol { margin: 8px 0 4px; display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
       .notes-sol-head { flex-basis: 100%; font-size: .86rem; font-weight: 700; color: var(--accent-dark, var(--accent)); }
       .notes-sol .sol-btn { margin-top: 0; margin-left: 0; font-size: .84rem; padding: 6px 11px; }
+      .notes-sol.flash { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 6px; }
       .level-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 34px; }
       .level-head h3 { font-size: 1.35rem; font-weight: 800; color: var(--ink); }
       .level-head .btn { margin-left: auto; }
@@ -462,7 +463,7 @@
       .course-info div { min-width: 104px; }
       .course-info span { display: block; font-size: .8rem; font-weight: 600; color: var(--ink-soft); }
       .course-info b { display: block; font-size: .98rem; color: var(--ink); margin-top: 1px; }
-      .course-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-top: 18px; overflow-x: auto; }
+      .course-tabs { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--line); margin-top: 18px; }
       .course-tab { font: inherit; font-weight: 700; font-size: .98rem; border: none; background: transparent; color: var(--ink-soft); padding: 10px 14px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
       .course-tab[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); }
       .chapter-list { display: grid; gap: 10px; margin-top: 18px; }
@@ -5882,7 +5883,7 @@
           art.className = "lesson";
           var tag = document.createElement("span"); tag.className = "lesson-tag"; tag.textContent = "PECTAA Textbook";
           var h = document.createElement("h3"); h.textContent = book.title;
-          var sub = document.createElement("p"); sub.className = "lesson-sub"; sub.textContent = book.chapters.length + " chapters. A chapter's PDF button opens its worked solutions where they are published — a chapter without a published solution set says Summary notes instead — and every exercise's solutions are attached under its chapter.";
+          var sub = document.createElement("p"); sub.className = "lesson-sub"; sub.textContent = book.chapters.length + " chapters. A chapter's Solutions button takes you to its worked exercise solutions where they are published — a chapter without a published solution set says Summary notes instead — and every exercise's solutions are attached under its chapter.";
           var btnWrap = document.createElement("p"); btnWrap.style.marginTop = "14px";
           var allBtn = document.createElement("button"); allBtn.className = "btn primary"; allBtn.type = "button"; allBtn.setAttribute("data-notes", "book:" + book.id); allBtn.textContent = "Download all chapter notes (PDF)";
           btnWrap.appendChild(allBtn);
@@ -6098,17 +6099,29 @@
             if (notesBtn) notesBtn.textContent = "Summary notes (PDF)";
             continue;
           }
-          /* The chapter's PDF button opens the chapter's real worked
-             solutions — the chapter-wide worked-examples solution PDF
-             of the mapped course chapter — not the generated summary
-             notes it used to produce. The per-exercise solution
-             buttons are added below as before. */
-          var keyFile = sol.examples || sol.review || (sol.exercises.length ? sol.exercises[0][1] : null) || (sol.extras && sol.extras.length ? sol.extras[0][1] : null);
-          if (notesBtn && keyFile) {
+          /* The chapter's PDF button leads to this chapter's exercise
+             solutions — the per-exercise solution buttons attached
+             under the chapter just below — and opens no file itself:
+             it used to open the chapter-wide worked-examples PDF,
+             which students mistook for the exercise solutions. The
+             button now scrolls to that solutions list and flashes it
+             (exercise buttons first, the Worked Examples button
+             clearly labelled at the end, as before). */
+          if (notesBtn) {
             notesBtn.removeAttribute("data-notes");
-            notesBtn.setAttribute("data-view-pdf", GH_SOLUTIONS + keyFile);
-            notesBtn.setAttribute("data-view-title", chName + " — Solutions (" + map[1] + ")");
             notesBtn.textContent = "Solutions (PDF)";
+            /* Bound per chapter in an IIFE: the loop variable li is
+               shared across iterations, so a bare closure would end
+               up pointing at the last chapter on the page. */
+            (function (btn, item) {
+              btn.addEventListener("click", function () {
+                var list = item.querySelector(".notes-sol");
+                if (!list) return;
+                list.scrollIntoView({ behavior: "smooth", block: "center" });
+                list.classList.add("flash");
+                setTimeout(function () { list.classList.remove("flash"); }, 1600);
+              });
+            })(notesBtn, li);
           }
           var wrap = document.createElement("div"); wrap.className = "notes-sol";
           var head = document.createElement("span"); head.className = "notes-sol-head";
@@ -6285,22 +6298,23 @@
            chapter / exercise / solution link the chapter has. */
         function chapterRow(ch) {
           var sol = solOf(ch);
-          /* The chapter's own PDF entry (the Chapters tab's first row)
-             opens the chapter's real worked solutions — the chapter-wide
-             worked-examples solution PDF of the chapter's solution set —
-             never the textbook chapter PDF: this entry is the one
-             students tap for a chapter's solutions, and the textbook
-             itself stays available as the full-book read further down
-             the page. A chapter with no published solution set gets no
-             chapter entry at all rather than a textbook stand-in. */
-          var chSolFile = sol ? (sol.examples || sol.review || (sol.exercises.length ? sol.exercises[0][1] : null) || (sol.extras && sol.extras.length ? sol.extras[0][1] : null)) : null;
+          /* The Chapters tab's chapter entry ("Chapter N — Title —
+             Solutions") opens no PDF itself: students tapped it
+             expecting the chapter's EXERCISE solutions and used to land
+             on the chapter-wide worked-examples PDF instead. The entry
+             now jumps to this same chapter in the Exercise PDFs tab
+             (see chapterEntryRow below), where each exercise's own
+             solution PDF is listed. A chapter with no exercise
+             solutions of its own (no per-exercise PDFs, review or
+             extras) gets no chapter entry rather than a stand-in. */
+          var hasExSol = !!sol && (sol.exercises.length > 0 || !!sol.review || !!(sol.extras && sol.extras.length));
           var row = document.createElement("div"); row.className = "chapter-row";
           var head = document.createElement("div"); head.className = "chapter-head";
           var titleBtn = document.createElement("button"); titleBtn.type = "button"; titleBtn.className = "chapter-head-text";
           titleBtn.setAttribute("aria-expanded", "false");
           titleBtn.appendChild(document.createTextNode("Chapter " + ch.n + ": " + ch.title));
           var counts = [];
-          if (chSolFile) counts.push("Chapter solutions");
+          if (hasExSol) counts.push("Chapter solutions");
           if (ch.exercises.length) counts.push(ch.exercises.length + (ch.exercises.length === 1 ? " exercise" : " exercises"));
           if (sol) {
             var sc = sol.exercises.length + (sol.review ? 1 : 0) + (sol.examples ? 1 : 0) + (sol.extras ? sol.extras.length : 0);
@@ -6317,19 +6331,49 @@
           toggle.setAttribute("aria-label", "Show or hide the files in Chapter " + ch.n);
           head.appendChild(titleBtn); head.appendChild(toggle);
 
+          /* The Chapters-tab chapter entry: styled exactly like the PDF
+             entry rows, but its pill switches the course to the
+             Exercise PDFs tab and keeps this chapter expanded there,
+             instead of opening a file. */
+          function chapterEntryRow() {
+            var li = document.createElement("li");
+            li.className = "entry-row"; li.setAttribute("data-kind", "chapter");
+            var icon = document.createElement("span"); icon.className = "entry-icon"; icon.setAttribute("aria-hidden", "true"); icon.innerHTML = DOC_ICON;
+            var text = document.createElement("span"); text.className = "entry-text";
+            var b = document.createElement("b"); b.textContent = "Chapter " + ch.n + " — " + ch.title + " — Solutions";
+            var small = document.createElement("small"); small.textContent = "Exercise solution PDFs — one for each exercise";
+            text.appendChild(b); text.appendChild(small);
+            var a = document.createElement("button"); a.type = "button"; a.className = "open-pill"; a.textContent = "View";
+            a.addEventListener("click", function () {
+              var detail = row;
+              while (detail && !(detail.classList && detail.classList.contains("course-detail"))) detail = detail.parentNode;
+              if (detail) {
+                var tabBtns = detail.querySelectorAll(".course-tab");
+                for (var ti = 0; ti < tabBtns.length; ti++) {
+                  tabBtns[ti].setAttribute("aria-selected", tabBtns[ti].getAttribute("data-tab-kind") === "exsol" ? "true" : "false");
+                }
+                applyTab(detail, "exsol");
+              }
+              if (!isOpen) flip();
+              row.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+            li.appendChild(icon); li.appendChild(text); li.appendChild(a);
+            return li;
+          }
+
           var body = document.createElement("ul"); body.className = "entry-list"; body.hidden = true;
-          if (chSolFile) body.appendChild(entryRow("chapter", "Chapter " + ch.n + " — " + ch.title + " — Solutions", "Worked solutions PDF", "assets/solutions/" + chSolFile));
+          if (hasExSol) body.appendChild(chapterEntryRow());
           ch.exercises.forEach(function (ex) {
             body.appendChild(entryRow("exercise", ex[0], "Exercise PDF · PECTAA book", "assets/exercises/" + ex[1]));
           });
           if (sol) {
             sol.exercises.forEach(function (sx) {
-              body.appendChild(entryRow("solution", sx[0] + " — Solutions", "Worked solutions PDF", "assets/solutions/" + sx[1]));
+              body.appendChild(entryRow("exsol", sx[0] + " — Solutions", "Worked solutions PDF", "assets/solutions/" + sx[1]));
             });
-            if (sol.review) body.appendChild(entryRow("solution", "Review — Solutions", "Worked solutions PDF", "assets/solutions/" + sol.review));
-            if (sol.examples) body.appendChild(entryRow("solution", "Worked Examples — Solutions", "Worked solutions PDF", "assets/solutions/" + sol.examples));
+            if (sol.review) body.appendChild(entryRow("exsol", "Review — Solutions", "Worked solutions PDF", "assets/solutions/" + sol.review));
+            if (sol.examples) body.appendChild(entryRow("examples", "Worked Examples — Solutions", "Worked solutions PDF", "assets/solutions/" + sol.examples));
             if (sol.extras) sol.extras.forEach(function (xt) {
-              body.appendChild(entryRow("solution", xt[0] + " — Solutions", "Worked solutions PDF", "assets/solutions/" + xt[1]));
+              body.appendChild(entryRow("exsol", xt[0] + " — Solutions", "Worked solutions PDF", "assets/solutions/" + xt[1]));
             });
           }
           var lec = lecOf(ch);
@@ -6375,12 +6419,16 @@
             if (empty) {
               empty.hidden = shown > 0;
               if (!shown) empty.textContent = kind === "chapter"
-                ? "No chapter solutions PDF for this chapter yet — see the Solutions tab."
+                ? "No chapter entry for this chapter yet — its solutions are in the Exercise PDFs and Worked Examples tabs."
                 : kind === "exercise"
-                  ? "No exercise PDFs for this chapter — see the Solutions tab."
-                  : kind === "lecture"
-                    ? "No video lectures for this chapter yet — lectures are added here as they are published."
-                    : "No solution PDFs for this chapter yet.";
+                  ? "No exercise PDFs for this chapter — its solutions are in the Exercise PDFs tab."
+                  : kind === "exsol"
+                    ? "No exercise solution PDFs for this chapter yet."
+                    : kind === "examples"
+                      ? "No worked examples PDF for this chapter yet."
+                      : kind === "lecture"
+                        ? "No video lectures for this chapter yet — lectures are added here as they are published."
+                        : "No files for this chapter yet.";
             }
           }
         }
@@ -6407,7 +6455,7 @@
           var main = document.createElement("div"); main.className = "course-main";
           var title = document.createElement("h3"); title.className = "course-title"; title.textContent = book.title;
           var info = document.createElement("div"); info.className = "course-info";
-          [["Board", "PECTAA · All Punjab Board"], ["Chapters", String(book.chapters.length)], ["Exercises", String(exCount(book))], ["Solutions", String(solCount(book))]].forEach(function (pair) {
+          [["Board", "PECTAA · All Punjab Board"], ["Chapters", String(book.chapters.length)], ["Exercises", String(exCount(book))], ["Solution PDFs", String(solCount(book))]].forEach(function (pair) {
             var d = document.createElement("div");
             var s = document.createElement("span"); s.textContent = pair[0];
             var b = document.createElement("b"); b.textContent = pair[1];
@@ -6418,8 +6466,9 @@
           tabs.setAttribute("role", "tablist"); tabs.setAttribute("aria-label", "Course content");
           var listWrap = document.createElement("div"); listWrap.className = "chapter-list";
           book.chapters.forEach(function (ch) { listWrap.appendChild(chapterRow(ch)); });
-          [["chapter", "Chapters"], ["exercise", "Exercises"], ["solution", "Solutions"], ["lecture", "Lectures"]].forEach(function (t, idx) {
+          [["chapter", "Chapters"], ["exercise", "Exercises"], ["exsol", "Exercise PDFs"], ["examples", "Worked Examples"], ["lecture", "Lectures"]].forEach(function (t, idx) {
             var btn = document.createElement("button"); btn.type = "button"; btn.className = "course-tab"; btn.textContent = t[1];
+            btn.setAttribute("data-tab-kind", t[0]);
             btn.setAttribute("role", "tab"); btn.setAttribute("aria-selected", idx === 0 ? "true" : "false");
             btn.addEventListener("click", function () {
               var all = tabs.querySelectorAll(".course-tab");
