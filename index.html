@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.gstatic.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://faisale1994-hub.github.io; frame-src 'self' https://mathsguru-7491c.firebaseapp.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.gstatic.com; worker-src 'self' blob: https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://tessdata.projectnaptha.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://firebasestorage.googleapis.com https://faisale1994-hub.github.io; frame-src 'self' https://mathsguru-7491c.firebaseapp.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <link rel="icon" href="data:," />
     <title>MathsGuru — All Maths: Class 9 to 12 Complete Notes, Formulas &amp; Solved Questions</title>
@@ -294,6 +294,23 @@
       .pay-msg.show { display: block; }
       .pay-msg.ok { background: var(--green-soft); color: var(--ink); }
       .pay-msg.err { background: var(--red-soft); color: var(--ink); }
+      /* Payment QR codes */
+      .pay-qr { margin-top: 12px; }
+      .pay-qr img { display: block; width: 190px; max-width: 100%; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 6px; }
+      .pay-qr span { display: block; margin-top: 6px; font-size: .85rem; font-weight: 700; color: var(--accent-dark); }
+      /* Receipt upload */
+      .receipt-box { margin-top: 16px; border-top: 1px dashed var(--line); padding-top: 14px; }
+      .receipt-box h4 { margin: 0; font-family: "Public Sans", sans-serif; font-size: 1rem; font-weight: 800; color: var(--accent-dark); }
+      .receipt-form select { font: inherit; font-size: .98rem; font-weight: 500; padding: 11px 13px; border-radius: 8px; border: 1px solid var(--line); background: #fff; color: var(--ink); width: 100%; }
+      .receipt-form select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(27, 126, 194, .15); }
+      .receipt-form input[type="file"] { padding: 9px 13px; }
+      .receipt-status { margin-top: 12px; display: grid; gap: 8px; }
+      .receipt-status:empty { display: none; }
+      .receipt-item { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; background: var(--card); font-size: .92rem; color: var(--ink-soft); }
+      .receipt-item b { color: var(--ink); }
+      .receipt-badge { display: inline-block; font-size: .78rem; font-weight: 800; border-radius: 999px; padding: 2px 9px; margin-left: 6px; vertical-align: middle; color: var(--ink); }
+      .receipt-badge.pending { background: var(--amber-soft); }
+      .receipt-badge.verified { background: var(--green-soft); }
       @media (max-width: 700px) { .pay-grid { grid-template-columns: 1fr; } }
 
       /* Auth — app-style Sign In / Sign Up screens */
@@ -992,6 +1009,10 @@
                     <p>Send <b>$2</b> (or the PKR equivalent) via JazzCash to this account:<br>
                     Account number: <span class="pay-email">03026966693</span><br>
                     Email: <span class="pay-email">faisale1994@gmail.com</span></p>
+                    <div class="pay-qr">
+                      <img src="assets/jazzcash-qr.jpg" alt="JazzCash QR code for the MathsGuru account of Muhammad Faisal Ejaz, number ending 6693" loading="lazy" />
+                      <span>Scan to pay with JazzCash</span>
+                    </div>
                     <p>After sending, share your receipt / transaction ID as proof of payment. Access is switched on for <b>5 days</b> once the payment is confirmed — the same manual confirmation as Payoneer.</p>
                   </div>
                   <div class="pay-option">
@@ -999,8 +1020,44 @@
                     <p>Send <b>$2</b> (or the PKR equivalent) via Easypaisa to this account:<br>
                     Account number: <span class="pay-email">03346966693</span><br>
                     Email: <span class="pay-email">faisale1994@gmail.com</span></p>
+                    <div class="pay-qr">
+                      <img src="assets/easypaisa-qr.jpg" alt="Easypaisa QR code for the MathsGuru account of Muhammad Faisal Ejaz, number ending 6693" loading="lazy" />
+                      <span>Scan to pay with Easypaisa</span>
+                    </div>
                     <p>After sending, share your receipt / transaction ID as proof of payment. Access is switched on for <b>5 days</b> once the payment is confirmed — the same manual confirmation as Payoneer.</p>
                   </div>
+                </div>
+                <div class="receipt-box" id="receiptPanel">
+                  <h4>Already paid? Upload your receipt</h4>
+                  <p style="color:var(--ink-soft);margin:8px 0 0;">Upload a photo or PDF of your payment receipt here. Every receipt is checked by hand — once yours is verified, your paid quizzes are opened for 5 days. The status of your receipt shows below.</p>
+                  <div class="pay-msg" id="receiptPremiumMsg" role="status" style="margin-top:12px;"></div>
+                  <form class="card-form receipt-form" id="receiptForm" novalidate>
+                    <label for="rcName">Your name
+                      <input id="rcName" name="rcName" type="text" autocomplete="name" placeholder="Your full name" />
+                    </label>
+                    <label for="rcMethod">Payment method
+                      <select id="rcMethod" name="rcMethod">
+                        <option value="JazzCash">JazzCash</option>
+                        <option value="Easypaisa">Easypaisa</option>
+                        <option value="Payoneer">Payoneer</option>
+                        <option value="Card">Card</option>
+                      </select>
+                    </label>
+                    <div class="card-row">
+                      <label for="rcAmount">Amount paid
+                        <input id="rcAmount" name="rcAmount" type="text" inputmode="decimal" placeholder="e.g. Rs 560 or $2" />
+                      </label>
+                      <label for="rcRef">Transaction / reference ID (if any)
+                        <input id="rcRef" name="rcRef" type="text" placeholder="Optional" />
+                      </label>
+                    </div>
+                    <label for="rcFile">Receipt file (image or PDF, max 10 MB)
+                      <input id="rcFile" name="rcFile" type="file" accept="image/*,.pdf,application/pdf" />
+                    </label>
+                    <button class="btn primary" type="submit" id="rcSubmitBtn" style="width:100%;">Upload receipt</button>
+                  </form>
+                  <div class="pay-msg" id="receiptMsg" role="status" aria-live="polite"></div>
+                  <div class="receipt-status" id="receiptStatus" aria-live="polite"></div>
                 </div>
                 <p style="color:var(--ink-soft);margin:10px 0 0;">After paying, select any paid quiz above and tap “I have paid” — access is switched on for 5 days once the payment is confirmed. Keep your Payoneer receipt as proof of payment.</p>
               </div>
@@ -1045,6 +1102,10 @@
                   <p>Send <b>$2</b> (or the PKR equivalent) via JazzCash to this account:<br>
                   Account number: <span class="pay-email">03026966693</span><br>
                   Email: <span class="pay-email">faisale1994@gmail.com</span></p>
+                  <div class="pay-qr">
+                    <img src="assets/jazzcash-qr.jpg" alt="JazzCash QR code for the MathsGuru account of Muhammad Faisal Ejaz, number ending 6693" loading="lazy" />
+                    <span>Scan to pay with JazzCash</span>
+                  </div>
                   <p>After sending, share your receipt / transaction ID as proof of payment. Access is switched on for <b>5 days</b> once the payment is confirmed — the same manual confirmation as Payoneer.</p>
                 </div>
                 <div class="pay-option">
@@ -1052,6 +1113,10 @@
                   <p>Send <b>$2</b> (or the PKR equivalent) via Easypaisa to this account:<br>
                   Account number: <span class="pay-email">03346966693</span><br>
                   Email: <span class="pay-email">faisale1994@gmail.com</span></p>
+                  <div class="pay-qr">
+                    <img src="assets/easypaisa-qr.jpg" alt="Easypaisa QR code for the MathsGuru account of Muhammad Faisal Ejaz, number ending 6693" loading="lazy" />
+                    <span>Scan to pay with Easypaisa</span>
+                  </div>
                   <p>After sending, share your receipt / transaction ID as proof of payment. Access is switched on for <b>5 days</b> once the payment is confirmed — the same manual confirmation as Payoneer.</p>
                 </div>
               </div>
@@ -1059,6 +1124,7 @@
                 <button class="btn primary" type="button" id="unlockBtn">I have paid — unlock my quizzes</button>
               </div>
               <p id="unlockMsg" style="color:var(--ink-soft);margin:10px 0 0;display:none;">Thank you! Payments to the Payoneer account above are checked manually, and your paid quizzes are unlocked for 5 days once the $2 payment is confirmed. If you have just paid, please keep your Payoneer receipt as proof of payment.</p>
+              <p style="color:var(--ink-soft);margin:10px 0 0;">Paid already? <a href="#receiptPanel">Upload your receipt</a> in the payment box above — once it is verified, your quizzes open on your next sign-in.</p>
             </div>
             <div id="quizPlay" hidden>
               <div class="quiz-meta">
@@ -1502,6 +1568,7 @@
     <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-storage-compat.js"></script>
 
     <script>
     (function () {
@@ -4909,6 +4976,13 @@
         ]
       };
       var FREE_TOPICS = { mixed: true, vectors: true };
+      /* Paid access granted by the owner after he verifies a payment
+         receipt: users/{uid}.premium === true in Firestore, with
+         users/{uid}.unlockedUntil still in the future when that field is
+         set. Filled in from Firestore by the accounts code below; stays
+         false until the signed-in student's account doc has been read. */
+      var paidUnlocked = false;
+      var paidUntilDate = null;
       var TOPIC_NAMES = { mixed: "Mixed FSc", vectors: "Vector-Valued Functions", domains: "Domains & Functions", calculus: "Calculus & Algebra", mdcat: "MDCAT Logical Reasoning", primary: "Primary Level", middle: "Middle Level", matric: "Matric Level", olevel: "O-Level", alevel: "A-Level", bs: "BS — Linear Algebra & Groups", algebra: "Algebra", trig: "Trigonometry", sequences: "Sequences & Series", probability: "Probability & Counting", matrices: "Matrices", fscnumbers: "FSc — Number Systems & Complex", fscsets: "FSc — Sets & Functions", fscquad: "FSc — Quadratic Equations", fscpartial: "FSc — Partial Fractions", fscbinomial: "FSc — Binomial Theorem", fsclimits: "FSc — Limits", fscdiff: "FSc — Differentiation", fscint: "FSc — Integration", fsclinprog: "FSc — Linear Programming", fscperm: "FSc — Permutations & Probability" };
       var quizTopic = "mixed", quizList = [], quizIdx = 0, quizScore = 0, quizAnswered = false;
 
@@ -4928,7 +5002,7 @@
         Array.prototype.forEach.call(document.querySelectorAll(".quiz-topic"), function (b) {
           b.setAttribute("aria-pressed", b.getAttribute("data-topic") === topic ? "true" : "false");
         });
-        var locked = !FREE_TOPICS[topic];
+        var locked = !FREE_TOPICS[topic] && !paidUnlocked;
         $("quizLock").hidden = !locked;
         $("quizStartBtn").disabled = locked;
         $("quizStartBtn").style.opacity = locked ? ".45" : "";
@@ -5033,7 +5107,7 @@
         $("quizNextBtn").hidden = false;
       }
       $("quizStartBtn").addEventListener("click", function () {
-        if (!FREE_TOPICS[quizTopic]) { $("quizLock").hidden = false; return; }
+        if (!FREE_TOPICS[quizTopic] && !paidUnlocked) { $("quizLock").hidden = false; return; }
         quizList = buildList(quizTopic);
         quizIdx = 0; quizScore = 0;
         showQuizScreen("play");
@@ -5144,6 +5218,8 @@
       } catch (e) { auth = null; }
       var db = null;
       try { db = firebase.firestore(); } catch (e) { db = null; }
+      var storage = null;
+      try { storage = firebase.storage(); } catch (e) { storage = null; }
       function noAuth(id) { showMsg(id, "Could not connect — check your internet connection and reload the page.", false); }
       /* My Courses: the course cards attached to the signed-in account
          (Firestore users/{uid}.courses). Passing null — signed out, no
@@ -5191,13 +5267,185 @@
               var d = snap.data() || {};
               var c = d.courses;
               applyMyCourses(Object.prototype.toString.call(c) === "[object Array]" && c.length ? c : null);
+              applyPaidAccess(d);
             } else {
               createUserDoc(user, user.displayName || "");
               applyMyCourses(DEFAULT_COURSES);
+              applyPaidAccess(null);
             }
-          }, function () { applyMyCourses(null); });
-        } catch (e) { applyMyCourses(null); }
+          }, function () { applyMyCourses(null); applyPaidAccess(null); });
+        } catch (e) { applyMyCourses(null); applyPaidAccess(null); }
       }
+      /* ---------- paid access: the owner's manual unlock flag ----------
+         Unlocking stays a MANUAL owner step — nothing on this page
+         verifies a payment by itself. To open a student's paid quizzes
+         after checking their receipt, the owner edits that student's
+         document in the Firebase console:
+           Firestore collection "users" -> document = the student's uid
+           premium        (boolean) = true
+           unlockedUntil  (timestamp, or ISO date string) = when access ends
+         The site reads those two fields with the rest of the user doc
+         (loadUserCourses) and honours them exactly like the verified-email
+         unlock: premium true + unlockedUntil in the future (or unset)
+         means the paid quizzes are open. */
+      function paidUntilFrom(d) {
+        var v = d ? d.unlockedUntil : null;
+        if (v === null || v === undefined || v === "") return null;
+        if (typeof v.toDate === "function") { try { return v.toDate(); } catch (e) { return null; } }
+        if (typeof v === "number") return new Date(v);
+        var t = Date.parse(v);
+        return isNaN(t) ? null : new Date(t);
+      }
+      function applyPaidAccess(d) {
+        var until = paidUntilFrom(d);
+        paidUnlocked = !!(d && d.premium === true && (!until || until.getTime() > Date.now()));
+        paidUntilDate = paidUnlocked ? until : null;
+        var msg = $("receiptPremiumMsg");
+        if (msg) {
+          if (paidUnlocked) {
+            msg.textContent = "✓ Your payment has been verified — all paid quizzes are unlocked" + (paidUntilDate ? " until " + paidUntilDate.toLocaleDateString() : "") + ".";
+            msg.className = "pay-msg show ok";
+          } else {
+            msg.textContent = "";
+            msg.className = "pay-msg";
+          }
+        }
+        Array.prototype.forEach.call(document.querySelectorAll(".quiz-topic"), function (b) {
+          if (FREE_TOPICS[b.getAttribute("data-topic")]) return;
+          if (paidUnlocked && b.textContent.indexOf("🔒") >= 0) b.textContent = b.textContent.replace("🔒", "✓");
+          if (!paidUnlocked && b.textContent.indexOf("✓") >= 0) b.textContent = b.textContent.replace("✓", "🔒");
+        });
+        selectTopic(quizTopic);
+      }
+      /* ---------- payment receipts ----------
+         A signed-in student uploads a receipt image/PDF to Firebase
+         Storage under receipts/{uid}/ and a record is created in the
+         Firestore "receipts" collection with status "pending". The owner
+         reviews submissions in the Firebase console (Firestore data +
+         Storage files) and unlocks by hand — see applyPaidAccess above.
+         If Storage has not been switched on for the project yet, the
+         upload fails and the student is told to email the receipt
+         instead; nothing is recorded as sent in that case. */
+      function receiptMsg(text, ok) {
+        var el = $("receiptMsg");
+        if (!el) return;
+        el.textContent = text;
+        el.className = "pay-msg show " + (ok ? "ok" : "err");
+      }
+      function prefillReceiptName() {
+        var user = auth ? auth.currentUser : null;
+        var el = $("rcName");
+        if (user && el && !el.value) el.value = user.displayName || "";
+      }
+      function receiptTime(v) {
+        if (v && typeof v.toDate === "function") { try { return v.toDate().getTime(); } catch (e) {} }
+        var t = Date.parse(v || "");
+        return isNaN(t) ? 0 : t;
+      }
+      function renderReceipts(list) {
+        var host = $("receiptStatus");
+        if (!host) return;
+        host.innerHTML = "";
+        if (!list.length) return;
+        var head = document.createElement("p");
+        head.style.cssText = "color:var(--ink-soft);margin:2px 0 0;font-weight:700;";
+        head.textContent = "Your receipt submissions";
+        host.appendChild(head);
+        list.forEach(function (r) {
+          var verified = r.status === "verified";
+          var item = document.createElement("div");
+          item.className = "receipt-item";
+          var top = document.createElement("div");
+          var b = document.createElement("b");
+          b.textContent = (r.method || "Payment") + (r.amount ? " — " + r.amount : "");
+          var badge = document.createElement("span");
+          badge.className = "receipt-badge " + (verified ? "verified" : "pending");
+          badge.textContent = verified ? "Verified ✓" : "Pending review";
+          top.appendChild(b);
+          top.appendChild(badge);
+          item.appendChild(top);
+          var t = receiptTime(r.createdAt);
+          var meta = document.createElement("div");
+          meta.textContent = (t ? "Sent " + new Date(t).toLocaleDateString() + ". " : "") + (verified
+            ? "Your paid quizzes are open — if a quiz still shows locked, sign out and sign in again."
+            : "Waiting for verification — your quizzes open once it is verified.");
+          item.appendChild(meta);
+          host.appendChild(item);
+        });
+      }
+      function loadReceipts(user) {
+        prefillReceiptName();
+        var host = $("receiptStatus");
+        if (!db || !user) { if (host) host.innerHTML = ""; return; }
+        try {
+          db.collection("receipts").where("uid", "==", user.uid).get().then(function (qs) {
+            var list = [];
+            qs.forEach(function (doc) { list.push(doc.data() || {}); });
+            list.sort(function (a, b2) { return receiptTime(b2.createdAt) - receiptTime(a.createdAt); });
+            renderReceipts(list.slice(0, 5));
+          }, function () { /* the student's own submissions could not be read — stay silent */ });
+        } catch (e) {}
+      }
+      (function () {
+        var form = $("receiptForm");
+        if (!form) return;
+        form.addEventListener("submit", function (ev) {
+          ev.preventDefault();
+          var user = auth ? auth.currentUser : null;
+          if (!user) { receiptMsg("Please sign in first, then upload your receipt.", false); return; }
+          var name = $("rcName").value.trim();
+          var method = $("rcMethod").value;
+          var amount = $("rcAmount").value.trim();
+          var refId = $("rcRef").value.trim();
+          var file = $("rcFile").files && $("rcFile").files[0];
+          if (name.length < 2) { receiptMsg("Please enter your name.", false); return; }
+          if (!amount) { receiptMsg("Please enter the amount you paid.", false); return; }
+          if (!file) { receiptMsg("Please choose your receipt file — a screenshot/photo or a PDF.", false); return; }
+          var isPdf = file.type === "application/pdf" || /\.pdf$/i.test(file.name);
+          var isImg = file.type.indexOf("image/") === 0;
+          if (!isPdf && !isImg) { receiptMsg("That file is not an image or a PDF — please choose your receipt screenshot or PDF.", false); return; }
+          if (file.size > 10 * 1024 * 1024) { receiptMsg("That file is larger than 10 MB — please send a smaller screenshot or PDF.", false); return; }
+          if (!storage || !db) { receiptMsg("Receipt upload is not available right now — please email your receipt to faisale1994@gmail.com instead, and your access will be opened once it is checked.", false); return; }
+          var btn = $("rcSubmitBtn");
+          btn.disabled = true;
+          btn.textContent = "Uploading…";
+          var safeName = (file.name || "receipt").replace(/[^\w.\-]+/g, "_").slice(-60);
+          var path = "receipts/" + user.uid + "/" + Date.now() + "-" + safeName;
+          function fail(err) {
+            btn.disabled = false;
+            btn.textContent = "Upload receipt";
+            var code = err && err.code ? String(err.code) : "";
+            if (code.indexOf("storage/") === 0) {
+              receiptMsg("Your receipt could not be uploaded — receipt uploads are not switched on yet. Please email your receipt to faisale1994@gmail.com instead, and your access will be opened once it is checked.", false);
+            } else {
+              receiptMsg("Something went wrong while sending your receipt — check your internet connection and try again, or email it to faisale1994@gmail.com.", false);
+            }
+          }
+          var ref;
+          try { ref = storage.ref().child(path); } catch (e) { fail(e); return; }
+          ref.put(file).then(function () {
+            return db.collection("receipts").add({
+              uid: user.uid,
+              email: user.email || "",
+              name: name,
+              method: method,
+              amount: amount,
+              referenceId: refId,
+              filePath: path,
+              fileName: file.name || "",
+              status: "pending",
+              createdAt: new Date().toISOString()
+            });
+          }).then(function () {
+            btn.disabled = false;
+            btn.textContent = "Upload receipt";
+            receiptMsg("Receipt received — thank you! It is now pending review. Once your payment is verified, your paid quizzes will open here on your next sign-in.", true);
+            form.reset();
+            prefillReceiptName();
+            loadReceipts(user);
+          }, fail);
+        });
+      })();
       if (auth) {
         auth.onAuthStateChanged(function (user) {
           if (user) {
@@ -5206,6 +5454,7 @@
               showApp();
               markUserVerified(user);
               loadUserCourses(user);
+              loadReceipts(user);
             } else {
               /* Signed in but the email is not verified yet: the site
                  stays locked on the verify screen. */
@@ -5214,6 +5463,8 @@
           } else {
             setLoggedOut();
             applyMyCourses(null);
+            applyPaidAccess(null);
+            loadReceipts(null);
             if (document.body.classList.contains("gate-auth")) document.body.classList.add("gate-locked");
             else showCover();
           }
@@ -5274,6 +5525,7 @@
           }
           showApp();
           loadUserCourses(cred.user);
+          loadReceipts(cred.user);
           showMsg("loginMsg", "Welcome back, " + nm + "! You are logged in.", true);
         }).catch(function (err) { showMsg("loginMsg", authError(err, true), false); });
       });
@@ -5281,6 +5533,8 @@
         if (auth) auth.signOut();
         setLoggedOut();
         applyMyCourses(null);
+        applyPaidAccess(null);
+        loadReceipts(null);
         showCover();
       });
       /* Verify-your-email screen actions. */
@@ -5293,6 +5547,7 @@
             setLoggedIn(u.displayName || u.email, u.email);
             showApp();
             loadUserCourses(u);
+            loadReceipts(u);
           } else {
             showMsg("verifyMsg", "Not verified yet — check your inbox and spam folder, click the link in the email, then press Continue again.", false);
           }
@@ -5327,6 +5582,8 @@
         if (auth) auth.signOut();
         setLoggedOut();
         applyMyCourses(null);
+        applyPaidAccess(null);
+        loadReceipts(null);
         showCover();
       });
       /* Sign In / Sign Up screen switch links + Forgot Password (real reset email). */
