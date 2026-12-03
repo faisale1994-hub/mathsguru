@@ -737,7 +737,7 @@
             </a>
             <a class="dash-card" href="#statistics">
               <span class="dash-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M8 17v-6"/><path d="M13 17V7"/><path d="M18 17v-9"/></svg></span>
-              <span class="dash-text"><b>Statistics (FSc)</b><small>Class 12 Statistics course — Chapters 10–17 with notes</small></span>
+              <span class="dash-text"><b>Statistics (FSc)</b><small>Class 11 &amp; 12 Statistics courses with chapter notes</small></span>
               <span class="dash-arrow" aria-hidden="true">›</span>
             </a>
           </div>
@@ -774,8 +774,8 @@
 
         <section class="block" id="statistics" aria-labelledby="statistics-heading">
           <div class="sec-head">
-            <h2 id="statistics-heading">📊 Statistics — Class 12 Course</h2>
-            <p>Statistics as a full course, in the same style as the Maths courses: <b>Class 12 Statistics, Chapters 10–17</b>. Open the course, pick a chapter, then use its tabs: <b>Chapters</b> for the chapter's notes — <b>Theory</b>, <b>Numericals</b> and <b>Short Questions</b> PDFs — with <b>Exercise PDFs</b>, <b>Worked Examples</b>, <b>Exercise MCQs</b> and <b>Lectures</b> being added chapter by chapter.</p>
+            <h2 id="statistics-heading">📊 Statistics — Class 11 &amp; 12 Courses</h2>
+            <p>Statistics as full courses, in the same style as the Maths courses: <b>Class 11 Statistics, Chapters 1–9</b> and <b>Class 12 Statistics, Chapters 10–17</b>. Open a course, pick a chapter, then use its tabs: <b>Chapters</b> for the chapter's notes — <b>Theory</b>, <b>Numericals</b> and <b>Short Questions</b> PDFs — with <b>Exercise PDFs</b>, <b>Worked Examples</b>, <b>Exercise MCQs</b> and <b>Lectures</b> being added chapter by chapter.</p>
           </div>
           <div id="statsCourseList"></div>
         </section>
@@ -6309,6 +6309,9 @@
          kind) without any redesign. */
       var STATS_COURSE = {
         title: "Statistics 12 — Class 12 Statistics (FSc): 8 chapters",
+        cardTitle: "Statistics 12",
+        cardMeta: "Class 12 Statistics (FSc)",
+        base: "https://faisale1994-hub.github.io/mathsguru/assets/statistics/",
         chapters: [
           { n: 10, title: "Normal Distribution", notes: [["Theory", "stats-ch10-theory.pdf"], ["Numericals", "stats-ch10-numericals.pdf"], ["Short Questions", "stats-ch10-shorts.pdf"]] },
           { n: 11, title: "Sampling Techniques", notes: [["Theory", "stats-ch11-theory.pdf"], ["Numericals", "stats-ch11-numericals.pdf"], ["Short Questions", "stats-ch11-shorts.pdf"]] },
@@ -6320,10 +6323,31 @@
           { n: 17, title: "Orientation of Computers", notes: [["Short Questions", "stats-ch17-shorts.pdf"]] }
         ]
       };
+      /* Statistics 11 mirrors Statistics 12 exactly — same course card,
+         same five tabs, same expandable chapter rows and the same honest
+         "Coming soon" empty states on the other four tabs. Chapters 1
+         and 2 have no Numericals in the notes, and Chapters 7 & 8 share
+         one combined row. Its notes PDFs live in assets/statistics11/
+         and open in the same in-page PDF reader. */
+      var STATS11_COURSE = {
+        title: "Statistics 11 — Class 11 Statistics (FSc): 8 chapters",
+        cardTitle: "Statistics 11",
+        cardMeta: "Class 11 Statistics (FSc)",
+        base: "assets/statistics11/",
+        chapters: [
+          { n: 1, title: "Introduction to Statistics", notes: [["Theory", "stats11-ch01-theory.pdf"], ["Shorts", "stats11-ch01-shorts.pdf"]] },
+          { n: 2, title: "Presentation of Data", notes: [["Theory", "stats11-ch02-theory.pdf"], ["Shorts", "stats11-ch02-shorts.pdf"]] },
+          { n: 3, title: "Measures of Location", notes: [["Theory", "stats11-ch03-theory.pdf"], ["Numericals", "stats11-ch03-numericals.pdf"], ["Shorts", "stats11-ch03-shorts.pdf"]] },
+          { n: 4, title: "Measures of Dispersion", notes: [["Theory", "stats11-ch04-theory.pdf"], ["Numericals", "stats11-ch04-numericals.pdf"], ["Shorts", "stats11-ch04-shorts.pdf"]] },
+          { n: 5, title: "Index Numbers", notes: [["Theory", "stats11-ch05-theory.pdf"], ["Numericals", "stats11-ch05-numericals.pdf"], ["Shorts", "stats11-ch05-shorts.pdf"]] },
+          { n: 6, title: "Probability", notes: [["Theory", "stats11-ch06-theory.pdf"], ["Numericals", "stats11-ch06-numericals.pdf"], ["Shorts", "stats11-ch06-shorts.pdf"]] },
+          { n: "7 & 8", title: "Random Variables & Probability Distributions", notes: [["Theory", "stats11-ch07-08-theory.pdf"], ["Numericals", "stats11-ch07-08-numericals.pdf"], ["Shorts", "stats11-ch07-08-shorts.pdf"]] },
+          { n: 9, title: "Binomial and Hypergeometric Probability Distributions", notes: [["Theory", "stats11-ch09-theory.pdf"], ["Numericals", "stats11-ch09-numericals.pdf"], ["Shorts", "stats11-ch09-shorts.pdf"]] }
+        ]
+      };
       (function renderStatsCourse() {
         var host = $("statsCourseList");
         if (!host) return;
-        var GH_STATS_BASE = "https://faisale1994-hub.github.io/mathsguru/assets/statistics/";
         var BOOKS_SVG = '<svg viewBox="0 0 150 96" role="img" aria-label="A set of maths books">'
           + '<rect x="18" y="26" width="40" height="56" rx="4" fill="#57a8dc"/>'
           + '<rect x="24" y="26" width="5" height="56" fill="#2f8fc9"/>'
@@ -6338,12 +6362,12 @@
           + '</svg>';
         var DOC_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M14 2v6h6"/></svg>';
 
-        function notesCount() {
+        function notesCount(course) {
           var n = 0;
-          STATS_COURSE.chapters.forEach(function (ch) { n += ch.notes.length; });
+          course.chapters.forEach(function (ch) { n += ch.notes.length; });
           return n;
         }
-        function entryRow(label, sub, file) {
+        function entryRow(label, sub, file, base) {
           var li = document.createElement("li");
           li.className = "entry-row"; li.setAttribute("data-kind", "chapter");
           var icon = document.createElement("span"); icon.className = "entry-icon"; icon.setAttribute("aria-hidden", "true"); icon.innerHTML = DOC_ICON;
@@ -6352,11 +6376,11 @@
           var small = document.createElement("small"); small.textContent = sub;
           text.appendChild(b); text.appendChild(small);
           var a = document.createElement("button"); a.type = "button"; a.className = "open-pill";
-          a.setAttribute("data-view-pdf", GH_STATS_BASE + file); a.setAttribute("data-view-title", label); a.textContent = "Open";
+          a.setAttribute("data-view-pdf", base + file); a.setAttribute("data-view-title", label); a.textContent = "Open";
           li.appendChild(icon); li.appendChild(text); li.appendChild(a);
           return li;
         }
-        function chapterRow(ch) {
+        function chapterRow(course, ch) {
           var row = document.createElement("div"); row.className = "chapter-row";
           var head = document.createElement("div"); head.className = "chapter-head";
           var titleBtn = document.createElement("button"); titleBtn.type = "button"; titleBtn.className = "chapter-head-text";
@@ -6371,7 +6395,7 @@
           head.appendChild(titleBtn); head.appendChild(toggle);
           var body = document.createElement("ul"); body.className = "entry-list"; body.hidden = true;
           ch.notes.forEach(function (nt) {
-            body.appendChild(entryRow(nt[0] + " — Notes", "Chapter " + ch.n + " notes PDF · " + nt[0], nt[1]));
+            body.appendChild(entryRow(nt[0] + " — Notes", "Chapter " + ch.n + " notes PDF · " + nt[0], nt[1], course.base));
           });
           var empty = document.createElement("li"); empty.className = "entry-empty"; empty.hidden = true;
           body.appendChild(empty);
@@ -6416,7 +6440,7 @@
         }
         var grid = document.createElement("div"); grid.className = "courses-grid";
         var detail = document.createElement("div"); detail.className = "course-detail"; detail.hidden = true;
-        function openCourse() {
+        function openCourse(course) {
           detail.innerHTML = "";
           var bar = document.createElement("div"); bar.className = "course-bar";
           var back = document.createElement("button"); back.type = "button"; back.className = "course-back";
@@ -6431,9 +6455,9 @@
           });
           var banner = document.createElement("div"); banner.className = "course-banner"; banner.innerHTML = BOOKS_SVG;
           var main = document.createElement("div"); main.className = "course-main";
-          var title = document.createElement("h3"); title.className = "course-title"; title.textContent = STATS_COURSE.title;
+          var title = document.createElement("h3"); title.className = "course-title"; title.textContent = course.title;
           var info = document.createElement("div"); info.className = "course-info";
-          [["Board", "PECTAA · All Punjab Board"], ["Chapters", String(STATS_COURSE.chapters.length)], ["Notes PDFs", String(notesCount())]].forEach(function (pair) {
+          [["Board", "PECTAA · All Punjab Board"], ["Chapters", String(course.chapters.length)], ["Notes PDFs", String(notesCount(course))]].forEach(function (pair) {
             var d = document.createElement("div");
             var s = document.createElement("span"); s.textContent = pair[0];
             var b = document.createElement("b"); b.textContent = pair[1];
@@ -6442,7 +6466,7 @@
           var tabs = document.createElement("div"); tabs.className = "course-tabs";
           tabs.setAttribute("role", "tablist"); tabs.setAttribute("aria-label", "Course content");
           var listWrap = document.createElement("div"); listWrap.className = "chapter-list";
-          STATS_COURSE.chapters.forEach(function (ch) { listWrap.appendChild(chapterRow(ch)); });
+          course.chapters.forEach(function (ch) { listWrap.appendChild(chapterRow(course, ch)); });
           [["chapter", "Chapters"], ["exsol", "Exercise PDFs"], ["examples", "Worked Examples"], ["exmcq", "Exercise MCQs"], ["lecture", "Lectures"]].forEach(function (t, idx) {
             var btn = document.createElement("button"); btn.type = "button"; btn.className = "course-tab"; btn.textContent = t[1];
             btn.setAttribute("data-tab-kind", t[0]);
@@ -6461,17 +6485,19 @@
           grid.hidden = true; detail.hidden = false;
           detail.scrollIntoView({ behavior: "smooth", block: "start" });
         }
-        var card = document.createElement("article"); card.className = "course-card";
-        var banner = document.createElement("div"); banner.className = "course-banner"; banner.innerHTML = BOOKS_SVG;
-        var bodyEl = document.createElement("div"); bodyEl.className = "course-body";
-        var h = document.createElement("h3"); h.textContent = "Statistics 12";
-        var meta = document.createElement("p"); meta.className = "course-meta";
-        meta.textContent = "Class 12 Statistics (FSc) · " + STATS_COURSE.chapters.length + " chapters · " + notesCount() + " notes PDFs";
-        var open = document.createElement("button"); open.type = "button"; open.className = "btn primary course-open"; open.textContent = "Open Course";
-        open.addEventListener("click", openCourse);
-        bodyEl.appendChild(h); bodyEl.appendChild(meta); bodyEl.appendChild(open);
-        card.appendChild(banner); card.appendChild(bodyEl);
-        grid.appendChild(card);
+        [STATS11_COURSE, STATS_COURSE].forEach(function (course) {
+          var card = document.createElement("article"); card.className = "course-card";
+          var banner = document.createElement("div"); banner.className = "course-banner"; banner.innerHTML = BOOKS_SVG;
+          var bodyEl = document.createElement("div"); bodyEl.className = "course-body";
+          var h = document.createElement("h3"); h.textContent = course.cardTitle;
+          var meta = document.createElement("p"); meta.className = "course-meta";
+          meta.textContent = course.cardMeta + " · " + course.chapters.length + " chapters · " + notesCount(course) + " notes PDFs";
+          var open = document.createElement("button"); open.type = "button"; open.className = "btn primary course-open"; open.textContent = "Open Course";
+          open.addEventListener("click", function () { openCourse(course); });
+          bodyEl.appendChild(h); bodyEl.appendChild(meta); bodyEl.appendChild(open);
+          card.appendChild(banner); card.appendChild(bodyEl);
+          grid.appendChild(card);
+        });
         host.appendChild(grid); host.appendChild(detail);
       })();
 
