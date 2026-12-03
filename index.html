@@ -231,7 +231,7 @@
       .topic-card p { margin: 0; color: var(--ink-soft); font-size: .94rem; }
       .topic-card .try { display: inline-block; margin-top: 12px; font-weight: 700; font-size: .88rem; color: var(--accent); }
 
-      /* Lessons */
+      /* Worked articles */
       article.lesson { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 28px; margin-top: 22px; box-shadow: var(--shadow); }
       article.lesson .lesson-tag { display: inline-block; background: var(--accent-soft); color: var(--accent-dark); font-weight: 700; font-size: .76rem; letter-spacing: .05em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
       article.lesson h3 { font-size: 1.5rem; font-weight: 800; margin-top: 13px; color: var(--ink); }
@@ -485,6 +485,9 @@
       .open-pill:hover { background: var(--accent-dark); }
       .entry-empty { padding: 10px 0 4px; color: var(--ink-soft); font-size: .93rem; border-top: 1px solid var(--line); }
       .entry-empty:first-child { border-top: none; }
+      .entry-row.entry-mcq { display: block; }
+      .exmcq-head { color: var(--ink-soft); font-size: .93rem; margin: 2px 0 4px; }
+      .exmcq-ex-head { font-size: 1.02rem; font-weight: 800; color: var(--accent-dark); margin: 18px 0 0; }
       @media (max-width: 640px) {
         .course-main { padding: 16px 14px 20px; }
         .course-info { gap: 12px 20px; }
@@ -559,7 +562,6 @@
           <a href="#all-maths">All Maths</a>
           <a href="#books">Files</a>
           <a href="#mcq-book">MCQ Book</a>
-          <a href="#lessons">Lessons</a>
           <a href="#quiz">Quiz</a>
           <a href="#mdcat">MDCAT</a>
           <a href="#ugc-net">UGC NET</a>
@@ -721,25 +723,15 @@
               <span class="dash-text"><b>Statistics (FSc)</b><small>Class 11 &amp; 12 statistics topics with notes</small></span>
               <span class="dash-arrow" aria-hidden="true">›</span>
             </a>
-            <a class="dash-card" href="#lessons">
-              <span class="dash-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.2l6 3.8-6 3.8z" fill="currentColor" stroke="none"/></svg></span>
-              <span class="dash-text"><b>Lessons</b><small>Worked lessons — Exercise 11.1, eˣ, calculus &amp; more</small></span>
-              <span class="dash-arrow" aria-hidden="true">›</span>
-            </a>
           </div>
         </section>
 
         <section class="block" aria-labelledby="topics-heading">
           <div class="sec-head">
             <h2 id="topics-heading">🗂️ All maths topics — the complete library</h2>
-            <p>Every branch of maths is on MathsGuru now: the full Class 11 &amp; Class 12 syllabus, plus Linear Algebra and Group Theory. Start with the most-visited lessons, or browse the <a href="#all-maths">complete All Maths library</a> below.</p>
+            <p>Every branch of maths is on MathsGuru now: the full Class 11 &amp; Class 12 syllabus, plus Linear Algebra and Group Theory. Browse the <a href="#all-maths">complete All Maths library</a> below.</p>
           </div>
           <div class="topic-grid">
-            <a class="topic-card" href="#domain-of-ex">
-              <h3>📈 Domain of e<sup>x</sup></h3>
-              <p>Why eˣ is defined for every real number, its range, and how its graph behaves.</p>
-              <span class="try">Read the lesson →</span>
-            </a>
             <a class="topic-card" href="#quiz">
               <h3>✍️ Test Yourself — Maths Quiz</h3>
               <p>Multiple-choice questions on every topic — algebra, trigonometry, calculus, matrices, probability and more — with instant feedback and a final score.</p>
@@ -755,16 +747,6 @@
               <p>The complete Class 12 MCQ book: Units 1–11, Exercises 1.1 to 11.3 — every question with four options and the book's answer key, as interactive practice.</p>
               <span class="try">Practise the MCQs →</span>
             </a>
-            <a class="topic-card" href="#linear-algebra">
-              <h3>🔢 Linear Algebra</h3>
-              <p>Vector spaces, linear independence, eigenvalues &amp; eigenvectors and solving systems of equations — with fully worked examples.</p>
-              <span class="try">Read the lesson →</span>
-            </a>
-            <a class="topic-card" href="#group-theory">
-              <h3>🔷 Group Theory</h3>
-              <p>Groups, subgroups, cyclic groups and Lagrange's theorem — the axioms explained with checked examples.</p>
-              <span class="try">Read the lesson →</span>
-            </a>
             <a class="topic-card" href="#qualitative-reasoning">
               <h3>🧠 Qualitative Reasoning</h3>
               <p>Reasoning about the physical world with signs and landmarks instead of equations — the boiling-water and Challenger examples, the four qualitative representations, and free PDF notes.</p>
@@ -778,233 +760,10 @@
           </div>
         </section>
 
-        <section class="block" id="lessons" aria-labelledby="lessons-heading">
-          <div class="sec-head">
-            <h2 id="lessons-heading">📘 Worked lessons</h2>
-            <p>Complete, step-by-step solutions — the same method MathsGuru uses in the solver above.</p>
-          </div>
-
-          <article class="lesson" id="exercise-11-1" aria-labelledby="ex111-heading">
-            <span class="lesson-tag">Class 12 · Chapter 11 · Punjab Board</span>
-            <h3 id="ex111-heading">Exercise 11.1 — Vector-Valued Functions (Solutions)</h3>
-            <p class="lesson-sub">A vector-valued function <span class="math"><span class="vec">r</span>(t) = x(t) î + y(t) ĵ</span> (in 2D) or <span class="math"><span class="vec">r</span>(t) = x(t) î + y(t) ĵ + z(t) k̂</span> (in 3D) gives the position of a moving point at time <span class="math">t</span>. Here is every question of Exercise 11.1 solved.</p>
-            <p style="margin-top:14px;"><button class="btn" type="button" data-notes="ex111">Download PDF notes for this lesson</button></p>
-
-            <div class="qa">
-              <h4><span class="qno">Q1.</span> Give two real-life examples where vector-valued functions are necessary.</h4>
-              <p><b>Example 1 — A satellite in orbit.</b> A satellite moving around the Earth in a circular orbit has the vector-valued function</p>
-              <span class="fx"><span class="vec">r</span>(t) = R cos(wt) î + R sin(wt) ĵ + 0 k̂</span>
-              <p>where <span class="math">R</span> is the radius of the orbit and <span class="math">w</span> is the angular velocity.</p>
-              <p><b>Example 2 — A thrown ball.</b> If a ball is thrown at an angle <span class="math">θ</span> with initial velocity <span class="math">V<sub>0</sub></span>, its position is</p>
-              <span class="fx"><span class="vec">r</span>(t) = (V<sub>0</sub> cos θ · t) î + (V<sub>0</sub> sin θ · t − ½ g t<sup>2</sup>) ĵ</span>
-            </div>
-
-            <div class="qa">
-              <h4><span class="qno">Q2.</span> Construct a vector function for a particle moving in a circle.</h4>
-              <p>The position vector <span class="math"><span class="vec">r</span>(t)</span> in 2D is <span class="math"><span class="vec">r</span>(t) = x(t) î + y(t) ĵ</span>. For a particle moving in a circle with angular velocity <span class="math">w</span>, radius <span class="math">r</span>, centred at the origin:</p>
-              <span class="fx">x(t) = r cos(wt), &nbsp; y(t) = r sin(wt)</span>
-              <div class="result"><b>Position vector</b><span class="vec">r</span>(t) = r cos(wt) î + r sin(wt) ĵ</div>
-            </div>
-
-            <div class="qa">
-              <h4><span class="qno">Q3.</span> Write a vector function for a car moving along a parabolic path.</h4>
-              <p>The position vector in 2D is <span class="math"><span class="vec">r</span>(t) = x(t) î + y(t) ĵ</span>. If a car moves along the standard vertical parabolic path <span class="math">y = x<sup>2</sup></span>, take <span class="math">x(t) = t</span> and <span class="math">y(t) = t<sup>2</sup></span>.</p>
-              <div class="result"><b>Position vector</b><span class="vec">r</span>(t) = t î + t<sup>2</sup> ĵ</div>
-            </div>
-
-            <div class="qa">
-              <h4><span class="qno">Q4.</span> Create a 3D vector function for a drone flying upward in a spiral.</h4>
-              <p>The position vector in 3D is <span class="math"><span class="vec">r</span>(t) = x(t) î + y(t) ĵ + z(t) k̂</span>. The drone moves in a circle horizontally while climbing upward, so <span class="math">x(t) = R cos(wt)</span>, <span class="math">y(t) = R sin(wt)</span>, <span class="math">z(t) = bt</span> — where <span class="math">R</span> is the radius of the circle, <span class="math">w</span> is the angular velocity, <span class="math">b</span> is the vertical climb rate and <span class="math">t</span> is time.</p>
-              <div class="result"><b>Position vector</b><span class="vec">r</span>(t) = R cos(wt) î + R sin(wt) ĵ + bt k̂</div>
-            </div>
-
-            <div class="qa">
-              <h4><span class="qno">Q5.</span> Given x(t) = t<sup>2</sup> + 1, y(t) = √t, construct <span class="vec">r</span>(t).</h4>
-              <p>Write <span class="math"><span class="vec">r</span>(t) = x(t) î + y(t) ĵ</span> and substitute the components:</p>
-              <div class="result"><b>Answer</b><span class="vec">r</span>(t) = (t<sup>2</sup> + 1) î + √t ĵ</div>
-            </div>
-
-            <div class="qa">
-              <h4><span class="qno">Q6.</span> Given x(t) = <span class="frac"><span>1</span><span>t + 4</span></span>, y(t) = ln √t, z(t) = sec<sup>−1</sup>(t), construct <span class="vec">r</span>(t).</h4>
-              <p>Write <span class="math"><span class="vec">r</span>(t) = x(t) î + y(t) ĵ + z(t) k̂</span> and substitute the components:</p>
-              <div class="result"><b>Answer</b><span class="vec">r</span>(t) = <span class="frac"><span>1</span><span>t + 4</span></span> î + ln √t ĵ + sec<sup>−1</sup>(t) k̂</div>
-            </div>
-
-            <div class="qa">
-              <h4><span class="qno">Q7(i).</span> Find the domain and range of <span class="vec">r</span>(t) = √t î + ln t ĵ.</h4>
-              <p><b>Domain.</b> The domain is the set of all <span class="math">t</span> for which both components are defined: <span class="math">x = √t</span> needs <span class="math">t ≥ 0</span>, and <span class="math">y = ln t</span> needs <span class="math">t &gt; 0</span>. Taking the common values:</p>
-              <div class="result"><b>Domain</b>(0, ∞)</div>
-              <p><b>Range.</b> From <span class="math">x = √t</span> with <span class="math">t &gt; 0</span>, we get <span class="math">x<sup>2</sup> = t</span> with <span class="math">x &gt; 0</span>. Then <span class="math">y = ln t = ln x<sup>2</sup> = 2 ln x</span>.</p>
-              <div class="result"><b>Range</b>{ (x, y) : y = 2 ln x, x &gt; 0 }</div>
-            </div>
-
-            <div class="qa">
-              <h4><span class="qno">Q7(ii).</span> Find the domain and range of <span class="vec">r</span>(t) = cos t î + sin t ĵ.</h4>
-              <p><b>Domain.</b> Both <span class="math">x = cos t</span> and <span class="math">y = sin t</span> are defined for every real <span class="math">t</span>:</p>
-              <div class="result"><b>Domain</b>R (all real numbers)</div>
-              <p><b>Range.</b> Add the squares of the components: <span class="math">x<sup>2</sup> + y<sup>2</sup> = cos<sup>2</sup> t + sin<sup>2</sup> t = 1</span>.</p>
-              <div class="result"><b>Range</b>{ (x, y) : x<sup>2</sup> + y<sup>2</sup> = 1 } — the unit circle</div>
-            </div>
-          </article>
-
-          <article class="lesson" id="domain-of-ex" aria-labelledby="ex-heading">
-            <span class="lesson-tag">Functions · FSc Maths</span>
-            <h3 id="ex-heading">Domain of e<sup>x</sup> — Explained with Graph</h3>
-            <p class="lesson-sub">One of the most-asked FSc questions: for which values of <span class="math">x</span> is <span class="math">e<sup>x</sup></span> defined?</p>
-            <p style="margin-top:14px;"><button class="btn" type="button" data-notes="ex">Download PDF notes for this lesson</button></p>
-
-            <div class="qa">
-              <h4>Step 1 — What the function means</h4>
-              <p><span class="math">e<sup>x</sup></span> means the constant <span class="math">e ≈ 2.718</span> raised to the power <span class="math">x</span>. A positive base can be raised to <i>any</i> real power — positive, negative, zero, or fractional.</p>
-              <h4>Step 2 — Check the special cases</h4>
-              <span class="fx">e<sup>0</sup> = 1, &nbsp; e<sup>1</sup> = e ≈ 2.718, &nbsp; e<sup>−1</sup> = 1/e ≈ 0.368, &nbsp; e<sup>1/2</sup> = √e ≈ 1.649</span>
-              <p>Every real exponent gives a valid, positive answer — there is no value of <span class="math">x</span> that breaks the function (no division by zero, no square root of a negative, no logarithm involved).</p>
-              <h4>Step 3 — State the domain and range</h4>
-              <div class="result"><b>Domain</b>All real numbers: (−∞, ∞), i.e. x ∈ R</div>
-              <div class="result"><b>Range</b>(0, ∞) — e<sup>x</sup> is always positive; it approaches 0 as x → −∞ but never reaches it, and grows without bound as x → ∞.</div>
-              <figure class="graph-box">
-                <svg viewBox="0 0 420 260" width="420" height="260" role="img" aria-label="Graph of y equals e to the x, crossing the y-axis at 1 and rising steeply to the right">
-                  <line x1="30" y1="210" x2="400" y2="210" stroke="currentColor" stroke-opacity=".45" stroke-width="1.5"/>
-                  <line x1="150" y1="15" x2="150" y2="245" stroke="currentColor" stroke-opacity=".45" stroke-width="1.5"/>
-                  <path d="M 34 207 C 110 205, 138 200, 150 190 C 168 174, 178 130, 196 96 C 214 62, 232 34, 246 16" fill="none" stroke="#1b7ec2" stroke-width="3" stroke-linecap="round"/>
-                  <circle cx="150" cy="190" r="4.5" fill="#d98e1c"/>
-                  <text x="158" y="184" font-size="13" fill="currentColor">(0, 1)</text>
-                  <text x="252" y="30" font-size="15" font-style="italic" fill="currentColor">y = eˣ</text>
-                  <text x="392" y="228" font-size="13" fill="currentColor">x</text>
-                  <text x="158" y="30" font-size="13" fill="currentColor">y</text>
-                  <line x1="30" y1="206" x2="400" y2="206" stroke="#d98e1c" stroke-width="1.4" stroke-dasharray="5 5"/>
-                  <text x="34" y="198" font-size="12" fill="currentColor">y → 0 as x → −∞</text>
-                </svg>
-                <figcaption>The graph of y = eˣ: defined for every real x, always above the x-axis, passing through (0, 1).</figcaption>
-              </figure>
-            </div>
-          </article>
-
-          <article class="lesson" id="linear-algebra" aria-labelledby="linalg-heading">
-            <span class="lesson-tag">BS / University · Linear Algebra</span>
-            <h3 id="linalg-heading">Linear Algebra — Systems, Vector Spaces &amp; Eigenvalues</h3>
-            <p class="lesson-sub">Linear algebra is the maths of vectors, matrices and linear equations — the backbone of BS mathematics, physics, computer science and data science.</p>
-            <p style="margin-top:14px;"><button class="btn" type="button" data-notes="bs-linalg">Download PDF notes for this lesson</button></p>
-
-            <div class="qa">
-              <h4>1 · Solving a system of linear equations</h4>
-              <p>Solve: <span class="math">2x + y = 5</span> and <span class="math">x − y = 1</span>. <b>Reasoning:</b> the y-terms cancel if we add the equations (elimination).</p>
-              <span class="fx">Adding: 3x = 6 &nbsp;⇒&nbsp; x = 2. &nbsp; Then 2 − y = 1 &nbsp;⇒&nbsp; y = 1.</span>
-              <div class="result"><b>Answer — check: 2(2)+1 = 5 ✓ and 2−1 = 1 ✓</b>x = 2, &nbsp; y = 1</div>
-            </div>
-
-            <div class="qa">
-              <h4>2 · Determinant and inverse of a 2×2 matrix</h4>
-              <p>For <span class="math">A = [[a, b], [c, d]]</span>, <span class="math">det A = ad − bc</span>, and if <span class="math">det A ≠ 0</span> then <span class="math">A<sup>−1</sup> = (1/det A) [[d, −b], [−c, a]]</span>. Example: <span class="math">A = [[4, 7], [2, 6]]</span>:</p>
-              <span class="fx">det A = (4)(6) − (7)(2) = 24 − 14 = 10</span>
-              <div class="result"><b>Inverse</b>A<sup>−1</sup> = (1/10) [[6, −7], [−2, 4]] — check: A·A<sup>−1</sup> = I ✓</div>
-            </div>
-
-            <div class="qa">
-              <h4>3 · Vector spaces and linear independence</h4>
-              <p>A <b>vector space</b> is a set of vectors closed under addition and scalar multiplication (R², R³ are the standard examples; dim R³ = 3). Vectors are <b>linearly independent</b> if none is a combination of the others. Example: (1, 2) and (2, 4) are <b>dependent</b>, because (2, 4) = 2 × (1, 2). But (1, 0) and (0, 1) are independent — they form a <b>basis</b> of R².</p>
-            </div>
-
-            <div class="qa">
-              <h4>4 · Eigenvalues and eigenvectors (fully worked)</h4>
-              <p>An eigenvector of A satisfies <span class="math">A<b>v</b> = λ<b>v</b></span>: the matrix only stretches it, by the factor λ (the eigenvalue). Take <span class="math">A = [[2, 1], [1, 2]]</span>. Eigenvalues come from <span class="math">det(A − λI) = 0</span>:</p>
-              <span class="fx">(2 − λ)<sup>2</sup> − 1 = λ<sup>2</sup> − 4λ + 3 = (λ − 1)(λ − 3) = 0 &nbsp;⇒&nbsp; λ = 1 or λ = 3</span>
-              <p>For λ = 3: (A − 3I)<b>v</b> = 0 gives −x + y = 0, so y = x → eigenvector (1, 1). Check: A(1, 1) = (3, 3) = 3(1, 1) ✓. For λ = 1: x + y = 0 → eigenvector (1, −1). Check: A(1, −1) = (1, −1) = 1(1, −1) ✓.</p>
-              <div class="result"><b>Answer</b>λ = 3 with eigenvector (1, 1); &nbsp; λ = 1 with eigenvector (1, −1)</div>
-            </div>
-          </article>
-
-          <article class="lesson" id="calculus" aria-labelledby="calculus-heading">
-            <span class="lesson-tag">FSc · A-Level · BS · Calculus</span>
-            <h3 id="calculus-heading">Calculus — Limits, Derivatives &amp; Integrals</h3>
-            <p class="lesson-sub">Calculus studies change (differentiation) and accumulation (integration). Here are the core ideas, each with a checked example.</p>
-            <p style="margin-top:14px;"><button class="btn" type="button" data-notes="calculus-notes">Download PDF notes for this lesson</button></p>
-
-            <div class="qa">
-              <h4>1 · Limits</h4>
-              <p>A limit asks what value f(x) approaches as x approaches a point — even if the function is not defined there. Standard results: <span class="math">lim<sub>x→0</sub> (sin x)/x = 1</span> and <span class="math">lim<sub>x→0</sub> (e<sup>x</sup> − 1)/x = 1</span>.</p>
-              <span class="fx">lim<sub>x→2</sub> (x<sup>2</sup> − 4)/(x − 2) = lim<sub>x→2</sub> (x + 2) = 4 &nbsp; (factorise and cancel x − 2)</span>
-            </div>
-
-            <div class="qa">
-              <h4>2 · Derivatives — the rules</h4>
-              <span class="fx">Power: d/dx (x<sup>n</sup>) = n·x<sup>n−1</sup> &nbsp;·&nbsp; Product: (uv)′ = u′v + uv′ &nbsp;·&nbsp; Chain: d/dx f(g(x)) = f′(g(x))·g′(x)</span>
-              <span class="fx">d/dx (sin x) = cos x &nbsp;·&nbsp; d/dx (cos x) = −sin x &nbsp;·&nbsp; d/dx (e<sup>x</sup>) = e<sup>x</sup> &nbsp;·&nbsp; d/dx (ln x) = 1/x</span>
-              <p><b>Chain rule example:</b> <span class="math">d/dx sin(x<sup>2</sup>) = cos(x<sup>2</sup>) × 2x = 2x cos(x<sup>2</sup>)</span> — differentiate the outer function, then multiply by the derivative of the inside.</p>
-            </div>
-
-            <div class="qa">
-              <h4>3 · Application — maximum and minimum (fully worked)</h4>
-              <p>For <span class="math">f(x) = x<sup>3</sup> − 3x</span>: <span class="math">f′(x) = 3x<sup>2</sup> − 3 = 0</span> gives stationary points <span class="math">x = ±1</span>. Second derivative <span class="math">f″(x) = 6x</span>:</p>
-              <span class="fx">At x = 1: f″(1) = 6 &gt; 0 → minimum, f(1) = 1 − 3 = −2. &nbsp; At x = −1: f″(−1) = −6 &lt; 0 → maximum, f(−1) = −1 + 3 = 2.</span>
-              <div class="result"><b>Answer</b>Maximum value 2 at x = −1; &nbsp; minimum value −2 at x = 1</div>
-            </div>
-
-            <div class="qa">
-              <h4>4 · Integrals — rules, parts and definite integrals</h4>
-              <span class="fx">∫ x<sup>n</sup> dx = x<sup>n+1</sup>/(n+1) + C &nbsp;·&nbsp; ∫ e<sup>x</sup> dx = e<sup>x</sup> + C &nbsp;·&nbsp; ∫ (1/x) dx = ln|x| + C &nbsp;·&nbsp; ∫ cos x dx = sin x + C</span>
-              <p><b>By parts</b> (∫u dv = uv − ∫v du), with u = x, dv = e<sup>x</sup> dx:</p>
-              <span class="fx">∫ x·e<sup>x</sup> dx = x·e<sup>x</sup> − ∫ e<sup>x</sup> dx = e<sup>x</sup>(x − 1) + C &nbsp; (check by differentiating: e<sup>x</sup>(x−1) + e<sup>x</sup> = x·e<sup>x</sup> ✓)</span>
-              <p><b>Definite integral</b> (area under y = x² from 0 to 1):</p>
-              <div class="result"><b>Answer</b>∫₀¹ x<sup>2</sup> dx = [x<sup>3</sup>/3]₀¹ = 1/3 − 0 = 1/3</div>
-            </div>
-          </article>
-
-          <article class="lesson" id="group-theory" aria-labelledby="group-heading">
-            <span class="lesson-tag">BS / University · Abstract Algebra</span>
-            <h3 id="group-heading">Group Theory — Groups, Subgroups &amp; Lagrange's Theorem</h3>
-            <p class="lesson-sub">Group theory studies symmetry and structure. A <b>group</b> is a set G with an operation ∗ satisfying four axioms.</p>
-            <p style="margin-top:14px;"><button class="btn" type="button" data-notes="bs-groups">Download PDF notes for this lesson</button></p>
-
-            <div class="qa">
-              <h4>1 · The four group axioms</h4>
-              <p><b>(i) Closure:</b> a ∗ b ∈ G for all a, b. <b>(ii) Associativity:</b> (a ∗ b) ∗ c = a ∗ (b ∗ c). <b>(iii) Identity:</b> some e ∈ G with a ∗ e = a. <b>(iv) Inverses:</b> every a has an a<sup>−1</sup> with a ∗ a<sup>−1</sup> = e. If also a ∗ b = b ∗ a, the group is <b>abelian</b>.</p>
-              <p><b>Example:</b> (Z, +) — the integers under addition — is an abelian group: identity 0, inverse of a is −a. <b>Non-example:</b> (N, +) is <i>not</i> a group, because natural numbers have no additive inverses (there is no −3 in N).</p>
-            </div>
-
-            <div class="qa">
-              <h4>2 · A finite group — Z₄ under addition mod 4</h4>
-              <p>In (Z₄, +₄) = {0, 1, 2, 3}, all answers are taken mod 4. The <b>order of an element</b> is the smallest positive n with n·a = 0:</p>
-              <span class="fx">ord(1) = 4 &nbsp;(1, 2, 3, 0) &nbsp;·&nbsp; ord(2) = 2 &nbsp;(2 + 2 = 4 ≡ 0) &nbsp;·&nbsp; ord(3) = 4 &nbsp;(3, 2, 1, 0) &nbsp;·&nbsp; ord(0) = 1</span>
-              <p>Since 1 and 3 each generate the whole group, Z₄ is a <b>cyclic group</b>. Another cyclic group: {1, −1, i, −i} under multiplication is generated by i, because i¹ = i, i² = −1, i³ = −i, i⁴ = 1.</p>
-            </div>
-
-            <div class="qa">
-              <h4>3 · Subgroups and Lagrange's theorem</h4>
-              <p>A <b>subgroup</b> H is a subset that is itself a group under the same operation — e.g. the even integers 2Z inside (Z, +), and {0, 2} inside Z₄ (check: 2 + 2 = 0 mod 4 ✓). <b>Lagrange's theorem:</b> the order of a subgroup always divides the order of the group. So a group of order 6 can only have subgroups of order 1, 2, 3 or 6 — never 4 or 5. A group whose order is prime (e.g. 5) has no proper subgroups at all except {e}, and must be cyclic.</p>
-              <div class="result"><b>Key fact</b>|H| divides |G| — and the order of every element divides |G| too</div>
-            </div>
-          </article>
-
-          <article class="lesson" id="fsc-part1-complete" aria-labelledby="fscp1-heading">
-            <span class="lesson-tag">FSc Part 1 · Complete · Chapters 1, 2, 4, 5, 7, 8</span>
-            <h3 id="fscp1-heading">FSc Part 1 — Number Systems, Sets, Quadratics, Partial Fractions, Counting &amp; Binomial</h3>
-            <p class="lesson-sub">The remaining Class 11 chapters in full — every key formula with a solved, checked example. Matrices (Ch 3), Sequences (Ch 6) and Trigonometry (Ch 9–14) are in the All Maths library below and the Trigonometry notes.</p>
-            <p style="margin-top:14px;"><button class="btn" type="button" data-notes="fsc-numbers">Download PDF notes — Number Systems</button> <button class="btn" type="button" data-notes="fsc-quadratic">Download PDF notes — Quadratic Equations</button> <button class="btn" type="button" data-notes="fsc-binomial">Download PDF notes — Binomial Theorem</button></p>
-            <div class="qa"><h4>Ch 1 · Number Systems — formulas</h4><p>Complex number z = a + bi (a real part, b imaginary part), i² = −1, i³ = −i, i⁴ = 1. Conjugate z̄ = a − bi. Modulus |z| = √(a² + b²). z·z̄ = a² + b². Argand diagram: z is the point (a, b).</p><span class="fx">Example: (2 + 3i) + (1 − i) = 3 + 2i &nbsp;·&nbsp; (2 + 3i)(2 − 3i) = 4 + 9 = 13</span><div class="result"><b>Solved example</b>Simplify (3 + 2i)(1 − i): = 3 − 3i + 2i − 2i² = 3 − i + 2 = 5 − i ✓ (using i² = −1)</div></div>
-            <div class="qa"><h4>Ch 2 · Sets, Functions &amp; Groups — formulas</h4><p>A ∪ B = in either set; A ∩ B = in both; A − B = in A only; (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′ (De Morgan). f: A → B is a function if every input has exactly one output. f is injective if different inputs give different outputs.</p><span class="fx">n(A ∪ B) = n(A) + n(B) − n(A ∩ B)</span><div class="result"><b>Solved example</b>n(A) = 20, n(B) = 15, n(A ∩ B) = 5 ⇒ n(A ∪ B) = 20 + 15 − 5 = 30 ✓</div></div>
-            <div class="qa"><h4>Ch 4 · Quadratic Equations — formulas</h4><p>For ax² + bx + c = 0: roots α, β satisfy α + β = −b/a, αβ = c/a. Nature from D = b² − 4ac. Equation with roots α, β: x² − (α + β)x + αβ = 0. Remainder theorem: remainder on dividing by (x − a) is f(a).</p><span class="fx">Roots 2 and −3 ⇒ x² − (2 − 3)x + (2)(−3) = x² + x − 6 = 0</span><div class="result"><b>Solved example</b>Check: (x − 2)(x + 3) = x² + x − 6 ✓, and D = 1 + 24 = 25 &gt; 0, so roots are real and distinct ✓</div></div>
-            <div class="qa"><h4>Ch 5 · Partial Fractions — method</h4><p>1) If improper, divide first. 2) Factorise the denominator. 3) Write one fraction per factor with unknown constants on top. 4) Multiply through, then substitute the roots of each factor (fastest) or compare coefficients.</p><span class="fx">(5x − 4)/((x − 2)(x + 1)) = A/(x − 2) + B/(x + 1)</span><div class="result"><b>Solved example</b>5x − 4 = A(x + 1) + B(x − 2). x = 2 ⇒ 6 = 3A ⇒ A = 2. x = −1 ⇒ −9 = −3B ⇒ B = 3. Answer: 2/(x − 2) + 3/(x + 1). Check at x = 0: LHS −4/(−2) = 2; RHS −1 + 3 = 2 ✓</div></div>
-            <div class="qa"><h4>Ch 7 · Permutations, Combinations &amp; Probability — formulas</h4><p>ⁿPᵣ = n!/(n − r)!, ⁿCᵣ = n!/(r!(n − r)!), ⁿCᵣ = ⁿCₙ₋ᵣ. P(E) = n(E)/n(S). P(A ∪ B) = P(A) + P(B) − P(A ∩ B). Conditional: P(A|B) = P(A ∩ B)/P(B).</p><span class="fx">Arrangements of 3 letters from 5: ⁵P₃ = 5 × 4 × 3 = 60; choices: ⁵C₃ = 10</span><div class="result"><b>Solved example</b>P(even number on a fair die) = 3/6 = 1/2 (evens are 2, 4, 6) ✓</div></div>
-            <div class="qa"><h4>Ch 8 · Binomial Theorem &amp; Induction — formulas</h4><p>(a + b)ⁿ = aⁿ + ⁿC₁aⁿ⁻¹b + ⁿC₂aⁿ⁻²b² + … + bⁿ. General term Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ. Number of terms = n + 1. For even n there is one middle term; for odd n, two.</p><span class="fx">(1 + x)⁴ = 1 + 4x + 6x² + 4x³ + x⁴</span><div class="result"><b>Solved example</b>Term independent of x in (x + 1/x)⁶: Tᵣ₊₁ = ⁶Cᵣ x⁶⁻ʳ x⁻ʳ = ⁶Cᵣ x⁶⁻²ʳ. Set 6 − 2r = 0 ⇒ r = 3, term = ⁶C₃ = 20 ✓. Induction example: 1 + 2 + … + n = n(n+1)/2 — true for n = 1 (1 = 1), and adding (k+1) to k(k+1)/2 gives (k+1)(k+2)/2 ✓</div></div>
-          </article>
-
-          <article class="lesson" id="fsc-part2-complete" aria-labelledby="fscp2-heading">
-            <span class="lesson-tag">FSc Part 2 · Complete · Chapters 1, 2, 3, 5</span>
-            <h3 id="fscp2-heading">FSc Part 2 — Limits, Differentiation, Integration &amp; Linear Programming</h3>
-            <p class="lesson-sub">The remaining Class 12 chapters in full. Analytic Geometry (Ch 4), Conic Sections (Ch 6) and Vectors (Ch 7) are in the All Maths library below, and the Calculus lesson above works the maxima/minima and by-parts examples in depth.</p>
-            <p style="margin-top:14px;"><button class="btn" type="button" data-notes="fsc-limits">Download PDF notes — Limits</button> <button class="btn" type="button" data-notes="fsc-differentiation">Download PDF notes — Differentiation</button> <button class="btn" type="button" data-notes="fsc-integration">Download PDF notes — Integration</button> <button class="btn" type="button" data-notes="fsc-linearprog">Download PDF notes — Linear Programming</button></p>
-            <div class="qa"><h4>Ch 1 · Functions &amp; Limits — formulas</h4><p>Standard limits (x → 0, radians): (sin x)/x → 1, (tan x)/x → 1, (eˣ − 1)/x → 1, (aˣ − 1)/x → ln a, ln(1 + x)/x → 1. Limit laws: limit of a sum/product/quotient is the sum/product/quotient of the limits (quotient needs a non-zero denominator limit).</p><span class="fx">limₓ→₁ (x² − 1)/(x − 1) = limₓ→₁ (x + 1) = 2</span><div class="result"><b>Solved example</b>limₓ→₀ (sin 5x)/(sin 3x) = lim [ (sin 5x)/(5x) × (3x)/(sin 3x) × 5/3 ] = 1 × 1 × 5/3 = 5/3 ✓</div></div>
-            <div class="qa"><h4>Ch 2 · Differentiation — formulas</h4><p>From first principles: f′(x) = limₕ→₀ [f(x + h) − f(x)]/h. Rules: power, product, quotient, chain. d/dx tan x = sec²x; d/dx sin⁻¹x = 1/√(1 − x²); d/dx aˣ = aˣ ln a. Implicit: differentiate both sides w.r.t. x, treating y as a function of x.</p><span class="fx">d/dx [x·eˣ] = 1·eˣ + x·eˣ = eˣ(1 + x) &nbsp;(product rule)</span><div class="result"><b>Solved example</b>Implicit: x² + y² = 25 ⇒ 2x + 2y·y′ = 0 ⇒ y′ = −x/y. At (3, 4): slope = −3/4 ✓</div></div>
-            <div class="qa"><h4>Ch 3 · Integration — formulas</h4><p>∫ tan x dx = ln|sec x| + C; ∫ 1/(1 + x²) dx = tan⁻¹x + C; ∫ 1/√(1 − x²) dx = sin⁻¹x + C. Substitution: let u = the inside function. By parts: choose u by LIATE (Log, Inverse, Algebraic, Trig, Exponential).</p><span class="fx">∫ 2x/(1 + x²) dx — let u = 1 + x², du = 2x dx — = ln|1 + x²| + C</span><div class="result"><b>Solved example</b>Area under y = x² from 0 to 2: ∫₀² x² dx = [x³/3]₀² = 8/3 ✓. Check the substitution example by differentiating: d/dx ln(1 + x²) = 2x/(1 + x²) ✓</div></div>
-            <div class="qa"><h4>Ch 5 · Linear Programming — method</h4><p>1) Name the variables. 2) Write the constraints as inequalities (plus x, y ≥ 0). 3) Graph them and mark the feasible region. 4) List the corner points. 5) Evaluate the objective at every corner — the largest/smallest is the answer. An unbounded region may have no maximum.</p><span class="fx">Minimise C = 2x + 3y with x + y ≥ 4, x, y ≥ 0: corners (4, 0) → 8 and (0, 4) → 12</span><div class="result"><b>Solved example</b>Minimum cost C = 8 at (4, 0) ✓. Full maximisation example with two binding constraints is in the Linear Programming card in the library below.</div></div>
-          </article>
-        </section>
-
         <section class="block" id="all-maths" aria-labelledby="allmaths-heading">
           <div class="sec-head">
             <h2 id="allmaths-heading">📚 All Maths — organised by level</h2>
-            <p>Maths from Play Group to BS, plus O-Level and A-Level — every level has lessons, a solved example in every topic, PDF notes to download, and its own quiz in the <a href="#quiz">Quiz section</a>. Use the search to jump to any topic.</p>
+            <p>Maths from Play Group to BS, plus O-Level and A-Level — every level has a solved example in every topic, PDF notes to download, and its own quiz in the <a href="#quiz">Quiz section</a>. Use the search to jump to any topic.</p>
           </div>
           <input class="lib-search" id="topicSearch" type="search" placeholder="Search topics — e.g. fractions, matrices, eigenvalues…" aria-label="Search maths topics" />
 
@@ -1038,7 +797,7 @@
 
           <div class="level-head"><h3>FSc (Classes 11–12)</h3><button class="btn" type="button" data-notes="level:fsc">Download all FSc notes (PDF)</button></div>
           <div class="lib-grid">
-            <div class="lib-card"><span class="lib-tag">FSc Part 1</span><h3>Matrices &amp; Determinants</h3><p>Matrix addition and multiplication; det [[a, b], [c, d]] = ad − bc; inverses and solving systems (Cramer's rule).</p><span class="fx">det [[2, 3], [1, 4]] = (2)(4) − (3)(1) = 5</span><div class="result"><b>Solved example</b>See the full Linear Algebra lesson for the inverse of [[4, 7], [2, 6]] = (1/10)[[6, −7], [−2, 4]].</div><button class="btn notes-btn" type="button" data-notes="fsc-matrices">Download PDF notes</button></div>
+            <div class="lib-card"><span class="lib-tag">FSc Part 1</span><h3>Matrices &amp; Determinants</h3><p>Matrix addition and multiplication; det [[a, b], [c, d]] = ad − bc; inverses and solving systems (Cramer's rule).</p><span class="fx">det [[2, 3], [1, 4]] = (2)(4) − (3)(1) = 5</span><div class="result"><b>Solved example</b>The inverse of [[4, 7], [2, 6]] = (1/10)[[6, −7], [−2, 4]].</div><button class="btn notes-btn" type="button" data-notes="fsc-matrices">Download PDF notes</button></div>
             <div class="lib-card"><span class="lib-tag">FSc Part 1</span><h3>Sequences &amp; Series</h3><p>AP: a<sub>n</sub> = a + (n − 1)d, S<sub>n</sub> = n/2 [2a + (n − 1)d]. GP: a<sub>n</sub> = a·r<sup>n−1</sup>, S<sub>n</sub> = a(r<sup>n</sup> − 1)/(r − 1).</p><span class="fx">10th term of 2, 5, 8, … = 2 + 9 × 3 = 29</span><div class="result"><b>Solved example</b>3 + 6 + 12 + 24 = 3(2⁴ − 1)/(2 − 1) = 45. Check: 3 + 6 + 12 + 24 = 45 ✓</div><button class="btn notes-btn" type="button" data-notes="fsc-sequences">Download PDF notes</button></div>
             <div class="lib-card"><span class="lib-tag">FSc Part 1</span><h3>Trigonometry</h3><p>Fundamental identity sin²θ + cos²θ = 1; also 1 + tan²θ = sec²θ and 1 + cot²θ = cosec²θ. Standard values: sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1.</p><span class="fx">sin 2x = 2 sin x cos x &nbsp;·&nbsp; cos 2x = cos²x − sin²x</span><div class="result"><b>Solved example</b>sin x = 1/2 for 0° ≤ x &lt; 360° → x = 30° or x = 150°.</div><button class="btn notes-btn" type="button" data-notes="fsc-trig">Download PDF notes</button></div>
             <div class="lib-card"><span class="lib-tag">FSc Part 2</span><h3>Conic Sections &amp; Analytic Geometry</h3><p>Circle (x − h)² + (y − k)² = r²; parabola y² = 4ax (focus (a, 0)); ellipse x²/a² + y²/b² = 1 with c² = a² − b², e = c/a.</p><span class="fx">Distance between (1, 2) and (4, 6) = √(3² + 4²) = 5</span><div class="result"><b>Solved example</b>For x²/25 + y²/9 = 1: a = 5, b = 3, c = √(25 − 9) = 4, so foci (±4, 0) and e = 4/5.</div><button class="btn notes-btn" type="button" data-notes="fsc-conics">Download PDF notes</button></div>
@@ -1050,11 +809,11 @@
             <div class="lib-card"><span class="lib-tag">FSc Part 1 · Ch 8</span><h3>Binomial Theorem &amp; Induction</h3><p>(a + b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ. General term Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ. Induction: prove the base case, assume P(k), then prove P(k + 1).</p><span class="fx">(x + 2)³ = x³ + 6x² + 12x + 8</span><div class="result"><b>Solved example</b>Coefficient of x² in (1 + x)⁵ is ⁵C₂ = 10, so the term is 10x². Check (x+2)³ at x=1: 27 = 1+6+12+8 ✓</div><button class="btn notes-btn" type="button" data-notes="fsc-binomial">Download PDF notes</button></div>
             <div class="lib-card"><span class="lib-tag">FSc Part 1 · Ch 11–14</span><h3>Trig Graphs, Inverse Trig &amp; Trig Equations</h3><p>sin x, cos x have period 2π, amplitude 1; tan x has period π. sin⁻¹x: domain [−1, 1], range [−π/2, π/2]; cos⁻¹x range [0, π]; tan⁻¹x range (−π/2, π/2). General solution: sin x = sin α ⇒ x = nπ + (−1)ⁿα.</p><span class="fx">sin⁻¹(1/2) = 30° &nbsp;·&nbsp; sin x = 1/2 ⇒ x = 30° or 150° in [0°, 360°)</span><div class="result"><b>Solved example</b>cos x = √3/2 in [0°, 360°): x = 30° or 330°, because cos is positive in quadrants I and IV ✓</div><button class="btn notes-btn" type="button" data-notes="fsc-trig2">Download PDF notes</button></div>
             <div class="lib-card"><span class="lib-tag">FSc Part 2 · Ch 1</span><h3>Functions &amp; Limits</h3><p>limₓ→₀ (sin x)/x = 1, limₓ→₀ (eˣ − 1)/x = 1, limₓ→₀ (aˣ − 1)/x = ln a (x in radians for trig limits). A function is continuous at a if limₓ→ₐ f(x) = f(a). Techniques: factorise &amp; cancel, rationalise, standard limits.</p><span class="fx">limₓ→₂ (x² − 4)/(x − 2) = limₓ→₂ (x + 2) = 4</span><div class="result"><b>Solved example</b>limₓ→₀ (sin 3x)/x = 3 × lim (sin 3x)/(3x) = 3 × 1 = 3 ✓</div><button class="btn notes-btn" type="button" data-notes="fsc-limits">Download PDF notes</button></div>
-            <div class="lib-card"><span class="lib-tag">FSc Part 2 · Ch 2</span><h3>Differentiation</h3><p>d/dx xⁿ = n·xⁿ⁻¹; product (uv)′ = u′v + uv′; quotient (u/v)′ = (u′v − uv′)/v²; chain rule: differentiate outside × derivative of inside. d/dx sin x = cos x, d/dx eˣ = eˣ, d/dx ln x = 1/x. f′(x) = 0 at stationary points; f″ &gt; 0 minimum, f″ &lt; 0 maximum.</p><span class="fx">d/dx (2x + 1)⁵ = 5(2x + 1)⁴ × 2 = 10(2x + 1)⁴</span><div class="result"><b>Solved example</b>f(x) = x³ − 3x: f′ = 3x² − 3 = 0 at x = ±1; max 2 at x = −1, min −2 at x = 1 (full working in the Calculus lesson) ✓</div><button class="btn notes-btn" type="button" data-notes="fsc-differentiation">Download PDF notes</button></div>
+            <div class="lib-card"><span class="lib-tag">FSc Part 2 · Ch 2</span><h3>Differentiation</h3><p>d/dx xⁿ = n·xⁿ⁻¹; product (uv)′ = u′v + uv′; quotient (u/v)′ = (u′v − uv′)/v²; chain rule: differentiate outside × derivative of inside. d/dx sin x = cos x, d/dx eˣ = eˣ, d/dx ln x = 1/x. f′(x) = 0 at stationary points; f″ &gt; 0 minimum, f″ &lt; 0 maximum.</p><span class="fx">d/dx (2x + 1)⁵ = 5(2x + 1)⁴ × 2 = 10(2x + 1)⁴</span><div class="result"><b>Solved example</b>f(x) = x³ − 3x: f′ = 3x² − 3 = 0 at x = ±1; max 2 at x = −1, min −2 at x = 1 ✓</div><button class="btn notes-btn" type="button" data-notes="fsc-differentiation">Download PDF notes</button></div>
             <div class="lib-card"><span class="lib-tag">FSc Part 2 · Ch 3</span><h3>Integration</h3><p>∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1); ∫ 1/x dx = ln|x| + C; ∫ eˣ dx = eˣ + C; ∫ cos x dx = sin x + C; ∫ sin x dx = −cos x + C. Methods: substitution, by parts ∫u dv = uv − ∫v du. Definite: ∫ₐᵇ f = F(b) − F(a) = area under the curve.</p><span class="fx">∫ (3x² + 2x) dx = x³ + x² + C</span><div class="result"><b>Solved example</b>Check by differentiating: d/dx (x³ + x²) = 3x² + 2x ✓. Also ∫₀² x dx = [x²/2]₀² = 2.</div><button class="btn notes-btn" type="button" data-notes="fsc-integration">Download PDF notes</button></div>
             <div class="lib-card"><span class="lib-tag">FSc Part 2 · Ch 4</span><h3>Analytic Geometry — Straight Line</h3><p>Slope m = (y₂ − y₁)/(x₂ − x₁); line y = mx + c; point-slope y − y₁ = m(x − x₁). Parallel lines: m₁ = m₂; perpendicular: m₁·m₂ = −1. Distance from (x₁, y₁) to ax + by + c = 0 is |ax₁ + by₁ + c| / √(a² + b²).</p><span class="fx">Distance from (0, 0) to 3x + 4y − 10 = 0 is |−10|/√(9 + 16) = 10/5 = 2</span><div class="result"><b>Solved example</b>Line through (1, 2) and (3, 6): m = (6 − 2)/(3 − 1) = 2, so y − 2 = 2(x − 1), i.e. y = 2x ✓</div><button class="btn notes-btn" type="button" data-notes="fsc-analytic">Download PDF notes</button></div>
             <div class="lib-card"><span class="lib-tag">FSc Part 2 · Ch 5</span><h3>Linear Inequalities &amp; Linear Programming</h3><p>Graph each inequality (solid line for ≤/≥, dashed for &lt;/&gt;), shade the half-plane, and the overlap is the feasible region. A linear objective Z = ax + by over a polygonal feasible region is always optimum at a corner point — test every corner.</p><span class="fx">Maximise Z = 3x + 2y with x + y ≤ 4, 2x + y ≤ 5, x, y ≥ 0</span><div class="result"><b>Solved example</b>Corners: (0,0)→0, (0,4)→8, (1,3)→9, (2.5,0)→7.5. Maximum Z = 9 at (1, 3) — check: 1+3=4 ✓, 2(1)+3=5 ✓</div><button class="btn notes-btn" type="button" data-notes="fsc-linearprog">Download PDF notes</button></div>
-            <div class="lib-card"><span class="lib-tag">FSc Part 2 · Ch 7</span><h3>Vectors</h3><p>Magnitude |a| = √(a₁² + a₂² + a₃²). Dot product a·b = a₁b₁ + a₂b₂ + a₃b₃ = |a||b| cos θ (zero ⇔ perpendicular). Cross product |a × b| = |a||b| sin θ, direction perpendicular to both. Unit vector â = a/|a|.</p><span class="fx">a = (1, 2, 3), b = (4, −1, 2): a·b = 4 − 2 + 6 = 8</span><div class="result"><b>Solved example</b>|(3, 4)| = √(9 + 16) = 5, so the unit vector in that direction is (3/5, 4/5) ✓. See also Exercise 11.1 for vector-valued functions.</div><button class="btn notes-btn" type="button" data-notes="fsc-vectors">Download PDF notes</button></div>
+            <div class="lib-card"><span class="lib-tag">FSc Part 2 · Ch 7</span><h3>Vectors</h3><p>Magnitude |a| = √(a₁² + a₂² + a₃²). Dot product a·b = a₁b₁ + a₂b₂ + a₃b₃ = |a||b| cos θ (zero ⇔ perpendicular). Cross product |a × b| = |a||b| sin θ, direction perpendicular to both. Unit vector â = a/|a|.</p><span class="fx">a = (1, 2, 3), b = (4, −1, 2): a·b = 4 − 2 + 6 = 8</span><div class="result"><b>Solved example</b>|(3, 4)| = √(9 + 16) = 5, so the unit vector in that direction is (3/5, 4/5) ✓.</div><button class="btn notes-btn" type="button" data-notes="fsc-vectors">Download PDF notes</button></div>
           </div>
 
           <div class="level-head"><h3>A-Level</h3><button class="btn" type="button" data-notes="level:alevel">Download all A-Level notes (PDF)</button></div>
@@ -1066,8 +825,8 @@
 
           <div class="level-head"><h3>BS / University</h3><button class="btn" type="button" data-notes="level:bs">Download all BS notes (PDF)</button></div>
           <div class="lib-grid">
-            <div class="lib-card"><span class="lib-tag">BS</span><h3>Linear Algebra</h3><p>Vector spaces, bases and dimension, linear transformations, eigenvalues and eigenvectors — full lesson with worked examples above.</p><span class="fx">A = [[2, 1], [1, 2]] has eigenvalues λ = 1 and λ = 3</span><div class="result"><b>Read the lesson</b><a href="#linear-algebra">Linear Algebra lesson →</a></div><button class="btn notes-btn" type="button" data-notes="bs-linalg">Download PDF notes</button></div>
-            <div class="lib-card"><span class="lib-tag">BS</span><h3>Group Theory</h3><p>Groups, subgroups, cyclic groups, cosets and Lagrange's theorem — full lesson with checked examples above.</p><span class="fx">In Z₄, ord(2) = 2 because 2 + 2 ≡ 0 (mod 4)</span><div class="result"><b>Read the lesson</b><a href="#group-theory">Group Theory lesson →</a></div><button class="btn notes-btn" type="button" data-notes="bs-groups">Download PDF notes</button></div>
+            <div class="lib-card"><span class="lib-tag">BS</span><h3>Linear Algebra</h3><p>Vector spaces, bases and dimension, linear transformations, eigenvalues and eigenvectors — with fully worked examples.</p><span class="fx">A = [[2, 1], [1, 2]] has eigenvalues λ = 1 and λ = 3</span><div class="result"><b>Solved example</b>det(A − λI) = 0 gives λ² − 4λ + 3 = 0, so λ = 1 and λ = 3, with eigenvectors (1, −1) and (1, 1) ✓</div><button class="btn notes-btn" type="button" data-notes="bs-linalg">Download PDF notes</button></div>
+            <div class="lib-card"><span class="lib-tag">BS</span><h3>Group Theory</h3><p>Groups, subgroups, cyclic groups, cosets and Lagrange's theorem — with checked examples.</p><span class="fx">In Z₄, ord(2) = 2 because 2 + 2 ≡ 0 (mod 4)</span><div class="result"><b>Solved example</b>(ℤ, +) is a group; (ℕ, +) is not, because natural numbers have no additive inverses ✓</div><button class="btn notes-btn" type="button" data-notes="bs-groups">Download PDF notes</button></div>
             <div class="lib-card"><span class="lib-tag">BS</span><h3>Real Analysis &amp; Discrete Maths</h3><p>Series tests: a geometric series converges exactly when |r| &lt; 1; the harmonic series Σ 1/n diverges. Pigeonhole principle: more items than boxes means some box holds two items.</p><span class="fx">Σ r<sup>n</sup> converges ⇔ |r| &lt; 1 &nbsp;·&nbsp; Σ 1/n diverges</span><div class="result"><b>Solved example</b>Among any 13 people, two must share a birth month — 13 people, only 12 months.</div><button class="btn notes-btn" type="button" data-notes="bs-analysis">Download PDF notes</button></div>
           </div>
         </section>
@@ -1100,7 +859,6 @@
             <div class="lib-card"><span class="lib-tag">Class 12</span><h3>Time Series</h3><p>Components of a time series and measuring trend by moving averages.</p><button class="btn notes-btn" type="button" data-notes="stats-time-series">Download PDF notes</button></div>
           </div>
         </section>
-
 
         
         <section class="block" id="mcq-book" aria-labelledby="mcqbook-heading">
@@ -1144,10 +902,10 @@
 <section class="block" id="books" aria-labelledby="books-heading">
           <div class="sec-head">
             <h2 id="books-heading">📁 Files — PECTAA Maths Books, Chapters, Exercises &amp; Solutions</h2>
-            <p>The Punjab (PECTAA / Punjab Textbook Board) maths books, arranged class by class — <b>Math 9, Math 10, Math 11 and Math 12</b>. Start with <b>My Courses</b>: open a course and every chapter keeps its worked-solutions PDF, the book's exercise PDFs and its video lectures together in one place. Below the courses are the <b>Class 9 and Class 10 books</b>, chapter by chapter: each chapter's PDF button opens its worked solutions where they are published, with the solutions for every exercise attached underneath, plus the complete Class 10 PECTAA textbook (248 pages) in full.</p>
+            <p>The Punjab (PECTAA / Punjab Textbook Board) maths books, arranged class by class — <b>Math 9, Math 10, Math 11 and Math 12</b>. Start with <b>My Courses</b>: open a course and every chapter keeps its exercise solution PDFs and its video lectures together in one place. Below the courses are the <b>Class 9 and Class 10 books</b>, chapter by chapter: each chapter's PDF button opens its worked solutions where they are published, with the solutions for every exercise attached underneath, plus the complete Class 10 PECTAA textbook (248 pages) in full.</p>
           </div>
           <h3 style="font-size:1.45rem;font-weight:800;margin:6px 0 0;color:var(--accent);">My Courses — Maths (Classes 9–12)</h3>
-          <p style="color:var(--ink-soft);margin:8px 0 0;">Your four maths courses, book by book, in class order. Open a course, pick a chapter, then use its tabs: <b>Chapters</b> for the chapter's worked-solutions PDF, <b>Exercises</b> for single exercises from the book, <b>Solutions</b> for the worked solutions of every exercise, and <b>Lectures</b> for the video lectures.</p>
+          <p style="color:var(--ink-soft);margin:8px 0 0;">Your four maths courses, book by book, in class order. Open a course, pick a chapter, then use its tabs: <b>Chapters</b> for the chapter's solutions entry, <b>Exercise PDFs</b> for the worked solutions of every exercise, <b>Worked Examples</b> for the chapter's worked examples, <b>Exercise MCQs</b> for the Class 12 book's MCQs grouped by exercise, and <b>Lectures</b> for the video lectures.</p>
           <div id="fileBookList"></div>
           <h3 style="font-size:1.45rem;font-weight:800;margin:38px 0 0;color:var(--accent);">Chapter Notes — Class 9 &amp; 10</h3>
           <p style="color:var(--ink-soft);margin:8px 0 0;">The Matric Class 9 and Class 10 books, chapter by chapter. A chapter's PDF button opens its worked solutions where they are published — chapters without a published solution set are labelled Summary notes — and the solutions for every exercise are attached under the chapter to practise from.</p>
@@ -1321,7 +1079,7 @@
               <p id="quizFinalMsg" style="color:var(--ink-soft);max-width:520px;"></p>
               <div class="quiz-actions">
                 <button class="btn primary large" type="button" id="quizAgainBtn">Play again</button>
-                <a class="btn large" href="#lessons">Revise the lessons</a>
+                <a class="btn large" href="#all-maths">Revise the topics</a>
               </div>
             </div>
           </div>
@@ -1687,15 +1445,15 @@
           <div class="faq">
             <details class="faq-item">
               <summary>What is the domain of e<sup>x</sup>?</summary>
-              <p>The domain of eˣ is all real numbers, (−∞, ∞). The exponential function accepts every real exponent, and its range is (0, ∞). See the <a href="#domain-of-ex">full lesson with graph</a>.</p>
+              <p>The domain of eˣ is all real numbers, (−∞, ∞). The exponential function accepts every real exponent, and its range is (0, ∞).</p>
             </details>
             <details class="faq-item">
               <summary>What is the domain and range of r(t) = √t î + ln t ĵ?</summary>
-              <p>√t requires t ≥ 0 and ln t requires t &gt; 0, so the common domain is (0, ∞). Eliminating t gives y = 2 ln x (x &gt; 0), which is the range. See <a href="#exercise-11-1">Exercise 11.1, Q7(i)</a>.</p>
+              <p>√t requires t ≥ 0 and ln t requires t &gt; 0, so the common domain is (0, ∞). Eliminating t gives y = 2 ln x (x &gt; 0), which is the range.</p>
             </details>
             <details class="faq-item">
               <summary>What curve does r(t) = cos t î + sin t ĵ describe?</summary>
-              <p>With x = cos t and y = sin t, x² + y² = 1, so it is the unit circle, and the domain is R. See <a href="#exercise-11-1">Exercise 11.1, Q7(ii)</a>.</p>
+              <p>With x = cos t and y = sin t, x² + y² = 1, so it is the unit circle, and the domain is R.</p>
             </details>
             <details class="faq-item">
               <summary>Which questions can the MathsGuru solver answer?</summary>
@@ -1703,7 +1461,7 @@
             </details>
             <details class="faq-item">
               <summary>What maths levels does MathsGuru cover?</summary>
-              <p>All of them: Play Group / Primary, Middle, Matric, O-Level, FSc, A-Level and BS / University — each level has lessons with solved examples, downloadable PDF notes and its own quiz. See the <a href="#all-maths">All Maths library</a>.</p>
+              <p>All of them: Play Group / Primary, Middle, Matric, O-Level, FSc, A-Level and BS / University — each level has solved examples, downloadable PDF notes and its own quiz. See the <a href="#all-maths">All Maths library</a>.</p>
             </details>
             <details class="faq-item">
               <summary>Where are the PECTAA Matric and FSc book chapters?</summary>
@@ -1711,11 +1469,11 @@
             </details>
             <details class="faq-item">
               <summary>What is a group, in maths?</summary>
-              <p>A set with an operation that is closed and associative, has an identity element, and gives every element an inverse. (ℤ, +) is a group; (ℕ, +) is not, because natural numbers have no additive inverses. See the <a href="#group-theory">Group Theory lesson</a>.</p>
+              <p>A set with an operation that is closed and associative, has an identity element, and gives every element an inverse. (ℤ, +) is a group; (ℕ, +) is not, because natural numbers have no additive inverses.</p>
             </details>
             <details class="faq-item">
               <summary>How do I find the eigenvalues of a 2×2 matrix?</summary>
-              <p>Solve det(A − λI) = 0. For A = [[2, 1], [1, 2]] this gives λ² − 4λ + 3 = 0, so λ = 1 and λ = 3, with eigenvectors (1, −1) and (1, 1). See the <a href="#linear-algebra">Linear Algebra lesson</a>.</p>
+              <p>Solve det(A − λI) = 0. For A = [[2, 1], [1, 2]] this gives λ² − 4λ + 3 = 0, so λ = 1 and λ = 3, with eigenvectors (1, −1) and (1, 1).</p>
             </details>
             <details class="faq-item">
               <summary>When does a geometric series have a sum to infinity?</summary>
@@ -1729,14 +1487,11 @@
     <footer class="site">
       <div class="wrap footer-in">
         <span class="brand"><span class="sigma">∑</span>Maths<span class="guru">Guru</span></span>
-        <p>All maths, from Play Group to BS — lessons and solved examples for Primary, Middle, Matric, O-Level, FSc, A-Level and university maths, the PECTAA Matric &amp; FSc book chapters with PDF notes, a tutor-style question solver and quizzes for every level.</p>
+        <p>All maths, from Play Group to BS — solved examples for Primary, Middle, Matric, O-Level, FSc, A-Level and university maths, the PECTAA Matric &amp; FSc book chapters with PDF notes, a tutor-style question solver and quizzes for every level.</p>
         <div class="footer-links">
           <a href="#solver">Question Solver</a>
           <a href="#all-maths">All Maths by Level</a>
           <a href="#books">PECTAA Books</a>
-          <a href="#exercise-11-1">Exercise 11.1 Solutions</a>
-          <a href="#linear-algebra">Linear Algebra</a>
-          <a href="#group-theory">Group Theory</a>
           <a href="#quiz">Maths Quiz</a>
           <a href="#account">Sign Up</a>
         </div>
@@ -2416,7 +2171,7 @@
           [/complex/, "Complex Numbers (Class 11, Chapter 1 and Class 10, Chapter 1)"],
           [/different|integral|derivative/, "Differentiation & Integration (Class 12, Chapters 2–3)"],
           [/area|volume|angle|triangle|geometr/, "the Geometry chapters of Class 9–10 in Files → Maths"],
-          [/fraction|percent|ratio|interest|profit/, "the Arithmetic lessons in All Maths by Level"]
+          [/fraction|percent|ratio|interest|profit/, "the Arithmetic topics in All Maths by Level"]
         ];
         var ptr = "";
         for (var i = 0; i < topics.length; i++) { if (topics[i][0].test(low)) { ptr = " Closest topic: " + topics[i][1] + " — worked solutions are in Files → Maths."; break; } }
@@ -5291,8 +5046,8 @@
           $("quizFinalScore").textContent = quizScore + " / " + quizList.length;
           var msg;
           if (quizScore === quizList.length) msg = "Perfect score — outstanding! You have fully mastered this topic.";
-          else if (quizScore >= 3) msg = "Well done! A little more revision of the lessons below and you'll be at full marks.";
-          else msg = "Good effort — work through the step-by-step lessons on this page, then try the quiz again.";
+          else if (quizScore >= 3) msg = "Well done! A little more revision of the topics below and you'll be at full marks.";
+          else msg = "Good effort — work through the step-by-step topics on this page, then try the quiz again.";
           $("quizFinalMsg").textContent = msg;
         } else renderQuestion();
       });
@@ -5589,34 +5344,6 @@
 
       /* ---------- PDF notes: data ---------- */
       var NOTES = {
-        "ex111": { t: "Exercise 11.1 - Vector-Valued Functions (Class 12, Ch 11)", lines: [
-          "A vector-valued function r(t) = x(t) i + y(t) j (2D) or + z(t) k (3D) gives the position of a moving point at time t.",
-          "Q1 Real-life examples: a satellite in orbit r(t) = R cos(wt) i + R sin(wt) j; a thrown ball r(t) = (V0 cos A . t) i + (V0 sin A . t - (1/2) g t^2) j.",
-          "Q2 Circle: x(t) = r cos(wt), y(t) = r sin(wt), so r(t) = r cos(wt) i + r sin(wt) j.",
-          "Q3 Parabola y = x^2: take x(t) = t, y(t) = t^2, so r(t) = t i + t^2 j.",
-          "Q4 Drone spiral: r(t) = R cos(wt) i + R sin(wt) j + bt k (b = climb rate).",
-          "Q5 x(t) = t^2 + 1, y(t) = sqrt(t): r(t) = (t^2 + 1) i + sqrt(t) j.",
-          "Q6 r(t) = 1/(t + 4) i + ln sqrt(t) j + sec^-1(t) k.",
-          "Q7(i) r(t) = sqrt(t) i + ln t j: domain (0, infinity) because sqrt needs t >= 0 and ln needs t > 0. Range: y = 2 ln x, x > 0.",
-          "Q7(ii) r(t) = cos t i + sin t j: domain R. Range: x^2 + y^2 = cos^2 t + sin^2 t = 1, the unit circle."
-        ]},
-        "ex": { t: "Domain of e^x - Explained", lines: [
-          "e^x means the constant e (about 2.718) raised to the power x.",
-          "A positive base can be raised to ANY real power: e^0 = 1, e^1 = e, e^-1 = 1/e (about 0.368), e^(1/2) = sqrt(e) (about 1.649).",
-          "Nothing breaks: no division by zero, no square root of a negative, no logarithm.",
-          "Domain of e^x = all real numbers, (-infinity, infinity).",
-          "Range of e^x = (0, infinity): e^x is always positive, tends to 0 as x -> -infinity, and passes through (0, 1)."
-        ]},
-        "calculus-notes": { t: "Calculus - Limits, Derivatives and Integrals", lines: [
-          "LIMITS: lim (sin x)/x = 1 and lim (e^x - 1)/x = 1 as x -> 0. Example: lim (x^2 - 4)/(x - 2) as x -> 2 = lim (x + 2) = 4.",
-          "DERIVATIVE RULES: d/dx x^n = n x^(n-1). Product: (uv)' = u'v + uv'. Chain: d/dx f(g(x)) = f'(g(x)) . g'(x).",
-          "d/dx sin x = cos x; d/dx cos x = -sin x; d/dx e^x = e^x; d/dx ln x = 1/x.",
-          "Chain rule example: d/dx sin(x^2) = 2x cos(x^2).",
-          "MAXIMA/MINIMA: f(x) = x^3 - 3x has f'(x) = 3x^2 - 3 = 0 at x = +/-1. f''(x) = 6x, so x = 1 gives a minimum f(1) = -2 and x = -1 gives a maximum f(-1) = 2.",
-          "INTEGRALS: integral of x^n dx = x^(n+1)/(n+1) + C; of e^x dx = e^x + C; of 1/x dx = ln|x| + C; of cos x dx = sin x + C.",
-          "By parts: integral of x e^x dx = e^x (x - 1) + C. Check by differentiating: e^x (x - 1) + e^x = x e^x.",
-          "Definite: integral from 0 to 1 of x^2 dx = [x^3/3] = 1/3."
-        ]},
         "mdcat": { t: "MDCAT Logical Reasoning - Practice with Answers", lines: [
           "Q1 Number series 2, 6, 12, 20, 30, ... Answer 42: gaps grow +4, +6, +8, +10, so next gap +12.",
           "Q2 Letter series A, C, F, J, O, ... Answer U: steps +2, +3, +4, +5, then +6.",
@@ -5655,7 +5382,7 @@
         "fsc-integration": { t: "FSc Part 2 Ch 3 - Integration", lines: ["Integral of x^n dx = x^(n+1)/(n+1) + C (n not -1). Integral of 1/x dx = ln|x| + C. Of e^x: e^x + C. Of cos x: sin x + C. Of sin x: -cos x + C. Of tan x: ln|sec x| + C.", "Standard forms: integral of 1/(1+x^2) dx = tan^-1 x + C; of 1/sqrt(1-x^2) dx = sin^-1 x + C.", "Substitution example: integral of 2x/(1+x^2) dx = ln|1+x^2| + C.", "By parts: integral u dv = uv - integral v du. Example: integral of x e^x dx = e^x(x - 1) + C.", "Definite: integral from a to b = F(b) - F(a) = signed area. Example: integral 0 to 2 of x^2 dx = 8/3."] },
         "fsc-analytic": { t: "FSc Part 2 Ch 4 - Analytic Geometry: Straight Line", lines: ["Slope m = (y2 - y1)/(x2 - x1). Line: y = mx + c; point-slope: y - y1 = m(x - x1); two-point form uses the slope from both points.", "Parallel: m1 = m2. Perpendicular: m1 x m2 = -1. Angle between lines: tan = |(m1 - m2)/(1 + m1 m2)|.", "Distance from (x1, y1) to ax + by + c = 0: |a x1 + b y1 + c| / sqrt(a^2 + b^2). Example: (0,0) to 3x + 4y - 10 = 0 gives 10/5 = 2.", "Example: line through (1, 2) and (3, 6) has m = 2, equation y = 2x.", "Midpoint = ((x1+x2)/2, (y1+y2)/2)."] },
         "fsc-linearprog": { t: "FSc Part 2 Ch 5 - Linear Inequalities and Linear Programming", lines: ["Graph each inequality: solid line for <= or >=, dashed for < or >. Shade the correct half-plane (test (0,0) when it is not on the line).", "The feasible region is the overlap of all half-planes, including x >= 0, y >= 0 when stated.", "Corner-point method: a linear objective Z = ax + by over a polygonal feasible region is optimum at a corner. List corners, evaluate Z at each.", "Worked example: maximise Z = 3x + 2y with x + y <= 4, 2x + y <= 5, x, y >= 0. Corners (0,0)=0, (0,4)=8, (1,3)=9, (2.5,0)=7.5. Maximum 9 at (1, 3).", "Minimise example: C = 2x + 3y with x + y >= 4, x, y >= 0: corners (4,0)=8, (0,4)=12, so minimum 8 at (4, 0). Unbounded regions may have no maximum."] },
-        "fsc-vectors": { t: "FSc Part 2 Ch 7 - Vectors", lines: ["Vector a = (a1, a2, a3). Magnitude |a| = sqrt(a1^2 + a2^2 + a3^2). Unit vector = a / |a|.", "Dot product: a.b = a1 b1 + a2 b2 + a3 b3 = |a||b| cos(theta). a.b = 0 exactly when a and b are perpendicular (non-zero vectors).", "Cross product: |a x b| = |a||b| sin(theta), direction perpendicular to both a and b; area of parallelogram = |a x b|.", "Examples: (1,2,3).(4,-1,2) = 4 - 2 + 6 = 8. |(3,4)| = 5, unit vector (3/5, 4/5).", "Vector-valued functions r(t) are covered in the Exercise 11.1 lesson on MathsGuru."] },
+        "fsc-vectors": { t: "FSc Part 2 Ch 7 - Vectors", lines: ["Vector a = (a1, a2, a3). Magnitude |a| = sqrt(a1^2 + a2^2 + a3^2). Unit vector = a / |a|.", "Dot product: a.b = a1 b1 + a2 b2 + a3 b3 = |a||b| cos(theta). a.b = 0 exactly when a and b are perpendicular (non-zero vectors).", "Cross product: |a x b| = |a||b| sin(theta), direction perpendicular to both a and b; area of parallelogram = |a x b|.", "Examples: (1,2,3).(4,-1,2) = 4 - 2 + 6 = 8. |(3,4)| = 5, unit vector (3/5, 4/5)."] },
         "alevel-pure": { t: "A-Level - Differentiation, Integration and Series", lines: ["Product rule: (uv)' = u'v + uv'. Quotient rule: (u/v)' = (u'v - uv')/v^2.", "Chain rule: d/dx sin(x^2) = 2x cos(x^2).", "Integration by parts: integral u dv = uv - integral v du. Example: integral x e^x dx = e^x (x - 1) + C.", "Binomial series: (1 + x)^-1 = 1 - x + x^2 - x^3 + ... valid for |x| < 1.", "GP sum to infinity: S = a/(1 - r) for |r| < 1. Example: 8 + 4 + 2 + ... = 16.", "Partial fractions and substitution are the two workhorse integration techniques."] },
         "alevel-complex": { t: "A-Level - Complex Numbers", lines: ["z = a + bi where i^2 = -1. Real part a, imaginary part b.", "Conjugate: z* = a - bi. z x z* = a^2 + b^2 = |z|^2.", "Modulus: |z| = sqrt(a^2 + b^2). Example: |3 + 4i| = 5.", "Argument: the angle of z in the Argand diagram, usually in (-pi, pi]. Example: arg(1 + i) = pi/4.", "Example: (2 + i)(2 - i) = 4 - i^2 = 5.", "Modulus-argument form: z = r (cos t + i sin t) where r = |z| and t = arg z."] },
         "alevel-de": { t: "A-Level - Differential Equations", lines: ["A differential equation contains derivatives. Order = highest derivative present.", "Separation of variables: get all y terms with dy, all x terms with dx, then integrate.", "Example: dy/dx = 2y -> integral dy/y = integral 2 dx -> ln|y| = 2x + c -> y = A e^(2x).", "Check: dy/dx of A e^(2x) is 2A e^(2x) = 2y. Correct.", "Use the given condition (initial value) to find the constant A.", "Growth and decay: dy/dx = ky gives y = A e^(kx); k > 0 growth, k < 0 decay."] },
@@ -6235,7 +5962,23 @@
           book.chapters.forEach(function (ch) { n += lecParts(lecOf(ch)); });
           return n;
         }
-        function exCount(book) { var n = 0; book.chapters.forEach(function (ch) { n += ch.exercises.length; }); return n; }
+        /* The Exercise MCQs tab reuses the 12th Maths MCQs Book data
+           (MCQ_BOOK, defined with the MCQ Book section): its units are
+           Class 12's chapters 1-11, so only the Math 12 course has MCQs,
+           matched to its chapters by number and grouped by exercise. */
+        function mcqUnitFor(book, ch) {
+          if (!book || book.title.indexOf("Math 12") !== 0 || typeof MCQ_BOOK === "undefined") return null;
+          for (var i = 0; i < MCQ_BOOK.length; i++) if (MCQ_BOOK[i].unit === ch.n) return MCQ_BOOK[i];
+          return null;
+        }
+        function mcqCount(book) {
+          var n = 0;
+          book.chapters.forEach(function (ch) {
+            var u = mcqUnitFor(book, ch);
+            if (u) u.exercises.forEach(function (e) { n += e.qs.length; });
+          });
+          return n;
+        }
         function solCount(book) {
           var n = 0;
           book.chapters.forEach(function (ch) {
@@ -6296,7 +6039,7 @@
 
         /* One expandable chapter row (like the app's Levels), holding every
            chapter / exercise / solution link the chapter has. */
-        function chapterRow(ch) {
+        function chapterRow(ch, mcqUnit) {
           var sol = solOf(ch);
           /* The Chapters tab's chapter entry ("Chapter N — Title —
              Solutions") opens no PDF itself: students tapped it
@@ -6315,7 +6058,11 @@
           titleBtn.appendChild(document.createTextNode("Chapter " + ch.n + ": " + ch.title));
           var counts = [];
           if (hasExSol) counts.push("Chapter solutions");
-          if (ch.exercises.length) counts.push(ch.exercises.length + (ch.exercises.length === 1 ? " exercise" : " exercises"));
+          if (mcqUnit) {
+            var mqTotal = 0;
+            mcqUnit.exercises.forEach(function (e) { mqTotal += e.qs.length; });
+            counts.push(mqTotal + " MCQs");
+          }
           if (sol) {
             var sc = sol.exercises.length + (sol.review ? 1 : 0) + (sol.examples ? 1 : 0) + (sol.extras ? sol.extras.length : 0);
             counts.push(sc + (sc === 1 ? " solution" : " solutions"));
@@ -6363,9 +6110,6 @@
 
           var body = document.createElement("ul"); body.className = "entry-list"; body.hidden = true;
           if (hasExSol) body.appendChild(chapterEntryRow());
-          ch.exercises.forEach(function (ex) {
-            body.appendChild(entryRow("exercise", ex[0], "Exercise PDF · PECTAA book", "assets/exercises/" + ex[1]));
-          });
           if (sol) {
             sol.exercises.forEach(function (sx) {
               body.appendChild(entryRow("exsol", sx[0] + " — Solutions", "Worked solutions PDF", "assets/solutions/" + sx[1]));
@@ -6386,6 +6130,79 @@
               });
             });
           }
+          /* Exercise MCQs tab: this chapter's questions from the 12th
+             Maths MCQs Book, grouped by exercise and rendered exactly
+             like the MCQ Book's practice questions (tap an option, the
+             correct answer is marked at once). Built lazily — the first
+             time the tab is shown for an expanded chapter, or the
+             chapter is expanded while the tab is active — because a
+             unit can hold well over a hundred questions. */
+          var mcqItem = null, mcqBuilt = false;
+          function buildMcqs() {
+            if (!mcqItem || mcqBuilt) return;
+            mcqBuilt = true;
+            var LETTERS = ["A", "B", "C", "D"];
+            var head = document.createElement("p");
+            head.className = "exmcq-head";
+            head.textContent = "From the 12th Maths MCQs Book — Unit " + mcqUnit.unit + ": " + mcqUnit.name + ", grouped by exercise. Tap an option to check your answer.";
+            mcqItem.appendChild(head);
+            mcqUnit.exercises.forEach(function (e) {
+              var eh = document.createElement("h5");
+              eh.className = "exmcq-ex-head";
+              eh.textContent = "Exercise " + e.ex + " · " + e.qs.length + " MCQs";
+              mcqItem.appendChild(eh);
+              e.qs.forEach(function (item, idx) {
+                var box = document.createElement("div");
+                box.className = "mcq-q";
+                var qt = document.createElement("p");
+                qt.className = "mcq-q-text";
+                var qno = document.createElement("span");
+                qno.className = "qno"; qno.textContent = "Q" + (idx + 1) + ".";
+                qt.appendChild(qno);
+                qt.appendChild(document.createTextNode(item.q));
+                box.appendChild(qt);
+                var opts = document.createElement("div");
+                opts.className = "quiz-opts";
+                var verdict = document.createElement("p");
+                verdict.className = "mcq-verdict";
+                var done = false;
+                item.o.forEach(function (optText, oi) {
+                  var b = document.createElement("button");
+                  b.type = "button"; b.className = "quiz-opt";
+                  var letter = document.createElement("span");
+                  letter.className = "letter"; letter.textContent = LETTERS[oi];
+                  b.appendChild(letter);
+                  b.appendChild(document.createTextNode(optText));
+                  b.addEventListener("click", function () {
+                    if (done) return;
+                    done = true;
+                    var btns = opts.querySelectorAll("button");
+                    btns.forEach(function (x) { x.disabled = true; });
+                    btns[item.a].classList.add("correct");
+                    if (oi === item.a) {
+                      verdict.textContent = "✓ Correct — the answer is " + LETTERS[item.a] + ".";
+                      verdict.className = "mcq-verdict show good";
+                    } else {
+                      b.classList.add("wrong");
+                      verdict.textContent = "✗ Not quite — the correct answer is " + LETTERS[item.a] + ": " + item.o[item.a];
+                      verdict.className = "mcq-verdict show bad";
+                    }
+                  });
+                  opts.appendChild(b);
+                });
+                box.appendChild(opts);
+                box.appendChild(verdict);
+                mcqItem.appendChild(box);
+              });
+            });
+          }
+          if (mcqUnit) {
+            mcqItem = document.createElement("li");
+            mcqItem.className = "entry-row entry-mcq";
+            mcqItem.setAttribute("data-kind", "exmcq");
+            mcqItem._buildMcqs = buildMcqs;
+            body.appendChild(mcqItem);
+          }
           var empty = document.createElement("li"); empty.className = "entry-empty"; empty.hidden = true;
           body.appendChild(empty);
 
@@ -6393,6 +6210,7 @@
           function flip() {
             isOpen = !isOpen;
             body.hidden = !isOpen;
+            if (isOpen && mcqItem && !mcqItem.hidden) buildMcqs();
             titleBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
             toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
             toggle.textContent = isOpen ? "−" : "+";
@@ -6420,8 +6238,8 @@
               empty.hidden = shown > 0;
               if (!shown) empty.textContent = kind === "chapter"
                 ? "No chapter entry for this chapter yet — its solutions are in the Exercise PDFs and Worked Examples tabs."
-                : kind === "exercise"
-                  ? "No exercise PDFs for this chapter — its solutions are in the Exercise PDFs tab."
+                : kind === "exmcq"
+                  ? "No MCQs for this chapter yet — Exercise MCQs are the 12th Maths MCQs Book questions, found under the Math 12 chapters, grouped by exercise."
                   : kind === "exsol"
                     ? "No exercise solution PDFs for this chapter yet."
                     : kind === "examples"
@@ -6429,6 +6247,10 @@
                       : kind === "lecture"
                         ? "No video lectures for this chapter yet — lectures are added here as they are published."
                         : "No files for this chapter yet.";
+            }
+            if (kind === "exmcq" && !list.hidden) {
+              var mi = list.querySelector(".entry-mcq");
+              if (mi && mi._buildMcqs) mi._buildMcqs();
             }
           }
         }
@@ -6455,7 +6277,10 @@
           var main = document.createElement("div"); main.className = "course-main";
           var title = document.createElement("h3"); title.className = "course-title"; title.textContent = book.title;
           var info = document.createElement("div"); info.className = "course-info";
-          [["Board", "PECTAA · All Punjab Board"], ["Chapters", String(book.chapters.length)], ["Exercises", String(exCount(book))], ["Solution PDFs", String(solCount(book))]].forEach(function (pair) {
+          var infoPairs = [["Board", "PECTAA · All Punjab Board"], ["Chapters", String(book.chapters.length)], ["Solution PDFs", String(solCount(book))]];
+          var mqBookTotal = mcqCount(book);
+          if (mqBookTotal) infoPairs.splice(2, 0, ["MCQs", String(mqBookTotal)]);
+          infoPairs.forEach(function (pair) {
             var d = document.createElement("div");
             var s = document.createElement("span"); s.textContent = pair[0];
             var b = document.createElement("b"); b.textContent = pair[1];
@@ -6465,8 +6290,8 @@
           var tabs = document.createElement("div"); tabs.className = "course-tabs";
           tabs.setAttribute("role", "tablist"); tabs.setAttribute("aria-label", "Course content");
           var listWrap = document.createElement("div"); listWrap.className = "chapter-list";
-          book.chapters.forEach(function (ch) { listWrap.appendChild(chapterRow(ch)); });
-          [["chapter", "Chapters"], ["exercise", "Exercises"], ["exsol", "Exercise PDFs"], ["examples", "Worked Examples"], ["lecture", "Lectures"]].forEach(function (t, idx) {
+          book.chapters.forEach(function (ch) { listWrap.appendChild(chapterRow(ch, mcqUnitFor(book, ch))); });
+          [["chapter", "Chapters"], ["exsol", "Exercise PDFs"], ["examples", "Worked Examples"], ["exmcq", "Exercise MCQs"], ["lecture", "Lectures"]].forEach(function (t, idx) {
             var btn = document.createElement("button"); btn.type = "button"; btn.className = "course-tab"; btn.textContent = t[1];
             btn.setAttribute("data-tab-kind", t[0]);
             btn.setAttribute("role", "tab"); btn.setAttribute("aria-selected", idx === 0 ? "true" : "false");
@@ -6492,10 +6317,10 @@
           var bodyEl = document.createElement("div"); bodyEl.className = "course-body";
           var h = document.createElement("h3"); h.textContent = courseName(book);
           var meta = document.createElement("p"); meta.className = "course-meta";
-          var ex = exCount(book), so = solCount(book), lc = lecCount(book);
+          var so = solCount(book), lc = lecCount(book), mq = mcqCount(book);
           meta.textContent = courseSub(book) + " · " + book.chapters.length + " chapters"
-            + (ex ? " · " + ex + " exercises" : " · solutions only")
             + (so ? " · " + so + " solution PDFs" : "")
+            + (mq ? " · " + mq + " MCQs" : "")
             + (lc ? " · " + lc + " video lectures" : "");
           var open = document.createElement("button"); open.type = "button"; open.className = "btn primary course-open"; open.textContent = "Open Course";
           open.addEventListener("click", function () { openCourse(book); });
