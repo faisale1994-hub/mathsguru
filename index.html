@@ -1143,13 +1143,13 @@
 <section class="block" id="books" aria-labelledby="books-heading">
           <div class="sec-head">
             <h2 id="books-heading">📁 Files — PECTAA Maths Books, Chapters, Exercises &amp; Solutions</h2>
-            <p>The Punjab (PECTAA / Punjab Textbook Board) maths books, arranged class by class — <b>Math 9, Math 10, Math 11 and Math 12</b>. Start with <b>My Courses</b>: open a course and every chapter keeps its chapter PDF, exercise PDFs, worked-solution PDFs and video lectures together in one place. Below the courses are the <b>Class 9 and Class 10 chapter notes</b>: MathsGuru's own notes — key ideas, formulas and a must-know result for each chapter — with the worked solutions for the chapter's topic attached underneath, plus the complete Class 10 PECTAA textbook (248 pages) in full.</p>
+            <p>The Punjab (PECTAA / Punjab Textbook Board) maths books, arranged class by class — <b>Math 9, Math 10, Math 11 and Math 12</b>. Start with <b>My Courses</b>: open a course and every chapter keeps its worked-solutions PDF, the book's exercise PDFs and its video lectures together in one place. Below the courses are the <b>Class 9 and Class 10 books</b>, chapter by chapter: each chapter's PDF button opens its worked solutions where they are published, with the solutions for every exercise attached underneath, plus the complete Class 10 PECTAA textbook (248 pages) in full.</p>
           </div>
           <h3 style="font-size:1.45rem;font-weight:800;margin:6px 0 0;color:var(--accent);">My Courses — Maths (Classes 9–12)</h3>
-          <p style="color:var(--ink-soft);margin:8px 0 0;">Your four maths courses, book by book, in class order. Open a course, pick a chapter, then use its tabs: <b>Chapters</b> for the whole-chapter PDF, <b>Exercises</b> for single exercises, <b>Solutions</b> for the worked solutions, and <b>Lectures</b> for the video lectures.</p>
+          <p style="color:var(--ink-soft);margin:8px 0 0;">Your four maths courses, book by book, in class order. Open a course, pick a chapter, then use its tabs: <b>Chapters</b> for the chapter's worked-solutions PDF, <b>Exercises</b> for single exercises from the book, <b>Solutions</b> for the worked solutions of every exercise, and <b>Lectures</b> for the video lectures.</p>
           <div id="fileBookList"></div>
           <h3 style="font-size:1.45rem;font-weight:800;margin:38px 0 0;color:var(--accent);">Chapter Notes — Class 9 &amp; 10</h3>
-          <p style="color:var(--ink-soft);margin:8px 0 0;">Chapter-by-chapter notes for the Matric Class 9 and Class 10 books. Download the notes for any single chapter or the whole book in one PDF — and open the worked solutions attached under a chapter to practise from them.</p>
+          <p style="color:var(--ink-soft);margin:8px 0 0;">The Matric Class 9 and Class 10 books, chapter by chapter. A chapter's PDF button opens its worked solutions where they are published — chapters without a published solution set are labelled Summary notes — and the solutions for every exercise are attached under the chapter to practise from.</p>
           <div id="bookList"></div>
           <p style="color:var(--ink-soft);margin:18px 0 0;"><b>Note:</b> every PDF opens in the reader on this page — nothing opens in a new tab. Inside the reader, use <b>Download PDF</b> to save the file to your phone.</p>
         </section>
@@ -5882,7 +5882,7 @@
           art.className = "lesson";
           var tag = document.createElement("span"); tag.className = "lesson-tag"; tag.textContent = "PECTAA Textbook";
           var h = document.createElement("h3"); h.textContent = book.title;
-          var sub = document.createElement("p"); sub.className = "lesson-sub"; sub.textContent = book.chapters.length + " chapters. Download MathsGuru's notes for any single chapter, open the worked solutions attached under a chapter, or download the whole book's notes in one PDF.";
+          var sub = document.createElement("p"); sub.className = "lesson-sub"; sub.textContent = book.chapters.length + " chapters. A chapter's PDF button opens its worked solutions where they are published — a chapter without a published solution set says Summary notes instead — and every exercise's solutions are attached under its chapter.";
           var btnWrap = document.createElement("p"); btnWrap.style.marginTop = "14px";
           var allBtn = document.createElement("button"); allBtn.className = "btn primary"; allBtn.type = "button"; allBtn.setAttribute("data-notes", "book:" + book.id); allBtn.textContent = "Download all chapter notes (PDF)";
           btnWrap.appendChild(allBtn);
@@ -6060,7 +6060,6 @@
          Related with Area, Practical Geometry — Triangles), Class 10
          Variations and Projection of a Side of a Triangle — get none. */
       var NOTES_CHAPTER_SOLUTIONS = {
-        "m9:0": ["10th-ch03-matrices-and-determinants", "Math 10 · Chapter 3 — Matrices and Determinants"],
         "m9:1": ["9th-ch01-real-numbers.pdf", "Math 9 · Chapter 1 — Real Numbers"],
         "m9:2": ["9th-ch02-logarithms.pdf", "Math 9 · Chapter 2 — Logarithms"],
         "m9:3": ["9th-ch04-factorization-and-algebraic-manipulation.pdf", "Math 9 · Chapter 4 — Factorization and Algebraic Manipulation"],
@@ -6087,9 +6086,30 @@
         for (var i = 0; i < items.length; i++) {
           var li = items[i];
           var map = NOTES_CHAPTER_SOLUTIONS[li.getAttribute("data-notes-chapter")];
-          if (!map) continue;
-          var sol = FILE_SOLUTIONS[map[0]];
-          if (!sol) continue;
+          var notesBtn = li.querySelector("button[data-notes]");
+          var chNameEl = li.querySelector("b");
+          var chName = chNameEl ? chNameEl.textContent : "Chapter";
+          var sol = map ? FILE_SOLUTIONS[map[0]] : null;
+          if (!sol) {
+            /* No published solution set for this chapter: its PDF button
+               keeps generating the chapter summary, but is labelled
+               plainly as summary notes so it can never be mistaken for
+               the chapter's solutions. */
+            if (notesBtn) notesBtn.textContent = "Summary notes (PDF)";
+            continue;
+          }
+          /* The chapter's PDF button opens the chapter's real worked
+             solutions — the chapter-wide worked-examples solution PDF
+             of the mapped course chapter — not the generated summary
+             notes it used to produce. The per-exercise solution
+             buttons are added below as before. */
+          var keyFile = sol.examples || sol.review || (sol.exercises.length ? sol.exercises[0][1] : null) || (sol.extras && sol.extras.length ? sol.extras[0][1] : null);
+          if (notesBtn && keyFile) {
+            notesBtn.removeAttribute("data-notes");
+            notesBtn.setAttribute("data-view-pdf", GH_SOLUTIONS + keyFile);
+            notesBtn.setAttribute("data-view-title", chName + " — Solutions (" + map[1] + ")");
+            notesBtn.textContent = "Solutions (PDF)";
+          }
           var wrap = document.createElement("div"); wrap.className = "notes-sol";
           var head = document.createElement("span"); head.className = "notes-sol-head";
           head.textContent = "Worked solutions — " + map[1] + " (new PECTAA book):";
@@ -6265,13 +6285,22 @@
            chapter / exercise / solution link the chapter has. */
         function chapterRow(ch) {
           var sol = solOf(ch);
+          /* The chapter's own PDF entry (the Chapters tab's first row)
+             opens the chapter's real worked solutions — the chapter-wide
+             worked-examples solution PDF of the chapter's solution set —
+             never the textbook chapter PDF: this entry is the one
+             students tap for a chapter's solutions, and the textbook
+             itself stays available as the full-book read further down
+             the page. A chapter with no published solution set gets no
+             chapter entry at all rather than a textbook stand-in. */
+          var chSolFile = sol ? (sol.examples || sol.review || (sol.exercises.length ? sol.exercises[0][1] : null) || (sol.extras && sol.extras.length ? sol.extras[0][1] : null)) : null;
           var row = document.createElement("div"); row.className = "chapter-row";
           var head = document.createElement("div"); head.className = "chapter-head";
           var titleBtn = document.createElement("button"); titleBtn.type = "button"; titleBtn.className = "chapter-head-text";
           titleBtn.setAttribute("aria-expanded", "false");
           titleBtn.appendChild(document.createTextNode("Chapter " + ch.n + ": " + ch.title));
           var counts = [];
-          if (ch.pdf) counts.push("Chapter PDF");
+          if (chSolFile) counts.push("Chapter solutions");
           if (ch.exercises.length) counts.push(ch.exercises.length + (ch.exercises.length === 1 ? " exercise" : " exercises"));
           if (sol) {
             var sc = sol.exercises.length + (sol.review ? 1 : 0) + (sol.examples ? 1 : 0) + (sol.extras ? sol.extras.length : 0);
@@ -6289,7 +6318,7 @@
           head.appendChild(titleBtn); head.appendChild(toggle);
 
           var body = document.createElement("ul"); body.className = "entry-list"; body.hidden = true;
-          if (ch.pdf) body.appendChild(entryRow("chapter", "Chapter " + ch.n + " — " + ch.title + " (full chapter)", "Chapter PDF · PECTAA book", "assets/" + ch.pdf));
+          if (chSolFile) body.appendChild(entryRow("chapter", "Chapter " + ch.n + " — " + ch.title + " — Solutions", "Worked solutions PDF", "assets/solutions/" + chSolFile));
           ch.exercises.forEach(function (ex) {
             body.appendChild(entryRow("exercise", ex[0], "Exercise PDF · PECTAA book", "assets/exercises/" + ex[1]));
           });
@@ -6346,7 +6375,7 @@
             if (empty) {
               empty.hidden = shown > 0;
               if (!shown) empty.textContent = kind === "chapter"
-                ? "This book has no chapter PDFs — its chapters are covered in the Solutions tab."
+                ? "No chapter solutions PDF for this chapter yet — see the Solutions tab."
                 : kind === "exercise"
                   ? "No exercise PDFs for this chapter — see the Solutions tab."
                   : kind === "lecture"
