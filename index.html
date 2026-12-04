@@ -6316,14 +6316,14 @@
         cardMeta: "Class 12 Statistics (FSc)",
         base: "https://faisale1994-hub.github.io/mathsguru/assets/statistics/",
         chapters: [
-          { n: 10, title: "Normal Distribution", notes: [["Theory", "stats-ch10-theory.pdf"], ["Numericals", "stats-ch10-numericals.pdf"], ["Short Questions", "stats-ch10-shorts.pdf"]] },
-          { n: 11, title: "Sampling Techniques", notes: [["Theory", "stats-ch11-theory.pdf"], ["Numericals", "stats-ch11-numericals.pdf"], ["Short Questions", "stats-ch11-shorts.pdf"]] },
-          { n: 12, title: "Estimation", notes: [["Theory", "stats-ch12-theory.pdf"], ["Short Questions", "stats-ch12-shorts.pdf"]] },
-          { n: 13, title: "Hypothesis Testing", notes: [["Theory", "stats-ch13-theory.pdf"], ["Short Questions", "stats-ch13-shorts.pdf"]] },
-          { n: 14, title: "Simple Linear Regression and Correlation", notes: [["Theory", "stats-ch14-theory.pdf"], ["Short Questions", "stats-ch14-shorts.pdf"]] },
-          { n: 15, title: "Association", notes: [["Theory", "stats-ch15-theory.pdf"], ["Numericals", "stats-ch15-numericals.pdf"], ["Short Questions", "stats-ch15-shorts.pdf"]] },
-          { n: 16, title: "Analysis of Time Series", notes: [["Theory", "stats-ch16-theory.pdf"], ["Numericals", "stats-ch16-numericals.pdf"], ["Short Questions", "stats-ch16-shorts.pdf"]] },
-          { n: 17, title: "Orientation of Computers", notes: [["Short Questions", "stats-ch17-shorts.pdf"]] }
+          { n: 10, title: "Normal Distribution", notes: [["Theory", "stats-ch10-theory.pdf"], ["Numericals", "stats-ch10-numericals.pdf"], ["Short Questions", "stats-ch10-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch10-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch10-exercise-solutions.pdf"]] },
+          { n: 11, title: "Sampling Techniques", notes: [["Theory", "stats-ch11-theory.pdf"], ["Numericals", "stats-ch11-numericals.pdf"], ["Short Questions", "stats-ch11-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch11-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch11-exercise-solutions.pdf"]] },
+          { n: 12, title: "Estimation", notes: [["Theory", "stats-ch12-theory.pdf"], ["Short Questions", "stats-ch12-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch12-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch12-exercise-solutions.pdf"]] },
+          { n: 13, title: "Hypothesis Testing", notes: [["Theory", "stats-ch13-theory.pdf"], ["Short Questions", "stats-ch13-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch13-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch13-exercise-solutions.pdf"]] },
+          { n: 14, title: "Simple Linear Regression and Correlation", notes: [["Theory", "stats-ch14-theory.pdf"], ["Short Questions", "stats-ch14-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch14-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch14-exercise-solutions.pdf"]] },
+          { n: 15, title: "Association", notes: [["Theory", "stats-ch15-theory.pdf"], ["Numericals", "stats-ch15-numericals.pdf"], ["Short Questions", "stats-ch15-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch15-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch15-exercise-solutions.pdf"]] },
+          { n: 16, title: "Analysis of Time Series", notes: [["Theory", "stats-ch16-theory.pdf"], ["Numericals", "stats-ch16-numericals.pdf"], ["Short Questions", "stats-ch16-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch16-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch16-exercise-solutions.pdf"]] },
+          { n: 17, title: "Orientation of Computers", notes: [["Short Questions", "stats-ch17-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch17-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch17-exercise-solutions.pdf"]] }
         ]
       };
       /* Statistics 11 mirrors Statistics 12 exactly — same course card,
@@ -14976,6 +14976,2570 @@
     ]
    }
   ]
+ },
+ {
+  "unit": 14,
+  "name": "Regression and Correlation",
+  "exercises": [
+   {
+    "ex": "14",
+    "qs": [
+     {
+      "q": "The term regression was used by:",
+      "o": [
+       "Newton",
+       "Pearson",
+       "Galton",
+       "Spearman"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The dependence of one variable upon other is called.",
+      "o": [
+       "Regression",
+       "Correlation",
+       "Covariance",
+       "None of These"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In regression, the dependent variable is assumed to be:",
+      "o": [
+       "Fixed",
+       "Random",
+       "Zero",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In regression the independent variable is assumed to be:",
+      "o": [
+       "Fixed",
+       "Random",
+       "Constant",
+       "Zero"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In simple regression equation, the number of variables involved are:",
+      "o": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In simple linear regression equation, the number of independent variable is:",
+      "o": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In the regression equation X= a + bY , X is Called:",
+      "o": [
+       "Dependent variable",
+       "Independent Variable",
+       "Qualitative Variable",
+       "Quantitative Variable"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Dependent variable is also called:",
+      "o": [
+       "Regressor",
+       "Regressand",
+       "Continuous",
+       "Qualitative Variable"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The independent variable is also called:",
+      "o": [
+       "Regressor",
+       "Predictand",
+       "Responsive variable",
+       "All of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The graph showing the paired point of (x,y) is called:",
+      "o": [
+       "Histogram",
+       "Historigram",
+       "Scatter diagram",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The best fitting trend is one in which the sum of squares of residuals is:",
+      "o": [
+       "Maximum",
+       "Zero",
+       "Least",
+       "Negative"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The graph of regression is called:",
+      "o": [
+       "Polygon",
+       "Histogram",
+       "Scatter diagram",
+       "Ogive"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In estimated regression line y = a + bx , b is called:",
+      "o": [
+       "Slope",
+       "Intercept",
+       "Random error",
+       "Regressor"
+      ],
+      "a": 0
+     },
+     {
+      "q": "When value of 𝑏𝑥𝑦 is negative, the 𝑏𝑦𝑥 is:",
+      "o": [
+       "Negative",
+       "Positive",
+       "One",
+       "Zero"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If 𝑏𝑦𝑥 is positive , then 𝑏𝑥𝑦 will be:",
+      "o": [
+       "Negative",
+       "Positive",
+       "0",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Regression coefficient and slope of the line are:",
+      "o": [
+       "Different",
+       "Same",
+       "Unequal",
+       "Independent"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A simple linear regression model contains:",
+      "o": [
+       "One variables",
+       "Two variables",
+       "Three variables",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In regression, ∑ 𝑦̂ is equal to:",
+      "o": [
+       "0",
+       "∑ 𝑦",
+       "Slope",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "When the regression line passes through origin then intercept is:",
+      "o": [
+       "Zero",
+       "Negative",
+       "Positive",
+       "One"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In regression line of y on x:",
+      "o": [
+       "∑ 𝑥 = ∑ 𝑥̂",
+       "∑ 𝑦 = ∑ 𝑦̂",
+       "∑(𝑦 − 𝑦̂) = 0",
+       "Both b and c"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The regression line always pass through the points:",
+      "o": [
+       "(x, y)",
+       "(𝑥̄ , 𝑦̄)",
+       "(𝑥̄ , 𝑦)",
+       "(𝑥, 𝑦̄)"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If y = a + bx , Which one is always true:",
+      "o": [
+       "∑(𝑥 − 𝑥̂) = 0",
+       "∑(𝑥 − 𝑥̂) = ∑(𝑦 − 𝑦̂)",
+       "∑(𝑦 − 𝑦̂) = 0",
+       "∑(𝑦 − 𝑦̂)² = 0"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If 𝑦̂ = 𝑏𝑥 the ‘a’ is :",
+      "o": [
+       "Non-negative",
+       "Negative",
+       "Zero",
+       "Slope"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In regression the sum of errors i.e. ∑(𝑦 − 𝑦̂) is :",
+      "o": [
+       "Zero",
+       "<0",
+       ">0",
+       "≠0"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If y = 2 + 0.6x then the slope of the line is:",
+      "o": [
+       "2",
+       "2.6",
+       "0.6",
+       "Zero"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The best fitting curve has sum of squares of residuals:",
+      "o": [
+       "Maximum",
+       "Minimum",
+       "Zero",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "For 𝑦̂ = 𝑎 + 𝑏𝑥, ∑(𝑦 − 𝑦̂)is always___________.",
+      "o": [
+       "Equal to zero",
+       "Negative",
+       "Greater than zero",
+       "None of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If ∑(𝑥 − 𝑥̄ )(𝑦 − 𝑦̄) is zero then the regression coefficient y on x will be:",
+      "o": [
+       "More than zero",
+       "Less than zero",
+       "Exactly zero",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Regression coefficient is independent of :",
+      "o": [
+       "Scale",
+       "Origin",
+       "Both a and b",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If ∑ 𝑦 = 96 , n=8, if b = 0 then ‘a’ is:",
+      "o": [
+       "10",
+       "11",
+       "12",
+       "13"
+      ],
+      "a": 2
+     },
+     {
+      "q": "For best fitted line ∑(𝑦 − 𝑦̂)² is:",
+      "o": [
+       "Maximum",
+       "Minimum",
+       "Zero",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In estimated regression line 𝑦̂ = 𝑎 + 𝑏𝑥, b is called:",
+      "o": [
+       "Slope",
+       "Intercept",
+       "Regressor",
+       "Random error"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In regression equation y = a + bx the value of a is:",
+      "o": [
+       "𝑦̄ – 𝑏𝑥̄",
+       "𝑥̄ + 𝑏𝑦̄",
+       "𝑥̄ – 𝑏𝑦̄",
+       "None of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In the regression equation y = a + bx, ‘a’ is called:",
+      "o": [
+       "X-intercept",
+       "Y-intercept",
+       "Dependent variable",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The two regression coefficient have always:",
+      "o": [
+       "Opposite sign",
+       "Same sign",
+       "Negative sign",
+       "Positive sign"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In the regression 𝑦̂ = 𝑎 + 𝑏𝑥, the “y” is called",
+      "o": [
+       "Independent variable",
+       "Dependent Variable",
+       "Fix variable",
+       "Constant"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The range of slope in a regression line 𝑦̂ = 𝑎 + 𝑏𝑥, is:",
+      "o": [
+       "-1 to +1",
+       "0 to 1",
+       "−∞ to +∞",
+       "0 to ∞"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The slope of the regression line y on x is also called the:",
+      "o": [
+       "Correlation coefficient of x on y",
+       "Regression coefficient of x on y",
+       "Correlation coefficient of y on x",
+       "Regression coefficient of y on x"
+      ],
+      "a": 3
+     },
+     {
+      "q": "If Y = 2 – 0.2X, then the value of Y-intercept is equal to:",
+      "o": [
+       "-0.2",
+       "2",
+       "0.2X",
+       "X"
+      ],
+      "a": 1
+     },
+     {
+      "q": "For the regression equation 𝑦̂ = 𝑎 + 𝑏𝑥, the intercept is:",
+      "o": [
+       "𝑦̂",
+       "a",
+       "b",
+       "X"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If both regression coefficient are negative, then the correlation coefficient will be:",
+      "o": [
+       "Negative",
+       "Positive",
+       "Zero",
+       "1"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If cov(x, y) = 0 then coefficient of correlation is:",
+      "o": [
+       "Negative",
+       "Positive",
+       "Zero",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In correlation both variables are:",
+      "o": [
+       "Random",
+       "Non-Random",
+       "Constant",
+       "Fractional"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Coefficient of correlation is calculated between two variables which are both:",
+      "o": [
+       "Quantitative",
+       "Qualitative",
+       "Nominal",
+       "Ordinal"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The sample correlation coefficient is denoted by:",
+      "o": [
+       "𝜌",
+       "r",
+       "B",
+       "𝛽"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In case of correlation both variable x and y are assumed to be:",
+      "o": [
+       "Fixed",
+       "Unknown",
+       "Known",
+       "Random"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Strength of relationship between two variable is called:",
+      "o": [
+       "Regression",
+       "Correlation",
+       "Causation",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "When two variables are uncorrelated then the value of ‘r’ will be:",
+      "o": [
+       "-1",
+       "0",
+       "1",
+       "0.5"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If all points ( Xᵢ, Yᵢ) in the scatter diagram lie near a line the correlation coefficient is :",
+      "o": [
+       "Linear",
+       "Inverse",
+       "Non linear",
+       "None of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Correlation is said to be positively perfect, if:",
+      "o": [
+       "𝑟𝑥𝑦=𝑟𝑦𝑥",
+       "r = 0.98",
+       "r = 1",
+       "r = 0"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If 𝑟𝑥𝑦 = -0.84 then 𝑟𝑦𝑥 is:",
+      "o": [
+       "0.84",
+       "0.42",
+       "-0.84",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If 𝑟𝑥𝑦 = 0.6, 𝑏𝑥𝑦 = 1.2 then 𝑏𝑦𝑥=",
+      "o": [
+       "0.30",
+       "0.20",
+       "0.72",
+       "0.36"
+      ],
+      "a": 0
+     },
+     {
+      "q": "√𝑏𝑦𝑥 . 𝑏𝑥𝑦 is called:",
+      "o": [
+       "A.M",
+       "G.M",
+       "H.M",
+       "Median"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If the both regression coefficient are negative the coefficient of correlation is:",
+      "o": [
+       "Positive",
+       "Negative",
+       "Zero",
+       "1"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The value of r² for a particular situation is 0.49. What is the coefficient of correlation?",
+      "o": [
+       "0.49",
+       "0.7",
+       "0.07",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If both variable x and y move in same direction, then the coefficient of correlation is:",
+      "o": [
+       "Positive",
+       "Negative",
+       "Zero",
+       "One"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Correlation coefficient lies between:",
+      "o": [
+       "0 and +1",
+       "-1 and +1",
+       "-1 and 0",
+       "Only 1"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The value of correlation coefficient is always in the range:",
+      "o": [
+       "0 to 1",
+       "-1 to 0",
+       "-1 to 1",
+       "All"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If 𝑟𝑥𝑦 = 0.8, then 𝑟𝑦𝑥,",
+      "o": [
+       "0.4",
+       "0.8",
+       "0.64",
+       "0.10"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The range of 𝑟𝑥𝑦 is:",
+      "o": [
+       "-1 to +1",
+       "0 to 1",
+       "-1 to 0",
+       "−∞ to + ∞"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The value of r is zero if:",
+      "o": [
+       "Var (x) = 0",
+       "Var (y) = 0",
+       "Cov (x, y) = 0",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Correlation coefficient is independent of:",
+      "o": [
+       "Origin",
+       "Scale",
+       "Both A and B",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If 𝑏𝑦𝑥 = 0.16, 𝑏𝑥𝑦 = 0.04 then 𝑟𝑥𝑦 is:",
+      "o": [
+       "0.08",
+       "0.8",
+       "0.16",
+       "0.04"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If 𝑏𝑥𝑦 = -1 and 𝑏𝑦𝑥 = -1 then 𝑟𝑥𝑦 is equal to:",
+      "o": [
+       "1",
+       "-1",
+       "0",
+       "0.5"
+      ],
+      "a": 1
+     },
+     {
+      "q": "𝑟𝑥𝑦 cannot exceed:",
+      "o": [
+       "-1",
+       "0",
+       "+1",
+       "√−1"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If 𝑟𝑥𝑦 = 0.75 then 𝑟𝑦𝑥 will be:",
+      "o": [
+       "0.25",
+       "0.50",
+       "0.75",
+       "-0.75"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Two variables are uncorrelated then value of r is:",
+      "o": [
+       "-1",
+       "0",
+       "1",
+       "Fractional"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If r > 0 &𝑏𝑥𝑦> 0 then 𝑏𝑦𝑥:",
+      "o": [
+       "<0",
+       ">0",
+       "0",
+       "≤0"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The signs of regression coefficients and correlation coefficient are always:",
+      "o": [
+       "Different",
+       "Same",
+       "Zero",
+       "One"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The value of 𝑟𝑥𝑦 always lies between:",
+      "o": [
+       "-1 and 1",
+       "−∞ and 0",
+       "0 and 1",
+       "0 and ∞"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If two variables are uncorrelated, the value of ‘r’ is:",
+      "o": [
+       "-1",
+       "1",
+       "Zero",
+       "2"
+      ],
+      "a": 2
+     },
+     {
+      "q": "√𝑏𝑥𝑦 × 𝑏𝑦𝑥 is equal to:",
+      "o": [
+       "B",
+       "r",
+       "a",
+       "All these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If 𝑏𝑥𝑦 = -2 and 𝑟𝑥𝑦 = -1 then 𝑏𝑦𝑥 is equal to:",
+      "o": [
+       "-1",
+       "-2",
+       "0.5",
+       "-0.5"
+      ],
+      "a": 3
+     },
+     {
+      "q": "If 𝑏𝑦𝑥 = 𝑟𝑥𝑦 then which one is true:",
+      "o": [
+       "𝑏𝑥𝑦 = 𝑏𝑦𝑥",
+       "𝑏𝑥𝑦 = 𝑟𝑦𝑥",
+       "𝑏𝑥𝑦 = 𝑟𝑥𝑦",
+       "All of these"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Correlation coefficient and regression coefficient have:",
+      "o": [
+       "Same signs",
+       "Opposite signs",
+       "Different signs",
+       "No signs"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If both variable x and y increase or decrease simultaneously, then the coefficient of correlation will be:",
+      "o": [
+       "Positive",
+       "Negative",
+       "Zero",
+       "One"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If 𝑏𝑥𝑦 = 𝑏𝑦𝑥 = 1 and 𝑆𝑥 = 𝑆𝑦 then 𝑟𝑥𝑦 will be:",
+      "o": [
+       "Zero",
+       "-1",
+       "1",
+       "0.5"
+      ],
+      "a": 2
+     },
+     {
+      "q": "When two variables move in the opposite direction, then the correlation is:",
+      "o": [
+       "Negative",
+       "Positive",
+       "Fractional",
+       "None"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If 𝑏𝑥𝑦> 0 and 𝑏𝑦𝑥> 0 then r:",
+      "o": [
+       "< 0",
+       "> 0",
+       "0",
+       "1"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The correlation coefficient is the __________of two regression coefficient.",
+      "o": [
+       "G.M",
+       "Median",
+       "H.M",
+       "A.M"
+      ],
+      "a": 0
+     },
+     {
+      "q": "When the value of 𝑏𝑥𝑦 is negative then 𝑏𝑦𝑥 is:",
+      "o": [
+       "Negative",
+       "One",
+       "Positive",
+       "Infinity"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If regression coefficient 𝑏𝑦𝑥 = 1.6 and 𝑏𝑥𝑦 = 0.4 then 𝑟𝑥𝑦 will be:",
+      "o": [
+       "0.4",
+       "0.64",
+       "0.8",
+       "-0.8"
+      ],
+      "a": 2
+     },
+     {
+      "q": "For a least square linear trend y = a + bx:",
+      "o": [
+       "∑ 𝑦 = ∑ 𝑦̂",
+       "∑ 𝑒 = 0",
+       "∑(𝑦 − 𝑦̂) = 0",
+       "All of these"
+      ],
+      "a": 3
+     },
+     {
+      "q": "In regression 𝑌̂ = 𝑎 + 𝑏𝑥 independent variable is denoted by:",
+      "o": [
+       "Y",
+       "X",
+       "a",
+       "b"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Independent variable is also called:",
+      "o": [
+       "Regressor",
+       "Regressand",
+       "Predictand",
+       "Explained"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If both correlated variable move in same direction then correlation will be:",
+      "o": [
+       "Zero",
+       "Negative",
+       "Positive",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "For best fitted line ∑(𝑦 − 𝑦̂)² is:",
+      "o": [
+       "Maximum",
+       "Minimum",
+       "Zero",
+       "none"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The least square regression line y on x minimizes:",
+      "o": [
+       "∑(𝑥 − 𝑥̄ )",
+       "∑(𝑦 − 𝑦̂)²",
+       "∑(𝑦 − 𝑥̄ )2",
+       "∑(𝑥 − 𝑦̂)²"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How many lines of regression can be obtained from a set of variables?",
+      "o": [
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If the value of any regression coefficient is zero then two variables are in:",
+      "o": [
+       "Same direction",
+       "Opposite direction",
+       "parallel direction",
+       "inverse direction"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In model, 𝑦̂ = 𝑎 = 𝑏𝑥, then a is called:",
+      "o": [
+       "Axis",
+       "Intercept",
+       "slope",
+       "All of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The simple regression error ei is an estimate of:",
+      "o": [
+       "Random error",
+       "Bias",
+       "Statistic",
+       "population error"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If 3y = 3x + 2 then 𝑏𝑦𝑥 is equal to:",
+      "o": [
+       "2",
+       "1",
+       "{{frac:2:3}}",
+       "{{frac:3:2}}"
+      ],
+      "a": 1
+     },
+     {
+      "q": "When regression lines passes through origin, then “a” is:",
+      "o": [
+       "Zero",
+       "Negative",
+       ">Zero",
+       "None of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The relationship between correlation coefficient (r) and the regression Coefficient is:",
+      "o": [
+       "(𝑏𝑦𝑥 . 𝑏𝑥𝑦)¹⁄₂",
+       "{{frac:𝑏𝑦𝑥𝑏𝑥𝑦:2}}",
+       "(𝑏𝑦𝑥 . 𝑏𝑥𝑦 )²",
+       "None of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "For a given set of bivariate data, if 𝑏𝑦𝑥 = 𝑏𝑥𝑦 = r, then:",
+      "o": [
+       "𝑆𝑥 ≠ 𝑆𝑦",
+       "𝑆𝑥 > 𝑆𝑦",
+       "𝑆𝑥 < 𝑆𝑦",
+       "𝑆𝑥 = 𝑆𝑦"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The value of ‘r’ is zero if:",
+      "o": [
+       "Covariance (X, Y)",
+       "Var(X) = 0",
+       "Var(Y) = 0",
+       "None of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which of the following values cannot be assumed by “r”:",
+      "o": [
+       "0.05",
+       "1.11",
+       "-0.99",
+       "0.888"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Coefficient of correlation is the______ of two regression coefficient:",
+      "o": [
+       "A.M",
+       "H.M",
+       "G.M",
+       "median"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Two regression lines are perpendicular to each other, then:",
+      "o": [
+       "r = {{frac:1:2}}",
+       "r = 0",
+       "r = {{frac:1:3}}",
+       "r = ±1"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If x decrease and y increases its value, then r is:",
+      "o": [
+       "Negative",
+       "0",
+       "Positive",
+       "May be +ve or -ve"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The sum of squares of residual is denoted by:",
+      "o": [
+       "e",
+       "∑ 𝑒",
+       "∑ 𝑒²",
+       "{{frac:∑ 𝑒²:𝑛}}"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If 𝑦̂ = 2 + 0.6𝑥, then the value of intercept is:",
+      "o": [
+       "2",
+       "0.30",
+       "1.2",
+       "0.6"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The dependence of one variable upon other is called:",
+      "o": [
+       "Regression",
+       "Correlation",
+       "Covariance",
+       "None of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "For regression equation 𝑦̂ = a + bx, the intercept is:",
+      "o": [
+       "𝑦̂",
+       "a",
+       "b",
+       "bx"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If 𝑟𝑥𝑦 = 0.75, the correlation co-efficient between u = 1.5x and v = 2y, then 𝑟𝑢𝑣 ,",
+      "o": [
+       "Zero",
+       "0.75",
+       "-0.75",
+       "1.5"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In a regression line 𝑦̂ = a + bx, which of the following is a true statement:",
+      "o": [
+       "∑ 𝑥 = ∑ 𝑋̂",
+       "∑ 𝑦 = ∑ 𝑌̂",
+       "∑ 𝑋̂ = ∑ 𝑌̂",
+       "∑ 𝑥 = ∑ 𝑦"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If 𝑦 = 10 − 2𝑥, then the slope of line is:",
+      "o": [
+       "10",
+       "2",
+       "-2",
+       "Unknown"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In regression ∑(𝑦 − 𝑦̂) is equal to:",
+      "o": [
+       "-1",
+       "+1",
+       "Zero",
+       "𝑦̂"
+      ],
+      "a": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unit": 15,
+  "name": "Association",
+  "exercises": [
+   {
+    "ex": "15",
+    "qs": [
+     {
+      "q": "Absence of attributes is denoted by:",
+      "o": [
+       "Greek Letter",
+       "Capital Letter",
+       "Latin Letters",
+       "Block letter"
+      ],
+      "a": 0
+     },
+     {
+      "q": "n – (𝛽) is equal to:",
+      "o": [
+       "(A)",
+       "(B)",
+       "(𝛼)",
+       "(𝛽)"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Association measures the strength of relationship between:",
+      "o": [
+       "Variable",
+       "Attributes",
+       "Constant",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A characteristic which varies in quality is called:",
+      "o": [
+       "Variable",
+       "Statistic",
+       "attributes",
+       "parameter"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Ultimate Class frequency is :",
+      "o": [
+       "(AB)",
+       "(𝛼)",
+       "(A)",
+       "(B)"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In attributes, No class frequency is:",
+      "o": [
+       "Ultimate",
+       "Negative",
+       "Positive",
+       "Continuous"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Qualitative Variable is also called:",
+      "o": [
+       "Frequency",
+       "Attributes",
+       "Statistic",
+       "Class"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A Characteristics which varies in quality:",
+      "o": [
+       "Attributes",
+       "Qualitative Variable",
+       "Quantitative Variable",
+       "Both A & B"
+      ],
+      "a": 3
+     },
+     {
+      "q": "In attributes, “Negative class Frequency” can never be:",
+      "o": [
+       "Ultimate",
+       "positive",
+       "Negative",
+       "consistence"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The dependence of one variable to another variable is called:",
+      "o": [
+       "regression",
+       "correlation",
+       "association",
+       "regressor"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Interdependence between two quantitative variable is called:",
+      "o": [
+       "correlation",
+       "regression",
+       "association",
+       "estimation"
+      ],
+      "a": 0
+     },
+     {
+      "q": "(A) + (𝛼) is equal to:",
+      "o": [
+       "n",
+       "(𝛼)",
+       "(B)",
+       "(A)"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A qualitative Characteristic is called:",
+      "o": [
+       "Constant",
+       "Variable",
+       "Attributes",
+       "Association"
+      ],
+      "a": 2
+     },
+     {
+      "q": "With two attributes A and B, the total number of ultimate frequencies is:",
+      "o": [
+       "Two",
+       "Four",
+       "Six",
+       "Nine"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The order of (AB) is:",
+      "o": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Presence of attributes is denoted by:",
+      "o": [
+       "Greek Letter",
+       "Capital Letters",
+       "Small letter",
+       "Latin letter"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If (AB) = {{frac:(A)(B):n}}, then two attributes A and B are:",
+      "o": [
+       "independent",
+       "dependent",
+       "correlated",
+       "quantitative"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Two attributes A and B are independent if:",
+      "o": [
+       "(AB)= {{frac:(A)(B):n}}",
+       "(AB)> {{frac:(A)(B):n}}",
+       "(AB)< {{frac:(A)(B):n}}",
+       "(AB)≠ {{frac:(A)(B):n}}"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Two attributes X and Y are called positively associated:",
+      "o": [
+       "(XY)≠ {{frac:(X)(Y):n}}",
+       "(XY)= {{frac:(X)(Y):n}}",
+       "(XY)> {{frac:(X)(Y):n}}",
+       "(XY)< {{frac:(X)(Y):n}}"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Coefficient of association always lies between:",
+      "o": [
+       "0 and +1",
+       "-1 and +1",
+       "- ∞ and + ∞",
+       "-1 and 0"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If the attributes A and B are completely associated, then the coefficient of association is equal to:",
+      "o": [
+       "1",
+       "zero",
+       "-1",
+       "None of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If (AB)< {{frac:(A)(B):n}} then the two attributes are:",
+      "o": [
+       "Independent",
+       "Positively associated",
+       "Disassociated",
+       "difficult to tell"
+      ],
+      "a": 2
+     },
+     {
+      "q": "For two independent attributes:",
+      "o": [
+       "+1",
+       "-1",
+       "Zero",
+       "-1 to +1"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If (AB)< {{frac:(A)(B):n}} then association will be:",
+      "o": [
+       "zero",
+       "Negative",
+       "positive",
+       "symmetrical"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If two attributes A and B are independent, then the coefficient of association is:",
+      "o": [
+       "-1",
+       "+1",
+       "0",
+       "0.5"
+      ],
+      "a": 2
+     },
+     {
+      "q": "For a 2 x 2 contingency table d.f. = :",
+      "o": [
+       "4",
+       "1",
+       "2",
+       "0"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Two attributes A and B are said to be positively associated if:",
+      "o": [
+       "(AB)= {{frac:(A)(B):n}}",
+       "(AB)> {{frac:(A)(B):n}}",
+       "(AB)< {{frac:(A)(B):n}}",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "For a contingency table of order r x c the number of degree of freedom is:",
+      "o": [
+       "Rc",
+       "(r-1)c",
+       "(c-1)r",
+       "(r-1)(c-1)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "For 3 x 3 contingency table, the number of degrees of freedom is:",
+      "o": [
+       "3",
+       "6",
+       "9",
+       "4"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The number of cells in 4 x 3 contingency tables are:",
+      "o": [
+       "6",
+       "8",
+       "12",
+       "1"
+      ],
+      "a": 2
+     },
+     {
+      "q": "For an (r x c) contingency table , the chi-square statistic has degree of freedom .",
+      "o": [
+       "𝛼",
+       "𝛽",
+       "(r-1)(c-1)",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "For 3x4 contingency table, the degree of freedom will be:",
+      "o": [
+       "6",
+       "12",
+       "4",
+       "3"
+      ],
+      "a": 0
+     },
+     {
+      "q": "For (4 x 5) contingency table the no. of cells is equal to",
+      "o": [
+       "4",
+       "15",
+       "20",
+       "16"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If for a contingency table d.f. = 6 then the cell frequencies will be:",
+      "o": [
+       "16",
+       "12",
+       "18",
+       "24"
+      ],
+      "a": 1
+     },
+     {
+      "q": "For 3 x 3 contingency table, the number of cells in the table are:",
+      "o": [
+       "3",
+       "6",
+       "9",
+       "4"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The shape of chi-square distribution is:",
+      "o": [
+       "Symmetrical",
+       "Negatively Skewed",
+       "Positively Skewed",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Possible values of a chi-square statistic are:",
+      "o": [
+       "≥ 0",
+       "< 0",
+       "≤ 0",
+       "(−∞, ∞)"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The total area under the curve of a chi-square distribution is:",
+      "o": [
+       "One",
+       "−∞ to 0",
+       "0 to ∞",
+       "−∞ to + ∞"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The value of chi-square may be",
+      "o": [
+       "Zero",
+       "Positive",
+       "Negative",
+       "a & b but not C"
+      ],
+      "a": 3
+     },
+     {
+      "q": "If ∑ 𝑑² = 0 then rank correlation is equal to:",
+      "o": [
+       "1",
+       "zero",
+       "-1",
+       "-1 and +1"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In chi-square test of independent, if Ho is rejected, then it means that criteria of classification are:",
+      "o": [
+       "Independent",
+       "associated",
+       "Does not exist",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The value of X² may be:",
+      "o": [
+       "-5",
+       "-3",
+       "-1",
+       "≥ 0"
+      ],
+      "a": 3
+     },
+     {
+      "q": "In a chi-square test for independence no expected frequency should be _____then 5.",
+      "o": [
+       "Greater",
+       "Less",
+       "Both A and B",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which of the following values is impossible for a X² statistic:",
+      "o": [
+       "< 0",
+       "> 0",
+       "= 0",
+       "=1"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The formula of rank correlation is:",
+      "o": [
+       "1 + {{frac:6∑𝑑²:n(𝑛²−1)}}",
+       "1 + {{frac:6∑𝑑:n(𝑛²−1)}}",
+       "1 − {{frac:6∑𝑑²:n(𝑛²−1)}}",
+       "1 − {{frac:6∑𝑑²:𝑛²(𝑛−1)}}"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If 6 ∑ 𝑑² = 𝑛(𝑛² − 1) the rank correlation coefficient is:",
+      "o": [
+       "0",
+       "1",
+       "2",
+       "6"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The shape of the chi-square distribution depends upon:",
+      "o": [
+       "Parameters",
+       "Degree of freedom",
+       "Number of cells",
+       "Standard deviation"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Chi-square test is not use if any expected frequency is less then:",
+      "o": [
+       "10",
+       "5",
+       "3",
+       "15"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The value of chi-square cannot be:",
+      "o": [
+       "zero",
+       "Negative",
+       "Positive",
+       "2"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The Chi-square curve always ranges from:",
+      "o": [
+       "− ∞ to + ∞",
+       "0 to ∞",
+       "−∞ to 0",
+       "0 to 1"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The limit of X² distribution are:",
+      "o": [
+       "-1 to +1",
+       "-1 to 0",
+       "0 to +1",
+       "0 to ∞"
+      ],
+      "a": 3
+     },
+     {
+      "q": "In converting the score 18,24,12,22,23 to ranks (assigning rank 1 to highest score) the rank of score 12 is",
+      "o": [
+       "4",
+       "5",
+       "1",
+       "3"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The range of the coefficient of rank correlation lies between:",
+      "o": [
+       "0 and 1",
+       "0 and 0.5",
+       "-1 and 0",
+       "-1 and +1"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Spearman’s coefficient of rank correlation always lies between:",
+      "o": [
+       "0 and 1",
+       "-1 and +1",
+       "−∞ to + ∞",
+       "0 to ∞"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unit": 16,
+  "name": "Analysis of Time Series",
+  "exercises": [
+   {
+    "ex": "16",
+    "qs": [
+     {
+      "q": "A time series is a function of:",
+      "o": [
+       "Groups",
+       "frequency",
+       "Time",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The most commonly used mathematical method for measuring trend is:",
+      "o": [
+       "Moving averages",
+       "Semi-averages",
+       "Method of least square",
+       "Free hand Method"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In moving average method, we can’t find trend value of some:",
+      "o": [
+       "Middle Period",
+       "Starting & end periods",
+       "End period",
+       "Starting period"
+      ],
+      "a": 1
+     },
+     {
+      "q": "For best fitted line ∑(y − ŷ)² is:",
+      "o": [
+       "Maximum",
+       "Minimum",
+       "Zero",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The multiplicative model of a time series is:",
+      "o": [
+       "Y=T+S+C+1",
+       "Y=T x S x C x 1",
+       "Both of these",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Secular trend is a _______ term variation:",
+      "o": [
+       "Short",
+       "Fixed",
+       "Long",
+       "Changed"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Movements in secular trend are:",
+      "o": [
+       "Smooth",
+       "Steady",
+       "Regular",
+       "All of these"
+      ],
+      "a": 3
+     },
+     {
+      "q": "An after Eid sale in store is an example of:",
+      "o": [
+       "Secular trend",
+       "Seasonal variation",
+       "Cyclical variation",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Method of secular trend are:",
+      "o": [
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "a": 2
+     },
+     {
+      "q": "For a least square linear trend ŷ = a + bx:",
+      "o": [
+       "∑y < ∑ŷ",
+       "∑ŷ = 0",
+       "∑y = ∑ŷ",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Time series graph is called:",
+      "o": [
+       "Historigram",
+       "Histogram",
+       "Polygon",
+       "None of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The cyclical variations are called:",
+      "o": [
+       "Short term variation",
+       "Longtermvariation",
+       "Mid term variation",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The phase “prosperity” is an example of:",
+      "o": [
+       "Secular trend",
+       "Seasonal variation",
+       "Irregular variation",
+       "Cyclicalvariation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Shortage of certain consumer good before annual budget is:",
+      "o": [
+       "Seasonal variation",
+       "Cyclical variation",
+       "Secular trend",
+       "Irregularvariation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Damages due to floods, earthquakes and wars is:",
+      "o": [
+       "Trend",
+       "Seasonal",
+       "Cyclical",
+       "Irregular"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The unsystematic sequence of variation is called:",
+      "o": [
+       "Noise",
+       "Signal",
+       "Linear",
+       "Non-linear"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A business cycle has:",
+      "o": [
+       "One-stage",
+       "Two-stage",
+       "Three stages",
+       "Four stages"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The nature of seasonal variation is:",
+      "o": [
+       "Irregular",
+       "Regular",
+       "Simple",
+       "Upward"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The sequence Which follows irregular or random pattern of variation is called:",
+      "o": [
+       "Signal",
+       "Noise",
+       "Model",
+       "Trend"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Seasonal variation in time series can occur within a period of:",
+      "o": [
+       "One year",
+       "Two years",
+       "Three Years",
+       "Four years"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Increasing demand for food is due to increasing population is an example of:",
+      "o": [
+       "Secular trend",
+       "Seasonal variation",
+       "Cyclical variation",
+       "Random changes"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In semi-average method, the data is divided into:",
+      "o": [
+       "Two parts",
+       "Three parts",
+       "Four parts",
+       "None of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An era of prosperity is an example of:",
+      "o": [
+       "Cyclical variation",
+       "Secular trend",
+       "Irregular variation",
+       "Seasonal variation"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The cyclical variation are",
+      "o": [
+       "Short term variation",
+       "Long term variation",
+       "Midterm variation",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Main components of time series are:",
+      "o": [
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Systematic component of time series which follows regular pattern of variation, is called",
+      "o": [
+       "Signal",
+       "Noise",
+       "Model",
+       "Random"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A second degree parabola is fitted a time series when the variation are:",
+      "o": [
+       "Linear",
+       "Non-linear",
+       "Random",
+       "Ordered"
+      ],
+      "a": 1
+     },
+     {
+      "q": "When we remove the seasonal components from the time series, it is called:",
+      "o": [
+       "Detrending",
+       "Deseasonalization",
+       "Randomization",
+       "Decomposition"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The additive model of time series can be written as:",
+      "o": [
+       "Y=T.S.C.I",
+       "Y=TS + CI",
+       "Y=T+S+C+1",
+       "Y=T+SC+1"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The straight line is fitted to time series when time series shows:",
+      "o": [
+       "Linear trend",
+       "Downward trend",
+       "Maximum trend",
+       "Upward trend"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Increase in demand of Ice in summer is an example of:",
+      "o": [
+       "Secular trend",
+       "Seasonal trend",
+       "Cyclical variation",
+       "Random variation"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Fire is factory is related to the components of time series:",
+      "o": [
+       "Secular trend",
+       "Cyclical movement",
+       "Seasonal variation",
+       "Irregular variation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "In fitting a straight line to the time series sum of residuals is:",
+      "o": [
+       "Least",
+       "Zero",
+       "Most",
+       "Positive"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A second degree parabola has",
+      "o": [
+       "Two constant",
+       "Three constant",
+       "2 or 3 constant",
+       "Less than 2 constant"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Seasonal variation are short term:",
+      "o": [
+       "Analysis",
+       "Indicators",
+       "Components",
+       "Movements"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A business cycle has:",
+      "o": [
+       "Four stages",
+       "Two stages",
+       "One stage",
+       "Three stage"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Decomposition of time series is called:",
+      "o": [
+       "De-trending",
+       "Noise",
+       "Analysis of time series",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Depression in business is:",
+      "o": [
+       "Secular trend",
+       "seasonal variation",
+       "Cyclical variation",
+       "Irregular variation"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If a straight line is fitted to the time series then:",
+      "o": [
+       "∑y = ∑ŷ",
+       "∑y < ∑ŷ",
+       "∑y > ∑ŷ",
+       "∑(y < ∑ŷ)² = 0"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In semi-average method if number of values is odd then we drop from initial two halves:",
+      "o": [
+       "First value",
+       "Last value",
+       "Middle value",
+       "2nd value"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Damage to the crops due to flood is:",
+      "o": [
+       "Secular trend",
+       "seasonal variation",
+       "Cyclical variation",
+       "Irregular variation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "An irregular component of variation in a time series is called:",
+      "o": [
+       "Yield",
+       "Signal",
+       "Analysis",
+       "Noise"
+      ],
+      "a": 3
+     },
+     {
+      "q": "When the production of a thing is maximum, this stage is called:",
+      "o": [
+       "Boom",
+       "Recovery",
+       "Recession",
+       "Depression"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Long term variation are:",
+      "o": [
+       "Secular trend",
+       "Seasonal variation",
+       "Cyclical variation",
+       "Irregular variation"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Decline in polio patients in Pakistan is the example of:",
+      "o": [
+       "Seasonal",
+       "Cyclical",
+       "Secular trend",
+       "Irregular"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Fire is a factor is an example of:",
+      "o": [
+       "Secular trend",
+       "Cyclical variation",
+       "Seasonal variation",
+       "Irregular variation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "There are _________main components of a time series:",
+      "o": [
+       "One",
+       "Two",
+       "Three",
+       "Four"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Number of phases of a cyclical fluctuation is:",
+      "o": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The lowest point relative to the rest of the particular cycle is:",
+      "o": [
+       "trough",
+       "Peak",
+       "Expansion",
+       "None of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An increase in employment during summer month is:",
+      "o": [
+       "Trend",
+       "Seasonal",
+       "Cyclical",
+       "Irregular"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Damages due to flood, strikes, fire and political disturbance is:",
+      "o": [
+       "Trend",
+       "Seasonal",
+       "Cyclical",
+       "Irregular"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Recession in business is:",
+      "o": [
+       "Cyclical movements",
+       "Irregular variation",
+       "Secular trend",
+       "Seasonal variations"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Suppose that y = 20 + 5x describes well an annual time series for 1992-2000. If the origin in 1996, then the trends value for 1997 is",
+      "o": [
+       "5",
+       "20",
+       "25",
+       "15"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If Ȳ=155, X̄=70 , b = 1.25, then “a” is:",
+      "o": [
+       "67.2",
+       "67.3",
+       "67.4",
+       "67.5"
+      ],
+      "a": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "unit": 17,
+  "name": "Orientation of Computers",
+  "exercises": [
+   {
+    "ex": "17",
+    "qs": [
+     {
+      "q": "A developed the first mechanical adding machine is called:",
+      "o": [
+       "Pascaline",
+       "Multiplier wheel",
+       "Analytical engine",
+       "All of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The computers are classified into how many group:",
+      "o": [
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The number of instructions processed in one second is called:",
+      "o": [
+       "Storage",
+       "Accuracy",
+       "Data",
+       "Speed"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Computers which are commonly used in offices are called _______ computers",
+      "o": [
+       "Analog",
+       "Digital",
+       "Super",
+       "Hybrid"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wall clock is an example of a:",
+      "o": [
+       "Digital computer",
+       "Analog computer",
+       "Hybrid computer",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which of the following is not hardware?",
+      "o": [
+       "CPU",
+       "Monitor",
+       "Main memory",
+       "Excel"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The “CPU” of the computer is:",
+      "o": [
+       "Output device",
+       "Hardware",
+       "Software",
+       "Input device"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Monitor or screen output is a:",
+      "o": [
+       "Soft copy",
+       "Hard copy",
+       "Software",
+       "Hardware"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The mechanical devices that make up the computer are called:",
+      "o": [
+       "Software",
+       "Program",
+       "Soft copy",
+       "Hardware"
+      ],
+      "a": 3
+     },
+     {
+      "q": "CPU stands for:",
+      "o": [
+       "Central plain unit",
+       "Central processing unit",
+       "Central programming unit",
+       "None of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Brain of computer system is called:",
+      "o": [
+       "Hard disk",
+       "Monitor",
+       "CPU",
+       "None of these"
+      ],
+      "a": 2
+     },
+     {
+      "q": "CPU stands for _______ processing unit:",
+      "o": [
+       "Computer",
+       "Central",
+       "Complete",
+       "Copy"
+      ],
+      "a": 1
+     },
+     {
+      "q": "All the arithmetic and logical manipulation is done by the:",
+      "o": [
+       "Hard disk",
+       "Control unit",
+       "Arithmetic logic unit",
+       "Main memory"
+      ],
+      "a": 2
+     },
+     {
+      "q": "When we switch off the computer, the data vanishes which lies on:",
+      "o": [
+       "RAM",
+       "Hard disk",
+       "Floppy disk",
+       "ROM"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Compact disk is an example of:",
+      "o": [
+       "Primary storage",
+       "Secondary storage",
+       "Main storage",
+       "All of these"
+      ],
+      "a": 1
+     },
+     {
+      "q": "One byte equals:",
+      "o": [
+       "8 bits",
+       "4 bits",
+       "6 bits",
+       "12 bits"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Drag and Drop is a term associated with:",
+      "o": [
+       "Key board",
+       "Printer",
+       "Scanner",
+       "Mouse"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which of these is not output device:",
+      "o": [
+       "Scanner",
+       "Monitor",
+       "printer",
+       "Speaker"
+      ],
+      "a": 0
+     },
+     {
+      "q": "System software can be classified into _____ major categories:",
+      "o": [
+       "Two",
+       "Three",
+       "Four",
+       "Five"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Dos stands for:",
+      "o": [
+       "Disk system",
+       "Disk operating system",
+       "Operating system",
+       "Desktop system"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A decimal number system has base:",
+      "o": [
+       "2",
+       "8",
+       "10",
+       "16"
+      ],
+      "a": 2
+     },
+     {
+      "q": "An octal number system has base:",
+      "o": [
+       "2",
+       "8",
+       "10",
+       "16"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A binary number system has base:",
+      "o": [
+       "2",
+       "8",
+       "10",
+       "16"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A binary digit is commonly called:",
+      "o": [
+       "Byte",
+       "Bit",
+       "Kilo byte",
+       "Giga byte"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The types of language processors and translators are:",
+      "o": [
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A computer program is also known as:",
+      "o": [
+       "Assembler",
+       "Compiler",
+       "Software",
+       "Hardware"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A set of instruction that run the computer is:",
+      "o": [
+       "Hard ware",
+       "Software",
+       "Printers",
+       "Monitors"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Physical parts of computer are called:",
+      "o": [
+       "Application software",
+       "Hardware",
+       "Software",
+       "Register"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Printer output is a:",
+      "o": [
+       "Soft copy",
+       "Software",
+       "Hardware",
+       "Hard copy"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Window 10 is an example of:",
+      "o": [
+       "Operating system",
+       "Hardware",
+       "Processor",
+       "All of these"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Program is general are referred to as:",
+      "o": [
+       "Hardware",
+       "Software",
+       "Floppy disk",
+       "Hard disk"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Digital computer work with digits:",
+      "o": [
+       "0 and 1",
+       "0 and 2",
+       "2 and 3",
+       "3 and 4"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A CD-ROM is a type of",
+      "o": [
+       "Hard disk",
+       "Compact disk",
+       "Optical disk",
+       "Floppy disk"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The unit of frequency is:",
+      "o": [
+       "Joule",
+       "Newton",
+       "Second",
+       "Hertz"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The most common input device is:",
+      "o": [
+       "Keyboard and mouse",
+       "Software",
+       "Monitor",
+       "Printer"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
  }
 ];
       var STATS11_COURSE = {
@@ -14986,12 +17550,12 @@
         chapters: [
           { n: 1, title: "Introduction to Statistics", notes: [["Theory", "stats11-ch01-theory.pdf"], ["Shorts", "stats11-ch01-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch01-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch01-exercise-solutions.pdf"]] },
           { n: 2, title: "Presentation of Data", notes: [["Theory", "stats11-ch02-theory.pdf"], ["Shorts", "stats11-ch02-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch02-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch02-exercise-solutions.pdf"]] },
-          { n: 3, title: "Measures of Location", notes: [["Theory", "stats11-ch03-theory.pdf"], ["Numericals", "stats11-ch03-numericals.pdf"], ["Shorts", "stats11-ch03-shorts.pdf"]] },
-          { n: 4, title: "Measures of Dispersion", notes: [["Theory", "stats11-ch04-theory.pdf"], ["Numericals", "stats11-ch04-numericals.pdf"], ["Shorts", "stats11-ch04-shorts.pdf"]] },
-          { n: 5, title: "Index Numbers", notes: [["Theory", "stats11-ch05-theory.pdf"], ["Numericals", "stats11-ch05-numericals.pdf"], ["Shorts", "stats11-ch05-shorts.pdf"]] },
-          { n: 6, title: "Probability", notes: [["Theory", "stats11-ch06-theory.pdf"], ["Numericals", "stats11-ch06-numericals.pdf"], ["Shorts", "stats11-ch06-shorts.pdf"]] },
-          { n: "7 & 8", title: "Random Variables & Probability Distributions", notes: [["Theory", "stats11-ch07-08-theory.pdf"], ["Numericals", "stats11-ch07-08-numericals.pdf"], ["Shorts", "stats11-ch07-08-shorts.pdf"]] },
-          { n: 9, title: "Binomial and Hypergeometric Probability Distributions", notes: [["Theory", "stats11-ch09-theory.pdf"], ["Numericals", "stats11-ch09-numericals.pdf"], ["Shorts", "stats11-ch09-shorts.pdf"]] }
+          { n: 3, title: "Measures of Location", notes: [["Theory", "stats11-ch03-theory.pdf"], ["Numericals", "stats11-ch03-numericals.pdf"], ["Shorts", "stats11-ch03-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch03-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch03-exercise-solutions.pdf"]] },
+          { n: 4, title: "Measures of Dispersion", notes: [["Theory", "stats11-ch04-theory.pdf"], ["Numericals", "stats11-ch04-numericals.pdf"], ["Shorts", "stats11-ch04-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch04-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch04-exercise-solutions.pdf"]] },
+          { n: 5, title: "Index Numbers", notes: [["Theory", "stats11-ch05-theory.pdf"], ["Numericals", "stats11-ch05-numericals.pdf"], ["Shorts", "stats11-ch05-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch05-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch05-exercise-solutions.pdf"]] },
+          { n: 6, title: "Probability", notes: [["Theory", "stats11-ch06-theory.pdf"], ["Numericals", "stats11-ch06-numericals.pdf"], ["Shorts", "stats11-ch06-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch06-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch06-exercise-solutions.pdf"]] },
+          { n: "7 & 8", title: "Random Variables & Probability Distributions", notes: [["Theory", "stats11-ch07-08-theory.pdf"], ["Numericals", "stats11-ch07-08-numericals.pdf"], ["Shorts", "stats11-ch07-08-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch07-08-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch07-08-exercise-solutions.pdf"]] },
+          { n: 9, title: "Binomial and Hypergeometric Probability Distributions", notes: [["Theory", "stats11-ch09-theory.pdf"], ["Numericals", "stats11-ch09-numericals.pdf"], ["Shorts", "stats11-ch09-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch09-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch09-exercise-solutions.pdf"]] }
         ]
       };
       (function renderStatsCourse() {
@@ -15065,7 +17629,7 @@
           if (course === STATS11_COURSE && (ch.n === 1 || ch.n === 2 || ch.n === 3 || ch.n === 4 || ch.n === 5 || ch.n === 6 || ch.n === "7 & 8" || ch.n === 9) && typeof STATS11_MCQ_BOOK !== "undefined") {
             for (var smi = 0; smi < STATS11_MCQ_BOOK.length; smi++) if (STATS11_MCQ_BOOK[smi].unit === ch.n) statsMcqUnit = STATS11_MCQ_BOOK[smi];
           }
-          if (course === STATS_COURSE && (ch.n === 10 || ch.n === 11 || ch.n === 12 || ch.n === 13) && typeof STATS12_MCQ_BOOK !== "undefined") {
+          if (course === STATS_COURSE && (ch.n === 10 || ch.n === 11 || ch.n === 12 || ch.n === 13 || ch.n === 14 || ch.n === 15 || ch.n === 16 || ch.n === 17) && typeof STATS12_MCQ_BOOK !== "undefined") {
             for (var smi2 = 0; smi2 < STATS12_MCQ_BOOK.length; smi2++) if (STATS12_MCQ_BOOK[smi2].unit === ch.n) statsMcqUnit = STATS12_MCQ_BOOK[smi2];
           }
           var mcqItem = null, mcqBuilt = false;
