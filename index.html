@@ -17599,7 +17599,7 @@
         cardMeta: "Class 11 Statistics (FSc)",
         base: "assets/statistics11/",
         chapters: [
-          { n: 1, title: "Introduction to Statistics", notes: [["Theory", "stats11-ch01-theory.pdf"], ["Shorts", "stats11-ch01-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch01-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch01-exercise-solutions.pdf"]] },
+          { n: 1, title: "Introduction to Statistics", notes: [["Theory", "stats11-ch01-theory.pdf"], ["Shorts", "stats11-ch01-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch01-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch01-exercise-solutions.pdf"]], lectures: [["Lecture", "https://youtu.be/S4FVCIXTimM"]] },
           { n: 2, title: "Presentation of Data", notes: [["Theory", "stats11-ch02-theory.pdf"], ["Shorts", "stats11-ch02-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch02-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch02-exercise-solutions.pdf"]] },
           { n: 3, title: "Measures of Location", notes: [["Theory", "stats11-ch03-theory.pdf"], ["Numericals", "stats11-ch03-numericals.pdf"], ["Shorts", "stats11-ch03-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch03-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch03-exercise-solutions.pdf"]] },
           { n: 4, title: "Measures of Dispersion", notes: [["Theory", "stats11-ch04-theory.pdf"], ["Numericals", "stats11-ch04-numericals.pdf"], ["Shorts", "stats11-ch04-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch04-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch04-exercise-solutions.pdf"]] },
@@ -17644,6 +17644,29 @@
           li.appendChild(icon); li.appendChild(text); li.appendChild(a);
           return li;
         }
+        var PLAY_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
+        /* One video lecture row, styled exactly like the Maths courses'
+           lecture rows: play icon, title, subtitle, and a Watch pill
+           that opens the lecture in the in-page video panel
+           (data-view-video / showVideoPanel, a youtube-nocookie embed);
+           the panel also offers the plain watch link. Chapter lectures
+           live on the chapter object as ch.lectures — an array of
+           [part label, YouTube watch URL] pairs, the same shape as
+           FILE_LECTURES' parts. Chapters with no live lecture yet have
+           no entry and keep the Lectures tab's "Coming soon" state. */
+        function lectureRow(label, sub, watchUrl) {
+          var li = document.createElement("li");
+          li.className = "entry-row"; li.setAttribute("data-kind", "lecture");
+          var icon = document.createElement("span"); icon.className = "entry-icon"; icon.setAttribute("aria-hidden", "true"); icon.innerHTML = PLAY_ICON;
+          var text = document.createElement("span"); text.className = "entry-text";
+          var b = document.createElement("b"); b.textContent = label;
+          var small = document.createElement("small"); small.textContent = sub;
+          text.appendChild(b); text.appendChild(small);
+          var a = document.createElement("button"); a.type = "button"; a.className = "open-pill";
+          a.setAttribute("data-view-video", watchUrl); a.setAttribute("data-view-title", label); a.textContent = "Watch";
+          li.appendChild(icon); li.appendChild(text); li.appendChild(a);
+          return li;
+        }
         function chapterRow(course, ch) {
           var row = document.createElement("div"); row.className = "chapter-row";
           var head = document.createElement("div"); head.className = "chapter-head";
@@ -17666,6 +17689,9 @@
           });
           if (ch.exsol) ch.exsol.forEach(function (sx) {
             body.appendChild(entryRow(sx[0], "Chapter " + ch.n + " exercise solutions PDF · Statistics 11", sx[1], course.base, "exsol"));
+          });
+          if (ch.lectures) ch.lectures.forEach(function (lc) {
+            body.appendChild(lectureRow("Chapter " + ch.n + " — " + lc[0], "Video lecture · YouTube", lc[1]));
           });
           /* Exercise MCQs tab: Statistics 11 Chapters 1–9 and
              Statistics 12 Chapters 10–13 — their questions from
