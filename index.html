@@ -571,9 +571,71 @@
         .progress i { transition: none; }
         .topic-card, .lib-card, .btn, nav.main a, .dash-card { transition: none; }
       }
+
+      /* Content protection — selection / callout deterrents, scoped to the
+         app content only. Form fields always keep normal selection so
+         students can type and paste into the solver and auth forms. */
+      main#top, .pdf-panel-overlay, .pdf-viewer {
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-touch-callout: none;
+      }
+      main#top input, main#top textarea, main#top select, main#top [contenteditable],
+      .pdf-panel-overlay input, .pdf-panel-overlay textarea, .pdf-panel-overlay select, .pdf-panel-overlay [contenteditable],
+      .pdf-viewer input, .pdf-viewer textarea, .pdf-viewer select, .pdf-viewer [contenteditable] {
+        -webkit-user-select: text;
+        user-select: text;
+        -webkit-touch-callout: default;
+      }
+      main#top img, main#top canvas,
+      .pdf-panel-overlay img, .pdf-panel-overlay canvas,
+      .pdf-viewer img, .pdf-viewer canvas {
+        -webkit-user-drag: none;
+      }
+
+      /* Traceability watermark — fixed overlay above every content view
+         (PDF reader overlay is z-index 200, header is z-40). Never
+         intercepts taps or clicks. The repeating tile is set from JS. */
+      #mgWatermark {
+        position: fixed; inset: 0; z-index: 300;
+        pointer-events: none;
+        background-repeat: repeat;
+      }
+
+      /* Protection notice toast */
+      #mgProtectToast {
+        position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%) translateY(8px);
+        z-index: 400; max-width: min(92vw, 520px);
+        background: var(--ink); color: #fff;
+        font-size: .95rem; font-weight: 600; line-height: 1.45; text-align: center;
+        padding: 12px 20px; border-radius: 10px;
+        box-shadow: 0 8px 28px rgba(23, 48, 66, .28);
+        opacity: 0; visibility: hidden; pointer-events: none;
+        transition: opacity .25s ease, transform .25s ease, visibility .25s ease;
+      }
+      #mgProtectToast.show { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
+      @media (prefers-reduced-motion: reduce) {
+        #mgProtectToast { transition: none; }
+      }
+
+      /* Print protection — on paper, only the notice shows. */
+      .mg-print-notice { display: none; }
+      @media print {
+        header.site, main#top, #coverPage, #verifyPage, footer.site,
+        .pdf-panel-overlay, #mgWatermark, #mgProtectToast { display: none !important; }
+        .mg-print-notice {
+          display: block !important;
+          font-family: "Public Sans", system-ui, sans-serif;
+          color: var(--ink); font-size: 1.05rem; font-weight: 600;
+          text-align: center; padding: 48px 24px;
+        }
+      }
     </style>
   </head>
   <body class="gate-locked gate-cover">
+    <div id="mgWatermark" aria-hidden="true"></div>
+    <div id="mgProtectToast" role="status" aria-live="polite">Screenshots and copying are disabled to protect course content</div>
+    <div class="mg-print-notice" aria-hidden="true">Printing is disabled to protect MathsGuru course content.</div>
     <header class="site">
       <div class="wrap header-in">
         <a class="brand" href="#top" aria-label="MathsGuru home"><span class="sigma">∑</span>Maths<span class="guru">Guru</span></a>
@@ -18673,6 +18735,174 @@
       btnKey.addEventListener("click", function () { setMode("key"); });
 
       fillUnits(); fillExercises(); render();
+    })();
+    </script>
+
+    <script>
+    /* Content protection: casual copy / capture deterrents + a per-user
+       traceability watermark. Everything is defensive — any failure here
+       must never affect the site itself. Editable fields (solver input,
+       auth forms, receipt form, PDF pager) are always left alone. */
+    (function () {
+      "use strict";
+      try {
+        var toast = document.getElementById("mgProtectToast");
+        var lastNoticeAt = 0;
+        var hideTimer = null;
+
+        function showNotice() {
+          try {
+            if (!toast) return;
+            var now = Date.now();
+            if (now - lastNoticeAt < 4000) return; /* at most once / 4s */
+            lastNoticeAt = now;
+            toast.classList.add("show");
+            if (hideTimer) clearTimeout(hideTimer);
+            hideTimer = setTimeout(function () {
+              try { toast.classList.remove("show"); } catch (e) {}
+            }, 3500);
+          } catch (e) {}
+        }
+
+        function asElement(node) {
+          if (!node) return null;
+          if (node.nodeType === 1) return node;
+          return node.parentElement || null;
+        }
+
+        function isEditable(node) {
+          try {
+            var el = asElement(node);
+            if (!el) return false;
+            if (el.isContentEditable) return true;
+            if (el.closest) {
+              return !!el.closest("input, textarea, select, [contenteditable]");
+            }
+            var tag = (el.tagName || "").toLowerCase();
+            return tag === "input" || tag === "textarea" || tag === "select";
+          } catch (e) { return false; }
+        }
+
+        function inContent(node) {
+          try {
+            var el = asElement(node);
+            if (!el || !el.closest) return false;
+            return !!el.closest("main#top, .pdf-viewer, .pdf-panel-overlay, .course-detail, article.lesson");
+          } catch (e) { return false; }
+        }
+
+        /* Right-click: blocked in content, always allowed in fields. */
+        document.addEventListener("contextmenu", function (ev) {
+          try {
+            if (isEditable(ev.target)) return;
+            if (inContent(ev.target)) {
+              ev.preventDefault();
+              showNotice();
+            }
+          } catch (e) {}
+        });
+
+        /* Copy: blocked when the selection / target is course content. */
+        document.addEventListener("copy", function (ev) {
+          try {
+            if (isEditable(ev.target)) return;
+            var anchor = null;
+            try {
+              var sel = window.getSelection ? window.getSelection() : null;
+              if (sel) anchor = sel.anchorNode;
+            } catch (e) {}
+            if (isEditable(anchor)) return;
+            if (inContent(anchor) || inContent(ev.target)) {
+              ev.preventDefault();
+              showNotice();
+            }
+          } catch (e) {}
+        });
+
+        /* Dragging images / rendered PDF pages out of content. */
+        document.addEventListener("dragstart", function (ev) {
+          try {
+            var el = asElement(ev.target);
+            if (!el) return;
+            var tag = (el.tagName || "").toLowerCase();
+            if ((tag === "img" || tag === "canvas") && inContent(el)) {
+              ev.preventDefault();
+            }
+          } catch (e) {}
+        });
+
+        /* Save / print shortcuts + PrintScreen (outside editable fields). */
+        document.addEventListener("keydown", function (ev) {
+          try {
+            var key = ev.key || "";
+            if (key === "PrintScreen") {
+              try {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                  var p = navigator.clipboard.writeText("");
+                  if (p && p.catch) p.catch(function () {});
+                }
+              } catch (e) {}
+              showNotice();
+              return;
+            }
+            if ((ev.ctrlKey || ev.metaKey) && !isEditable(ev.target)) {
+              var k = key.toLowerCase();
+              if (k === "s" || k === "p") {
+                ev.preventDefault();
+                showNotice();
+              }
+            }
+          } catch (e) {}
+        });
+
+        /* Traceability watermark: signed-in email, else "MathsGuru". */
+        var wm = document.getElementById("mgWatermark");
+        var wmText = null;
+        function escapeXml(s) {
+          return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+        }
+        function setWatermark(text) {
+          try {
+            if (!wm) return;
+            var t = text || "MathsGuru";
+            if (t === wmText) return; /* regenerate only on change */
+            wmText = t;
+            var svg =
+              "<svg xmlns='http://www.w3.org/2000/svg' width='340' height='210'>" +
+              "<text x='170' y='112' text-anchor='middle' transform='rotate(-28 170 105)' " +
+              "font-family='Public Sans, system-ui, sans-serif' font-size='15' font-weight='600' " +
+              "fill='rgba(23,48,66,0.075)'>" + escapeXml(t) + "</text></svg>";
+            wm.style.backgroundImage = "url(\"data:image/svg+xml," + encodeURIComponent(svg) + "\")";
+            wm.style.backgroundSize = "340px 210px";
+          } catch (e) {}
+        }
+        setWatermark("MathsGuru");
+
+        /* Follow the existing Firebase auth state (read-only listener;
+           the app's own auth logic is untouched). Retry briefly in case
+           the SDK / app finishes initialising after this script runs. */
+        var hookTries = 0;
+        function tryHookAuth() {
+          try {
+            if (window.firebase && typeof firebase.auth === "function") {
+              var a = firebase.auth();
+              if (a && typeof a.onAuthStateChanged === "function") {
+                a.onAuthStateChanged(function (user) {
+                  setWatermark(user && user.email ? user.email : "MathsGuru");
+                });
+                return true;
+              }
+            }
+          } catch (e) {}
+          return false;
+        }
+        if (!tryHookAuth()) {
+          var hookTimer = setInterval(function () {
+            hookTries++;
+            if (tryHookAuth() || hookTries >= 20) clearInterval(hookTimer);
+          }, 500);
+        }
+      } catch (e) {}
     })();
     </script>
   </body>
