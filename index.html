@@ -640,6 +640,81 @@
           text-align: center; padding: 48px 24px;
         }
       }
+
+      /* Icon buttons (owner's style, 2026-12-05): every clickable icon,
+         nav item and tab wears a real button shape in the site blue
+         (--accent #1b7ec2); the pressed moment (:active) and the
+         currently selected item turn NAVY (--navy #0b2a6b). Tab groups
+         reuse the site's existing aria-selected / aria-pressed state
+         tracking; the header nav gets the same persistent state via
+         the .icon-btn-active class (small script at the end of body). */
+      :root { --navy: #0b2a6b; }
+      nav.main { gap: 6px; }
+      nav.main a {
+        background: var(--accent); border: 1px solid var(--accent-dark); color: #fff;
+        border-radius: 10px; padding: 8px 13px;
+        box-shadow: 0 1px 3px rgba(11, 42, 107, .28);
+        transition: background .2s ease, border-color .2s ease, color .2s ease;
+      }
+      nav.main a:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+      nav.main a:active { background: var(--navy); border-color: var(--navy); color: #fff; }
+      nav.main a.icon-btn-active { background: var(--navy); border-color: var(--navy); color: #fff; }
+      .dash-icon {
+        background: var(--accent); border: 1px solid var(--accent-dark); color: #fff;
+        border-radius: 12px; box-shadow: 0 1px 3px rgba(11, 42, 107, .28);
+        transition: background .2s ease, border-color .2s ease;
+      }
+      .dash-card:hover .dash-icon { background: var(--accent-dark); border-color: var(--accent-dark); }
+      .dash-card:active .dash-icon { background: var(--navy); border-color: var(--navy); }
+      .course-tabs { border-bottom: none; }
+      .course-tab {
+        background: var(--accent); border: 1px solid var(--accent-dark); color: #fff;
+        border-radius: 10px; margin-bottom: 0;
+        box-shadow: 0 1px 3px rgba(11, 42, 107, .28);
+        transition: background .2s ease, border-color .2s ease, color .2s ease;
+      }
+      .course-tab:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+      .course-tab:active { background: var(--navy); border-color: var(--navy); color: #fff; }
+      .course-tab[aria-selected="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+      .auth-tabs { border-bottom: none; gap: 8px; }
+      .auth-tabs button {
+        background: var(--accent); border: 1px solid var(--accent-dark); color: #fff;
+        border-radius: 10px; margin-bottom: 0;
+        box-shadow: 0 1px 3px rgba(11, 42, 107, .28);
+        transition: background .2s ease, border-color .2s ease, color .2s ease;
+      }
+      .auth-tabs button:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+      .auth-tabs button:active { background: var(--navy); border-color: var(--navy); color: #fff; }
+      .auth-tabs button[aria-selected="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+      .quiz-topic {
+        background: var(--accent); border-color: var(--accent-dark); color: #fff;
+        box-shadow: 0 1px 3px rgba(11, 42, 107, .28);
+        transition: background .2s ease, border-color .2s ease, color .2s ease;
+      }
+      .quiz-topic:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+      .quiz-topic:active { background: var(--navy); border-color: var(--navy); color: #fff; }
+      .quiz-topic[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+      .chip {
+        background: var(--accent); border-color: var(--accent-dark); color: #fff;
+        box-shadow: 0 1px 3px rgba(11, 42, 107, .28);
+        transition: background .2s ease, border-color .2s ease, color .2s ease;
+      }
+      .chip:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+      .chip:active { background: var(--navy); border-color: var(--navy); color: #fff; }
+      .course-back {
+        background: var(--accent); border-color: var(--accent-dark); color: #fff;
+        box-shadow: 0 1px 3px rgba(11, 42, 107, .28);
+      }
+      .course-back:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+      .course-back:active { background: var(--navy); border-color: var(--navy); color: #fff; }
+      .chapter-toggle { box-shadow: 0 1px 3px rgba(11, 42, 107, .28); }
+      .chapter-toggle:active { background: var(--navy); }
+      .open-pill:active { background: var(--navy); }
+      .btn.primary:active { background: var(--navy); border-color: var(--navy); color: #fff; }
+      .pdf-nav-btn:active { background: var(--navy); border-color: var(--navy); }
+      @media (prefers-reduced-motion: reduce) {
+        nav.main a, .dash-icon, .course-tab, .auth-tabs button, .quiz-topic, .chip { transition: none; }
+      }
     </style>
   </head>
   <body class="gate-locked gate-cover">
@@ -18939,6 +19014,23 @@
         }
       } catch (e) {}
     })();
+    </script>
+    <script>
+      /* Icon-button active state for the header nav: the last-clicked nav
+         item stays NAVY (see the "Icon buttons" CSS block). The site's
+         tab groups already track selection with aria-selected /
+         aria-pressed, so only the nav needs this class mover. */
+      (function () {
+        var nav = document.querySelector("nav.main");
+        if (!nav) return;
+        var links = nav.querySelectorAll("a");
+        nav.addEventListener("click", function (ev) {
+          var a = ev.target && ev.target.closest ? ev.target.closest("a") : null;
+          if (!a || !nav.contains(a)) return;
+          for (var i = 0; i < links.length; i++) links[i].classList.remove("icon-btn-active");
+          a.classList.add("icon-btn-active");
+        });
+      })();
     </script>
   </body>
 </html>
