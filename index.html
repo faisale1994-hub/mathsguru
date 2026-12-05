@@ -628,6 +628,22 @@
         .mg-ad-mobile { display: block; }
       }
 
+      /* Adsterra sidebar rail (160x600 skyscraper + 160x300) — wide
+         screens only. The rail element lives inside main's .wrap, so
+         the sign-in gate hides it with the rest of the gated content;
+         below 1450px it stays hidden (mobile keeps the 320x50 unit). */
+      .mg-ad-rail { display: none; }
+      @media (min-width: 1450px) {
+        .mg-ad-rail {
+          display: block; position: fixed; right: 14px; top: 92px; width: 160px;
+          max-height: calc(100vh - 106px); overflow-y: auto; scrollbar-width: none;
+          z-index: 30; text-align: center;
+        }
+        .mg-ad-rail::-webkit-scrollbar { display: none; }
+        .mg-ad-rail .mg-ad { margin: 0 auto 20px; }
+        .mg-ad-rail .mg-ad:last-child { margin-bottom: 0; }
+      }
+
       /* Print protection — on paper, only the notice shows. */
       .mg-print-notice { display: none; }
       @media print {
@@ -861,6 +877,39 @@
   };
 </script>
 <script data-cfasync="false" src="https://bauval.org/22/31cd72518dbf2b40266ff184504f33b4"></script>
+          </div>
+        </div>
+
+        <div class="mg-ad-rail" role="complementary" aria-label="Advertisements">
+          <div class="mg-ad">
+            <span class="mg-ad-label">Advertisement</span>
+            <div class="mg-ad-slot">
+<script>
+  atOptions = {
+    'key' : '3ca7d900fbc5a23c4d508f67094e824a',
+    'format' : 'iframe',
+    'height' : 600,
+    'width' : 160,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/3ca7d900fbc5a23c4d508f67094e824a"></script>
+            </div>
+          </div>
+          <div class="mg-ad">
+            <span class="mg-ad-label">Advertisement</span>
+            <div class="mg-ad-slot">
+<script>
+  atOptions = {
+    'key' : '49cca9399d5130c4686dd40b63ef3b57',
+    'format' : 'iframe',
+    'height' : 300,
+    'width' : 160,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/49cca9399d5130c4686dd40b63ef3b57"></script>
+            </div>
           </div>
         </div>
 
