@@ -5855,9 +5855,12 @@
          The published MathsGuru English channel lectures, keyed exactly
          like FILE_SOLUTIONS (by chapter PDF filename), then by exercise
          label. Each exercise maps to an array of lecture parts, each part
-         a [part label, YouTube watch URL] pair. 97 lectures are live
-         (the complete Class 12 set, chapters 1 to 11, plus the first
-         six Class 11 lectures — Chapter 1, Exercises 1.1, 1.2, 1.3, 1.4 and 1.5, and Chapter 2, Exercise 2.1); exercises with
+         a [part label, YouTube watch URL] pair. 108 lectures are live
+         (the complete Class 12 set, chapters 1 to 11, plus seventeen
+         Class 11 lectures — Chapter 1, Exercises 1.1, 1.2, 1.3, 1.4
+         and 1.5; Chapter 2, Exercises 2.1 and 2.2; Chapter 4, Exercises
+         4.1, 4.2 (Part 2) and 4.3; Chapter 5, Exercises 5.1 and 5.2;
+         and Chapter 9, Exercise 9.1); exercises with
          no live lecture yet simply have no entry and show no rows. The
          rows open the lecture in the in-page video panel (a
          youtube-nocookie embed) and also carry the plain watch link. */
@@ -5935,7 +5938,20 @@
           "Exercise 1.5": [["Lecture", "https://youtu.be/FPOnWTd1eJ0"]]
         },
         "11th-ch02-functions-and-graphs.pdf": {
-          "Exercise 2.1": [["Lecture", "https://youtu.be/1AKXq_I_NIw"]]
+          "Exercise 2.1": [["Lecture", "https://youtu.be/1AKXq_I_NIw"]],
+          "Exercise 2.2": [["Lecture", "https://youtu.be/eUyTQvgU5bU"]]
+        },
+        "11th-ch04-matrices-and-determinants.pdf": {
+          "Exercise 4.1": [["Lecture", "https://youtu.be/K8CyP2sw8SI"]],
+          "Exercise 4.2": [["Lecture Part 2", "https://youtu.be/UgzI2nOHQJg"]],
+          "Exercise 4.3": [["Lecture Part 1", "https://youtu.be/neSnjd9sHRM"], ["Lecture Part 2", "https://youtu.be/Uv213_wvEzU"]]
+        },
+        "11th-ch05-partial-fractions.pdf": {
+          "Exercise 5.1": [["Lecture Part 1", "https://youtu.be/t-tREqb0n8o"], ["Lecture Part 2", "https://youtu.be/p94Z5FLXhS8"]],
+          "Exercise 5.2": [["Lecture Part 1", "https://youtu.be/X8gGl_zsw0k"], ["Lecture Part 2", "https://youtu.be/3Chlu4bFR8c"]]
+        },
+        "11th-ch09-division-of-polynomials.pdf": {
+          "Exercise 9.1": [["Lecture Part 1", "https://youtu.be/dJG9asDQvBI"], ["Lecture Part 2", "https://youtu.be/_3zLT9hbNWQ"]]
         }
       };
       (function renderFileBooks() {
@@ -17600,7 +17616,7 @@
         base: "assets/statistics11/",
         chapters: [
           { n: 1, title: "Introduction to Statistics", notes: [["Theory", "stats11-ch01-theory.pdf"], ["Shorts", "stats11-ch01-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch01-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch01-exercise-solutions.pdf"]], lectures: [["Lecture", "https://youtu.be/S4FVCIXTimM"]] },
-          { n: 2, title: "Presentation of Data", notes: [["Theory", "stats11-ch02-theory.pdf"], ["Shorts", "stats11-ch02-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch02-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch02-exercise-solutions.pdf"]] },
+          { n: 2, title: "Presentation of Data", notes: [["Theory", "stats11-ch02-theory.pdf"], ["Shorts", "stats11-ch02-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch02-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch02-exercise-solutions.pdf"]], lectures: [["Part 1", "https://youtu.be/yZJ9k0RD3dg"], ["Part 2", "https://youtu.be/m336PAPOn2I"]] },
           { n: 3, title: "Measures of Location", notes: [["Theory", "stats11-ch03-theory.pdf"], ["Numericals", "stats11-ch03-numericals.pdf"], ["Shorts", "stats11-ch03-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch03-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch03-exercise-solutions.pdf"]] },
           { n: 4, title: "Measures of Dispersion", notes: [["Theory", "stats11-ch04-theory.pdf"], ["Numericals", "stats11-ch04-numericals.pdf"], ["Shorts", "stats11-ch04-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch04-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch04-exercise-solutions.pdf"]] },
           { n: 5, title: "Index Numbers", notes: [["Theory", "stats11-ch05-theory.pdf"], ["Numericals", "stats11-ch05-numericals.pdf"], ["Shorts", "stats11-ch05-shorts.pdf"]], examples: [["Worked Examples", "stats11-ch05-examples.pdf"]], exsol: [["Exercise Solutions", "stats11-ch05-exercise-solutions.pdf"]] },
