@@ -472,6 +472,12 @@
       .mcq-verdict.show { display: block; }
       .mcq-verdict.good { color: #2e7d46; }
       .mcq-verdict.bad { color: var(--red); }
+      .mcq-score-line { color: var(--ink-soft); font-size: .9rem; font-weight: 700; margin: 10px 0 0; }
+      .mcq-nav { display: flex; align-items: center; gap: 10px; margin-top: 16px; }
+      .mcq-nav .btn:disabled { opacity: .45; cursor: default; }
+      .mcq-nav-pos { flex: 1; text-align: center; font-weight: 700; font-size: .92rem; color: var(--ink-soft); }
+      .mcq-result { margin-top: 16px; font-weight: 800; font-size: 1.02rem; color: var(--accent-dark); display: none; }
+      .mcq-result.show { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
       @media (max-width: 640px) {
         .mcq-modes { margin-left: 0; }
         .mcq-controls label { flex: 1 1 100%; }
@@ -6469,14 +6475,45 @@
             var head = document.createElement("p");
             head.className = "exmcq-head";
             var mcqBookCls = (typeof MCQ_BOOK_11 !== "undefined" && MCQ_BOOK_11.indexOf(mcqUnit) !== -1) ? "11th" : (typeof MCQ_BOOK_10 !== "undefined" && MCQ_BOOK_10.indexOf(mcqUnit) !== -1) ? "10th" : (typeof MCQ_BOOK_9 !== "undefined" && MCQ_BOOK_9.indexOf(mcqUnit) !== -1) ? "9th" : "12th";
-            head.textContent = "From the " + mcqBookCls + " Maths MCQs Book — Unit " + mcqUnit.unit + ": " + mcqUnit.name + ", grouped by exercise. Tap an option to check your answer.";
+            head.textContent = "From the " + mcqBookCls + " Maths MCQs Book — Unit " + mcqUnit.unit + ": " + mcqUnit.name + ", grouped by exercise. One question at a time — tap an option to check your answer, then use Next / Previous to move.";
             mcqItem.appendChild(head);
-            mcqUnit.exercises.forEach(function (e) {
-              var eh = document.createElement("h5");
-              eh.className = "exmcq-ex-head";
-              eh.textContent = "Exercise " + e.ex + " · " + e.qs.length + " MCQs";
-              mcqItem.appendChild(eh);
-              e.qs.forEach(function (item, idx) {
+            /* One-question-at-a-time player for one exercise's questions:
+               only the current question is shown (the old layout stacked
+               every question of the unit on one endless page). Tapping an
+               option marks it right/wrong at once and locks the question;
+               Previous / Next move between questions and answered ones
+               keep their marking. When every question is answered, a
+               score line with a Restart button appears. */
+            function makePlayer(qs) {
+              var wrap = document.createElement("div");
+              var total = qs.length, idx = 0, picks = [];
+              for (var pi = 0; pi < total; pi++) picks.push(-1);
+              var scoreLine = document.createElement("p");
+              scoreLine.className = "mcq-score-line";
+              var prog = document.createElement("div");
+              prog.className = "progress";
+              var bar = document.createElement("i");
+              prog.appendChild(bar);
+              var stage = document.createElement("div");
+              var nav = document.createElement("div");
+              nav.className = "mcq-nav";
+              var prevBtn = document.createElement("button");
+              prevBtn.type = "button"; prevBtn.className = "btn"; prevBtn.textContent = "\u2190 Previous";
+              var posEl = document.createElement("span");
+              posEl.className = "mcq-nav-pos";
+              var nextBtn = document.createElement("button");
+              nextBtn.type = "button"; nextBtn.className = "btn"; nextBtn.textContent = "Next \u2192";
+              nav.appendChild(prevBtn); nav.appendChild(posEl); nav.appendChild(nextBtn);
+              var resultEl = document.createElement("div");
+              resultEl.className = "mcq-result";
+              wrap.appendChild(scoreLine); wrap.appendChild(prog); wrap.appendChild(stage); wrap.appendChild(nav); wrap.appendChild(resultEl);
+              function showQ() {
+                var answered = 0, correct = 0, i;
+                for (i = 0; i < total; i++) if (picks[i] !== -1) { answered++; if (picks[i] === qs[i].a) correct++; }
+                scoreLine.textContent = "Answered " + answered + " of " + total + " \u00b7 Correct " + correct;
+                bar.style.width = total ? Math.round(answered / total * 100) + "%" : "0%";
+                stage.innerHTML = "";
+                var item = qs[idx];
                 var box = document.createElement("div");
                 box.className = "mcq-q";
                 var qt = document.createElement("p");
@@ -6490,7 +6527,7 @@
                 opts.className = "quiz-opts";
                 var verdict = document.createElement("p");
                 verdict.className = "mcq-verdict";
-                var done = false;
+                var myPick = picks[idx];
                 item.o.forEach(function (optText, oi) {
                   var b = document.createElement("button");
                   b.type = "button"; b.className = "quiz-opt";
@@ -6499,26 +6536,57 @@
                   b.appendChild(letter);
                   b.appendChild(document.createTextNode(optText));
                   b.addEventListener("click", function () {
-                    if (done) return;
-                    done = true;
-                    var btns = opts.querySelectorAll("button");
-                    btns.forEach(function (x) { x.disabled = true; });
-                    btns[item.a].classList.add("correct");
-                    if (oi === item.a) {
-                      verdict.textContent = "✓ Correct — the answer is " + LETTERS[item.a] + ".";
-                      verdict.className = "mcq-verdict show good";
-                    } else {
-                      b.classList.add("wrong");
-                      verdict.textContent = "✗ Not quite — the correct answer is " + LETTERS[item.a] + ": " + item.o[item.a];
-                      verdict.className = "mcq-verdict show bad";
-                    }
+                    if (picks[idx] !== -1) return;
+                    picks[idx] = oi;
+                    showQ();
                   });
                   opts.appendChild(b);
                 });
+                if (myPick !== -1) {
+                  var btns = opts.querySelectorAll("button");
+                  btns.forEach(function (x) { x.disabled = true; });
+                  btns[item.a].classList.add("correct");
+                  if (myPick === item.a) {
+                    verdict.textContent = "\u2713 Correct — the answer is " + LETTERS[item.a] + ".";
+                    verdict.className = "mcq-verdict show good";
+                  } else {
+                    btns[myPick].classList.add("wrong");
+                    verdict.textContent = "\u2717 Not quite — the correct answer is " + LETTERS[item.a] + ": " + item.o[item.a];
+                    verdict.className = "mcq-verdict show bad";
+                  }
+                }
                 box.appendChild(opts);
                 box.appendChild(verdict);
-                mcqItem.appendChild(box);
-              });
+                stage.appendChild(box);
+                prevBtn.disabled = idx === 0;
+                nextBtn.disabled = idx === total - 1;
+                posEl.textContent = "Question " + (idx + 1) + " of " + total;
+                resultEl.innerHTML = "";
+                resultEl.classList.remove("show");
+                if (total > 0 && answered === total) {
+                  resultEl.appendChild(document.createTextNode("You scored " + correct + " of " + total));
+                  var restart = document.createElement("button");
+                  restart.type = "button"; restart.className = "btn"; restart.textContent = "Restart";
+                  restart.addEventListener("click", function () {
+                    for (var ri = 0; ri < total; ri++) picks[ri] = -1;
+                    idx = 0;
+                    showQ();
+                  });
+                  resultEl.appendChild(restart);
+                  resultEl.classList.add("show");
+                }
+              }
+              prevBtn.addEventListener("click", function () { if (idx > 0) { idx--; showQ(); } });
+              nextBtn.addEventListener("click", function () { if (idx < total - 1) { idx++; showQ(); } });
+              showQ();
+              return wrap;
+            }
+            mcqUnit.exercises.forEach(function (e) {
+              var eh = document.createElement("h5");
+              eh.className = "exmcq-ex-head";
+              eh.textContent = "Exercise " + e.ex + " \u00b7 " + e.qs.length + " MCQs";
+              mcqItem.appendChild(eh);
+              mcqItem.appendChild(makePlayer(e.qs));
             });
           }
           if (mcqUnit) {
@@ -18046,14 +18114,45 @@
             var LETTERS = ["A", "B", "C", "D"];
             var head = document.createElement("p");
             head.className = "exmcq-head";
-            head.textContent = (course === STATS_COURSE ? "Statistics 12" : "Statistics 11") + " — Chapter " + statsMcqUnit.unit + ": " + statsMcqUnit.name + ", grouped by exercise. Tap an option to check your answer.";
+            head.textContent = (course === STATS_COURSE ? "Statistics 12" : "Statistics 11") + " — Chapter " + statsMcqUnit.unit + ": " + statsMcqUnit.name + ", grouped by exercise. One question at a time — tap an option to check your answer, then use Next / Previous to move.";
             mcqItem.appendChild(head);
-            statsMcqUnit.exercises.forEach(function (e) {
-              var eh = document.createElement("h5");
-              eh.className = "exmcq-ex-head";
-              eh.textContent = "Exercise " + e.ex + " · " + e.qs.length + " MCQs";
-              mcqItem.appendChild(eh);
-              e.qs.forEach(function (item, idx) {
+            /* One-question-at-a-time player for one exercise's questions:
+               only the current question is shown (the old layout stacked
+               every question of the unit on one endless page). Tapping an
+               option marks it right/wrong at once and locks the question;
+               Previous / Next move between questions and answered ones
+               keep their marking. When every question is answered, a
+               score line with a Restart button appears. */
+            function makePlayer(qs) {
+              var wrap = document.createElement("div");
+              var total = qs.length, idx = 0, picks = [];
+              for (var pi = 0; pi < total; pi++) picks.push(-1);
+              var scoreLine = document.createElement("p");
+              scoreLine.className = "mcq-score-line";
+              var prog = document.createElement("div");
+              prog.className = "progress";
+              var bar = document.createElement("i");
+              prog.appendChild(bar);
+              var stage = document.createElement("div");
+              var nav = document.createElement("div");
+              nav.className = "mcq-nav";
+              var prevBtn = document.createElement("button");
+              prevBtn.type = "button"; prevBtn.className = "btn"; prevBtn.textContent = "\u2190 Previous";
+              var posEl = document.createElement("span");
+              posEl.className = "mcq-nav-pos";
+              var nextBtn = document.createElement("button");
+              nextBtn.type = "button"; nextBtn.className = "btn"; nextBtn.textContent = "Next \u2192";
+              nav.appendChild(prevBtn); nav.appendChild(posEl); nav.appendChild(nextBtn);
+              var resultEl = document.createElement("div");
+              resultEl.className = "mcq-result";
+              wrap.appendChild(scoreLine); wrap.appendChild(prog); wrap.appendChild(stage); wrap.appendChild(nav); wrap.appendChild(resultEl);
+              function showQ() {
+                var answered = 0, correct = 0, i;
+                for (i = 0; i < total; i++) if (picks[i] !== -1) { answered++; if (picks[i] === qs[i].a) correct++; }
+                scoreLine.textContent = "Answered " + answered + " of " + total + " \u00b7 Correct " + correct;
+                bar.style.width = total ? Math.round(answered / total * 100) + "%" : "0%";
+                stage.innerHTML = "";
+                var item = qs[idx];
                 var box = document.createElement("div");
                 box.className = "mcq-q";
                 var qt = document.createElement("p");
@@ -18067,7 +18166,7 @@
                 opts.className = "quiz-opts";
                 var verdict = document.createElement("p");
                 verdict.className = "mcq-verdict";
-                var done = false;
+                var myPick = picks[idx];
                 item.o.forEach(function (optText, oi) {
                   var b = document.createElement("button");
                   b.type = "button"; b.className = "quiz-opt";
@@ -18076,26 +18175,57 @@
                   b.appendChild(letter);
                   appendRichText(b, optText);
                   b.addEventListener("click", function () {
-                    if (done) return;
-                    done = true;
-                    var btns = opts.querySelectorAll("button");
-                    btns.forEach(function (x) { x.disabled = true; });
-                    btns[item.a].classList.add("correct");
-                    if (oi === item.a) {
-                      verdict.textContent = "✓ Correct — the answer is " + LETTERS[item.a] + ".";
-                      verdict.className = "mcq-verdict show good";
-                    } else {
-                      b.classList.add("wrong");
-                      verdict.textContent = "✗ Not quite — the correct answer is " + LETTERS[item.a] + ": " + mcqPlainText(item.o[item.a]);
-                      verdict.className = "mcq-verdict show bad";
-                    }
+                    if (picks[idx] !== -1) return;
+                    picks[idx] = oi;
+                    showQ();
                   });
                   opts.appendChild(b);
                 });
+                if (myPick !== -1) {
+                  var btns = opts.querySelectorAll("button");
+                  btns.forEach(function (x) { x.disabled = true; });
+                  btns[item.a].classList.add("correct");
+                  if (myPick === item.a) {
+                    verdict.textContent = "\u2713 Correct — the answer is " + LETTERS[item.a] + ".";
+                    verdict.className = "mcq-verdict show good";
+                  } else {
+                    btns[myPick].classList.add("wrong");
+                    verdict.textContent = "\u2717 Not quite — the correct answer is " + LETTERS[item.a] + ": " + mcqPlainText(item.o[item.a]);
+                    verdict.className = "mcq-verdict show bad";
+                  }
+                }
                 box.appendChild(opts);
                 box.appendChild(verdict);
-                mcqItem.appendChild(box);
-              });
+                stage.appendChild(box);
+                prevBtn.disabled = idx === 0;
+                nextBtn.disabled = idx === total - 1;
+                posEl.textContent = "Question " + (idx + 1) + " of " + total;
+                resultEl.innerHTML = "";
+                resultEl.classList.remove("show");
+                if (total > 0 && answered === total) {
+                  resultEl.appendChild(document.createTextNode("You scored " + correct + " of " + total));
+                  var restart = document.createElement("button");
+                  restart.type = "button"; restart.className = "btn"; restart.textContent = "Restart";
+                  restart.addEventListener("click", function () {
+                    for (var ri = 0; ri < total; ri++) picks[ri] = -1;
+                    idx = 0;
+                    showQ();
+                  });
+                  resultEl.appendChild(restart);
+                  resultEl.classList.add("show");
+                }
+              }
+              prevBtn.addEventListener("click", function () { if (idx > 0) { idx--; showQ(); } });
+              nextBtn.addEventListener("click", function () { if (idx < total - 1) { idx++; showQ(); } });
+              showQ();
+              return wrap;
+            }
+            statsMcqUnit.exercises.forEach(function (e) {
+              var eh = document.createElement("h5");
+              eh.className = "exmcq-ex-head";
+              eh.textContent = "Exercise " + e.ex + " \u00b7 " + e.qs.length + " MCQs";
+              mcqItem.appendChild(eh);
+              mcqItem.appendChild(makePlayer(e.qs));
             });
           }
           if (statsMcqUnit) {
@@ -18904,6 +19034,7 @@ var MCQ_BOOK_10 = [{"unit": 1, "name": "Complex Numbers", "exercises": [{"ex": "
           btnPractice = $("mcqModePractice"), btnKey = $("mcqModeKey");
       var cur = { u: 0, e: 0, mode: "practice" };
       var answered = 0, correct = 0, total = 0;
+      var curIdx = 0, picks = [];
 
       function unitCount(u) { var n = 0; u.exercises.forEach(function (e) { n += e.qs.length; }); return n; }
 
@@ -18978,27 +19109,59 @@ var MCQ_BOOK_10 = [{"unit": 1, "name": "Complex Numbers", "exercises": [{"ex": "
       function render() {
         var got = collectItems(), items = got.items;
         answered = 0; correct = 0; total = items.length;
+        curIdx = 0; picks = [];
+        for (var pi = 0; pi < items.length; pi++) picks.push(-1);
         var u = MCQ_BOOK[cur.u], ex = u.exercises[cur.e];
         progEl.textContent = got.searching
           ? "Search results — " + items.length + " matching MCQs"
-          : "Unit " + u.unit + " · Exercise " + ex.ex + " — " + u.name;
+          : "Unit " + u.unit + " \u00b7 Exercise " + ex.ex + " — " + u.name;
         noteEl.style.display = got.searching ? "block" : "none";
         if (got.searching) noteEl.textContent = "Showing matches from the whole 12th Maths MCQs Complete Book. Clear the search box to go back to exercise practice.";
         listEl.innerHTML = "";
         if (!items.length) {
           var p = document.createElement("p");
           p.style.color = "var(--ink-soft)";
-          p.textContent = "No MCQs matched your search. Try a shorter word, e.g. “derivative” or “circle”.";
+          p.textContent = "No MCQs matched your search. Try a shorter word, e.g. \u201cderivative\u201d or \u201ccircle\u201d.";
           listEl.appendChild(p);
+          updateScore();
+          return;
         }
-        items.forEach(function (entry, idx) {
-          var item = entry.item;
+        /* One question at a time: only the current question is rendered
+           (the old layout stacked every question on one endless page).
+           Answered questions keep their marking when revisited via the
+           Previous / Next buttons; when all are answered, a score line
+           with a Restart button appears. */
+        var stage = document.createElement("div");
+        listEl.appendChild(stage);
+        var nav = document.createElement("div");
+        nav.className = "mcq-nav";
+        var prevBtn = document.createElement("button");
+        prevBtn.type = "button"; prevBtn.className = "btn"; prevBtn.textContent = "\u2190 Previous";
+        var posEl = document.createElement("span");
+        posEl.className = "mcq-nav-pos";
+        var nextBtn = document.createElement("button");
+        nextBtn.type = "button"; nextBtn.className = "btn"; nextBtn.textContent = "Next \u2192";
+        nav.appendChild(prevBtn); nav.appendChild(posEl); nav.appendChild(nextBtn);
+        listEl.appendChild(nav);
+        var resultEl = document.createElement("div");
+        resultEl.className = "mcq-result";
+        listEl.appendChild(resultEl);
+        function recount() {
+          answered = 0; correct = 0;
+          for (var i = 0; i < items.length; i++) {
+            if (picks[i] !== -1) { answered++; if (picks[i] === items[i].item.a) correct++; }
+          }
+        }
+        function showQ() {
+          recount();
+          stage.innerHTML = "";
+          var entry = items[curIdx], item = entry.item;
           var box = document.createElement("div");
           box.className = "mcq-q";
           var qt = document.createElement("p");
           qt.className = "mcq-q-text";
           var qno = document.createElement("span");
-          qno.className = "qno"; qno.textContent = "Q" + (idx + 1) + ".";
+          qno.className = "qno"; qno.textContent = "Q" + (curIdx + 1) + ".";
           qt.appendChild(qno);
           qt.appendChild(document.createTextNode(item.q));
           if (entry.label) {
@@ -19011,7 +19174,7 @@ var MCQ_BOOK_10 = [{"unit": 1, "name": "Complex Numbers", "exercises": [{"ex": "
           opts.className = "quiz-opts";
           var verdict = document.createElement("p");
           verdict.className = "mcq-verdict";
-          var done = false;
+          var myPick = picks[curIdx];
           item.o.forEach(function (optText, oi) {
             var b = document.createElement("button");
             b.type = "button"; b.className = "quiz-opt";
@@ -19022,23 +19185,15 @@ var MCQ_BOOK_10 = [{"unit": 1, "name": "Complex Numbers", "exercises": [{"ex": "
             if (cur.mode === "key") {
               b.disabled = true;
               if (oi === item.a) b.classList.add("correct");
+            } else if (myPick !== -1) {
+              b.disabled = true;
+              if (oi === item.a) b.classList.add("correct");
+              if (oi === myPick && myPick !== item.a) b.classList.add("wrong");
             } else {
               b.addEventListener("click", function () {
-                if (done) return;
-                done = true; answered++;
-                var btns = opts.querySelectorAll("button");
-                btns.forEach(function (x) { x.disabled = true; });
-                btns[item.a].classList.add("correct");
-                if (oi === item.a) {
-                  correct++;
-                  verdict.textContent = "✓ Correct — the answer is " + LETTERS[item.a] + ".";
-                  verdict.className = "mcq-verdict show good";
-                } else {
-                  b.classList.add("wrong");
-                  verdict.textContent = "✗ Not quite — the correct answer is " + LETTERS[item.a] + ": " + item.o[item.a];
-                  verdict.className = "mcq-verdict show bad";
-                }
-                updateScore();
+                if (picks[curIdx] !== -1) return;
+                picks[curIdx] = oi;
+                showQ();
               });
             }
             opts.appendChild(b);
@@ -19047,13 +19202,36 @@ var MCQ_BOOK_10 = [{"unit": 1, "name": "Complex Numbers", "exercises": [{"ex": "
           if (cur.mode === "key") {
             verdict.textContent = "Correct answer: " + LETTERS[item.a] + " — " + item.o[item.a];
             verdict.className = "mcq-verdict show good";
+          } else if (myPick !== -1) {
+            if (myPick === item.a) {
+              verdict.textContent = "\u2713 Correct — the answer is " + LETTERS[item.a] + ".";
+              verdict.className = "mcq-verdict show good";
+            } else {
+              verdict.textContent = "\u2717 Not quite — the correct answer is " + LETTERS[item.a] + ": " + item.o[item.a];
+              verdict.className = "mcq-verdict show bad";
+            }
           }
           box.appendChild(verdict);
-          listEl.appendChild(box);
-        });
-        updateScore();
+          stage.appendChild(box);
+          prevBtn.disabled = curIdx === 0;
+          nextBtn.disabled = curIdx === total - 1;
+          posEl.textContent = "Question " + (curIdx + 1) + " of " + total;
+          resultEl.innerHTML = "";
+          resultEl.classList.remove("show");
+          if (cur.mode === "practice" && total > 0 && answered === total) {
+            resultEl.appendChild(document.createTextNode("You scored " + correct + " of " + total));
+            var restart = document.createElement("button");
+            restart.type = "button"; restart.className = "btn"; restart.textContent = "Restart";
+            restart.addEventListener("click", render);
+            resultEl.appendChild(restart);
+            resultEl.classList.add("show");
+          }
+          updateScore();
+        }
+        prevBtn.addEventListener("click", function () { if (curIdx > 0) { curIdx--; showQ(); } });
+        nextBtn.addEventListener("click", function () { if (curIdx < total - 1) { curIdx++; showQ(); } });
+        showQ();
       }
-
       unitSel.addEventListener("change", function () { cur.u = parseInt(unitSel.value, 10); cur.e = 0; fillExercises(); render(); });
       exSel.addEventListener("change", function () { cur.e = parseInt(exSel.value, 10); render(); });
       searchEl.addEventListener("input", render);
