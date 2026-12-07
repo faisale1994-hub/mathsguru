@@ -113,6 +113,7 @@
       ::selection { background: var(--accent-soft); }
       :focus-visible { outline: 3px solid rgba(27, 126, 194, .45); outline-offset: 2px; }
       .btn.large { padding: 12px 26px; font-size: 1.05rem; border-radius: 8px; }
+      .btn.btn-small { padding: 8px 16px; font-size: .875rem; border-radius: 7px; }
       .user-chip { font-weight: 700; font-size: .92rem; color: var(--accent-dark); background: var(--accent-soft); border: 1px solid var(--line); padding: 7px 13px; border-radius: 999px; display: none; align-items: center; gap: 8px; }
       .user-chip button { background: none; border: none; color: var(--accent); font: inherit; font-size: .82rem; font-weight: 700; cursor: pointer; text-decoration: underline; padding: 2px; min-height: 0; }
 
@@ -368,6 +369,7 @@
       .cover-tag { color: var(--ink-soft); font-size: 1.05rem; max-width: 44ch; margin: 18px 0 0; }
       .cover-btns { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 32px; }
       .cover-btns .btn { padding: 13px 32px; font-size: 1.05rem; }
+      .cover-btns .btn.btn-small { padding: 8px 16px; font-size: .875rem; }
       .cover-msg { display: none; margin-top: 22px; max-width: 46ch; background: var(--red-soft); color: var(--ink); border-radius: 8px; padding: 12px 16px; font-size: .95rem; }
       .cover-msg.show { display: block; }
       .cover-info { max-width: 600px; margin-top: 26px; text-align: left; color: var(--ink-soft); font-size: 1rem; line-height: 1.55; }
@@ -825,7 +827,7 @@
         <button type="button" class="btn primary" id="coverLoginBtn">Sign In</button>
         <button type="button" class="btn" id="coverSignupBtn">Create Account</button>
       </div>
-      <div class="cover-btns"><a class="btn" href="https://mathsgurupk.com/MathsGuru-v1.6-release.apk" download>⬇️ Download the Android App</a></div>
+      <div class="cover-btns"><a class="btn btn-small" href="https://mathsgurupk.com/MathsGuru-v1.6-release.apk" download>⬇️ Download the Android App</a></div>
       <p class="cover-contact"><a href="#contact" id="coverContactLink">Contact Us</a></p>
     </section>
 
