@@ -5309,7 +5309,7 @@
             emailVerified: (user.emailVerified === true),
             courses: DEFAULT_COURSES.slice(),
             createdAt: new Date().toISOString()
-          }).then(function () {}, function () {});
+          }, { merge: true }).then(function () {}, function () {});
         } catch (e) {}
       }
       /* Once an account's email is confirmed verified, record that on its
@@ -5463,7 +5463,9 @@
           if (!amount) { receiptMsg("Please enter the amount you paid.", false); return; }
           if (!file) { receiptMsg("Please choose your receipt file — a screenshot/photo or a PDF.", false); return; }
           var isPdf = file.type === "application/pdf" || /\.pdf$/i.test(file.name);
-          var isImg = file.type.indexOf("image/") === 0;
+          /* SVG/HTML are scriptable formats, never a real receipt photo —
+             reject them even though the browser reports SVG as image/*. */
+          var isImg = file.type.indexOf("image/") === 0 && file.type !== "image/svg+xml" && !/\.(svg|html?|xml)$/i.test(file.name || "");
           if (!isPdf && !isImg) { receiptMsg("That file is not an image or a PDF — please choose your receipt screenshot or PDF.", false); return; }
           if (file.size > 10 * 1024 * 1024) { receiptMsg("That file is larger than 10 MB — please send a smaller screenshot or PDF.", false); return; }
           if (!storage || !db) { receiptMsg("Receipt upload is not available right now — please email your receipt to faisale1994@gmail.com instead, and your access will be opened once it is checked.", false); return; }
@@ -6569,7 +6571,7 @@
         cardMeta: "Class 12 Statistics (FSc)",
         base: "https://faisale1994-hub.github.io/mathsguru/assets/statistics/",
         chapters: [
-          { n: 10, title: "Normal Distribution", notes: [["Theory", "stats-ch10-theory.pdf"], ["Numericals", "stats-ch10-numericals.pdf"], ["Short Questions", "stats-ch10-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch10-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch10-exercise-solutions.pdf"]] },
+          { n: 10, title: "Normal Distribution", notes: [["Theory", "stats-ch10-theory.pdf"], ["Numericals", "stats-ch10-numericals.pdf"], ["Short Questions", "stats-ch10-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch10-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch10-exercise-solutions.pdf"]], lectures: [["Part 1", "https://youtu.be/N3b2PftLceI"], ["Part 2", "https://youtu.be/9MNmyvUzJSE"], ["Part 3", "https://youtu.be/KGV_-eUpRkc"], ["Part 4", "https://youtu.be/7tVKFOnrbZo"]] },
           { n: 11, title: "Sampling Techniques", notes: [["Theory", "stats-ch11-theory.pdf"], ["Numericals", "stats-ch11-numericals.pdf"], ["Short Questions", "stats-ch11-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch11-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch11-exercise-solutions.pdf"]] },
           { n: 12, title: "Estimation", notes: [["Theory", "stats-ch12-theory.pdf"], ["Short Questions", "stats-ch12-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch12-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch12-exercise-solutions.pdf"]] },
           { n: 13, title: "Hypothesis Testing", notes: [["Theory", "stats-ch13-theory.pdf"], ["Short Questions", "stats-ch13-shorts.pdf"]], examples: [["Worked Examples", "stats12-ch13-examples.pdf"]], exsol: [["Exercise Solutions", "stats12-ch13-exercise-solutions.pdf"]] },
