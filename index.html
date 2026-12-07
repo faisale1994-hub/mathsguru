@@ -289,7 +289,6 @@
       .card-form input { font: inherit; font-size: .98rem; font-weight: 500; padding: 11px 13px; border-radius: 8px; border: 1px solid var(--line); background: #fff; color: var(--ink); width: 100%; }
       .card-form input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(27, 126, 194, .15); }
       .card-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-      .card-note { font-size: .85rem; color: var(--ink-soft); margin: 2px 0 0; font-weight: 400; }
       .pay-msg { border-radius: 8px; padding: 12px 14px; font-size: .93rem; margin-top: 12px; display: none; }
       .pay-msg.show { display: block; }
       .pay-msg.ok { background: var(--green-soft); color: var(--ink); }
@@ -1132,29 +1131,8 @@
                     <p>Keep your Payoneer receipt as proof of payment.</p>
                   </div>
                   <div class="pay-option">
-                    <h4>Pay by Card (Debit / Credit Card)</h4>
-                    <p>Enter your card details below to request payment of <b>$2 for 5 days</b> of full access.</p>
-                    <p>Payment confirmation / receipt email:<br>
-                    <span class="pay-email">faisale1994@gmail.com</span></p>
-                    <form class="card-form" id="cardForm" novalidate>
-                      <label for="cardName">Cardholder name
-                        <input id="cardName" name="cardName" type="text" autocomplete="cc-name" placeholder="Name on card" />
-                      </label>
-                      <label for="cardNumber">Card number
-                        <input id="cardNumber" name="cardNumber" type="text" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456" maxlength="23" />
-                      </label>
-                      <div class="card-row">
-                        <label for="cardExpiry">Expiry
-                          <input id="cardExpiry" name="cardExpiry" type="text" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY" maxlength="5" />
-                        </label>
-                        <label for="cardCvv">CVV
-                          <input id="cardCvv" name="cardCvv" type="password" inputmode="numeric" autocomplete="cc-csc" placeholder="CVV" maxlength="4" />
-                        </label>
-                      </div>
-                      <button class="btn primary" type="submit" style="width:100%;">Pay $2</button>
-                      <p class="card-note">Your card is not charged automatically on this page. This form records a payment request only — your quizzes are unlocked for 5 days once the payment is confirmed, just like Payoneer. Card details are not stored.</p>
-                    </form>
-                    <div class="pay-msg" id="cardMsg" role="status" aria-live="polite"></div>
+                    <h4>Pay with JazzCash or Easypaisa</h4>
+                    <p>Pay easily with JazzCash or Easypaisa — scan the QR code below and upload your receipt.</p>
                   </div>
                   <div class="pay-option">
                     <h4>Pay via JazzCash</h4>
@@ -1225,29 +1203,8 @@
                   <span class="pay-email">faisale1994@gmail.com</span></p>
                 </div>
                 <div class="pay-option">
-                  <h4>Pay by Card (Debit / Credit Card)</h4>
-                  <p>Enter your card details below to request payment of <b>$2 for 5 days</b> of full access.</p>
-                  <p>Payment confirmation / receipt email:<br>
-                  <span class="pay-email">faisale1994@gmail.com</span></p>
-                  <form class="card-form" id="cardFormLock" novalidate>
-                    <label for="cardNameLock">Cardholder name
-                      <input id="cardNameLock" name="cardNameLock" type="text" autocomplete="cc-name" placeholder="Name on card" />
-                    </label>
-                    <label for="cardNumberLock">Card number
-                      <input id="cardNumberLock" name="cardNumberLock" type="text" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456" maxlength="23" />
-                    </label>
-                    <div class="card-row">
-                      <label for="cardExpiryLock">Expiry
-                        <input id="cardExpiryLock" name="cardExpiryLock" type="text" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY" maxlength="5" />
-                      </label>
-                      <label for="cardCvvLock">CVV
-                        <input id="cardCvvLock" name="cardCvvLock" type="password" inputmode="numeric" autocomplete="cc-csc" placeholder="CVV" maxlength="4" />
-                      </label>
-                    </div>
-                    <button class="btn primary" type="submit" style="width:100%;">Pay $2</button>
-                    <p class="card-note">Your card is not charged automatically on this page. This form records a payment request only — your quizzes are unlocked for 5 days once the payment is confirmed, just like Payoneer. Card details are not stored.</p>
-                  </form>
-                  <div class="pay-msg" id="cardMsgLock" role="status" aria-live="polite"></div>
+                  <h4>Pay with JazzCash or Easypaisa</h4>
+                  <p>Pay easily with JazzCash or Easypaisa — scan the QR code below and upload your receipt.</p>
                 </div>
                 <div class="pay-option">
                   <h4>Pay via JazzCash</h4>
@@ -5100,46 +5057,6 @@
       });
       $("unlockBtn").addEventListener("click", function () { $("unlockMsg").style.display = "block"; });
 
-      function setupCardForm(formId, nameId, numId, expId, cvvId, msgId) {
-        var form = document.getElementById(formId);
-        if (!form) return;
-        var numEl = document.getElementById(numId);
-        var expEl = document.getElementById(expId);
-        var cvvEl = document.getElementById(cvvId);
-        var msgEl = document.getElementById(msgId);
-        if (numEl) numEl.addEventListener("input", function () {
-          var d = numEl.value.replace(/\D/g, "").slice(0, 19);
-          numEl.value = d.replace(/(\d{4})(?=\d)/g, "$1 ");
-        });
-        if (expEl) expEl.addEventListener("input", function () {
-          var d = expEl.value.replace(/\D/g, "").slice(0, 4);
-          expEl.value = d.length > 2 ? d.slice(0, 2) + "/" + d.slice(2) : d;
-        });
-        if (cvvEl) cvvEl.addEventListener("input", function () {
-          cvvEl.value = cvvEl.value.replace(/\D/g, "").slice(0, 4);
-        });
-        form.addEventListener("submit", function (e) {
-          e.preventDefault();
-          var name = document.getElementById(nameId).value.trim();
-          var digits = numEl.value.replace(/\D/g, "");
-          var exp = expEl.value.trim();
-          var cvv = cvvEl.value.trim();
-          function show(text, ok) {
-            msgEl.textContent = text;
-            msgEl.className = "pay-msg show " + (ok ? "ok" : "err");
-          }
-          if (!name) { show("Please enter the cardholder name.", false); return; }
-          if (digits.length < 13 || digits.length > 19) { show("Please enter a valid card number (13–19 digits).", false); return; }
-          if (!/^(0[1-9]|1[0-2])\/\d{2}$/.test(exp)) { show("Please enter the expiry date as MM/YY.", false); return; }
-          if (!/^\d{3,4}$/.test(cvv)) { show("Please enter the 3 or 4 digit CVV from your card.", false); return; }
-          show("Thank you! Your card payment request for $2 has been recorded. Your card has not been charged automatically — your paid quizzes will be unlocked for 5 days once the payment is confirmed, just like Payoneer. Please do not send your card details anywhere else.", true);
-          numEl.value = "";
-          cvvEl.value = "";
-          expEl.value = "";
-        });
-      }
-      setupCardForm("cardForm", "cardName", "cardNumber", "cardExpiry", "cardCvv", "cardMsg");
-      setupCardForm("cardFormLock", "cardNameLock", "cardNumberLock", "cardExpiryLock", "cardCvvLock", "cardMsgLock");
 
       function showQuizScreen(which) {
         $("quizStart").hidden = which !== "start";
