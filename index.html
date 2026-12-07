@@ -418,6 +418,34 @@
       details.faq-item summary:hover { color: var(--accent); }
       details.faq-item p { color: var(--ink-soft); margin: 0 0 16px; }
 
+      /* Contact Us */
+      .contact-cards { display: grid; gap: 14px; margin-top: 22px; max-width: 720px; }
+      .contact-card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; }
+      .contact-card h3 { margin: 0 0 10px; font-size: 1.08rem; color: var(--accent-dark); }
+      .contact-card p { color: var(--ink-soft); margin: 8px 0 0; }
+      .contact-card a { color: var(--accent); font-weight: 700; }
+      .contact-email { font-size: 1.12rem; font-weight: 800; }
+      .contact-form { display: grid; gap: 15px; margin-top: 6px; }
+      .contact-form label { font-weight: 700; font-size: .88rem; display: grid; gap: 6px; color: var(--accent-dark); }
+      .contact-form input, .contact-form textarea { font: inherit; font-size: 1rem; font-weight: 500; padding: 12px 14px; border-radius: 8px; border: 1px solid var(--line); background: #fff; color: var(--ink); width: 100%; }
+      .contact-form textarea { min-height: 130px; resize: vertical; }
+      .contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(27, 126, 194, .15); }
+      .contact-note { font-size: .9rem; color: var(--ink-soft); margin: 0; }
+      .terms-list { margin: 6px 0 0; padding-left: 22px; color: var(--ink-soft); display: grid; gap: 10px; }
+      .terms-list li::marker { font-weight: 800; color: var(--accent-dark); }
+      .terms-list b { color: var(--ink); }
+      .contact-foot { margin-top: 18px; color: var(--ink-soft); font-size: .95rem; }
+      .contact-back { display: none; margin-bottom: 16px; }
+      body.gate-contact .contact-back { display: inline-flex; }
+      .cover-contact { margin-top: 20px; }
+      .cover-contact a { color: var(--accent-dark); font-weight: 700; text-decoration: none; font-size: 1rem; }
+      .cover-contact a:hover { text-decoration: underline; }
+      /* Contact opened from the front cover while signed out: show only the
+         Contact section, like the auth gate shows only #account. */
+      body.gate-contact #coverPage { display: none; }
+      body.gate-contact main { display: block; }
+      body.gate-locked.gate-contact main .wrap > *:not(#contact) { display: none; }
+
       footer.site { margin-top: 64px; border-top: 1px solid var(--line); background: var(--bg-soft); }
       .footer-in { padding: 32px 0 38px; display: grid; gap: 8px; }
       .footer-in .brand { font-size: 1.25rem; }
@@ -754,6 +782,7 @@
           <a href="#quiz">Quiz</a>
           <a href="#ugc-net">UGC NET</a>
           <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
         </nav>
         <div class="auth-btns">
           <span class="user-chip" id="userChip"><span id="userChipName"></span><button type="button" id="logoutBtn">Log out</button></span>
@@ -790,6 +819,7 @@
         <button type="button" class="btn primary" id="coverLoginBtn">Sign In</button>
         <button type="button" class="btn" id="coverSignupBtn">Create Account</button>
       </div>
+      <p class="cover-contact"><a href="#contact" id="coverContactLink">Contact Us</a></p>
     </section>
 
     <section id="verifyPage" class="cover" aria-label="Verify your email">
@@ -1568,6 +1598,51 @@
               <p>Exactly when |r| &lt; 1, and then S<sub>∞</sub> = a / (1 − r). For example 8 + 4 + 2 + … = 8 / (1 − ½) = 16.</p>
             </details>
           </div>
+        </section>
+
+        <section class="block" id="contact" aria-labelledby="contact-heading">
+          <button type="button" class="btn contact-back" id="contactBackBtn">← Back</button>
+          <div class="sec-head">
+            <h2 id="contact-heading">✉️ Contact Us</h2>
+            <p>Questions about your account, a payment, or the lessons? Send us a message — we are happy to help.</p>
+          </div>
+          <div class="contact-cards">
+            <div class="contact-card">
+              <h3>📧 Email us</h3>
+              <p class="contact-email"><a href="mailto:contact@mathsgurupk.com">contact@mathsgurupk.com</a></p>
+              <p>We usually reply within 24 hours. For account unlocks, please attach your payment receipt and mention your registered email.</p>
+            </div>
+            <div class="contact-card">
+              <h3>✍️ Send a message</h3>
+              <form class="contact-form" id="contactForm" novalidate>
+                <label>Your name
+                  <input type="text" id="ctName" autocomplete="name" placeholder="e.g. Ali Khan" />
+                </label>
+                <label>Your email
+                  <input type="email" id="ctEmail" autocomplete="email" placeholder="you@example.com" />
+                </label>
+                <label>Message
+                  <textarea id="ctMessage" placeholder="Write your message here…"></textarea>
+                </label>
+                <div class="auth-msg" id="contactMsg" aria-live="polite"></div>
+                <button class="btn primary" type="submit">Send message</button>
+                <p class="contact-note">This opens your email app — nothing is sent until you press send there.</p>
+              </form>
+            </div>
+            <div class="contact-card">
+              <h3>📜 Terms &amp; Conditions</h3>
+              <ol class="terms-list">
+                <li><b>Accounts:</b> one account per student; do not share your login. Shared or misused accounts may be suspended.</li>
+                <li><b>Payments &amp; access:</b> premium access is unlocked after we verify your receipt — the name and number must match, the status must be &ldquo;Successful&rdquo;, and the receipt must be from the same day. Access lasts for the period of the package you bought.</li>
+                <li><b>Refunds:</b> if a payment is verified but we cannot unlock your account because of a fault on our side, we will fix it or refund you. Change-of-mind refunds are not available after access is unlocked.</li>
+                <li><b>Content:</b> all lectures, notes, MCQs and solutions on MathsGuru are the property of Muhammad Faisal Ejaz (MathsGuru). Copying, recording, or redistributing them — free or for sale — is not allowed. Pages carry a watermark of the signed-in email so leaks can be traced.</li>
+                <li><b>Fair use:</b> the Solver, Quiz and MCQ sections are for your personal study only.</li>
+                <li><b>Privacy in brief:</b> we keep your name, email and learning progress to run your account. We never sell your data.</li>
+                <li><b>Changes:</b> these terms may be updated; the version on this page is the current one.</li>
+              </ol>
+            </div>
+          </div>
+          <p class="contact-foot">MathsGuru — mathsgurupk.com — run by Muhammad Faisal Ejaz, Multan, Pakistan.</p>
         </section>
 
         <div class="mg-ad mg-ad-mobile" role="complementary" aria-label="Advertisement">
@@ -5147,18 +5222,21 @@
         document.body.classList.add("gate-cover");
         document.body.classList.remove("gate-auth");
         document.body.classList.remove("gate-verify");
+        document.body.classList.remove("gate-contact");
       }
       function showAuth() {
         document.body.classList.add("gate-locked");
         document.body.classList.remove("gate-cover");
         document.body.classList.add("gate-auth");
         document.body.classList.remove("gate-verify");
+        document.body.classList.remove("gate-contact");
       }
       function showApp() {
         document.body.classList.remove("gate-locked");
         document.body.classList.remove("gate-cover");
         document.body.classList.remove("gate-auth");
         document.body.classList.remove("gate-verify");
+        document.body.classList.remove("gate-contact");
       }
       /* Verify-your-email screen: shown while a signed-in account has not
          yet clicked the verification link in its email. The site stays
@@ -5168,7 +5246,21 @@
         document.body.classList.add("gate-verify");
         document.body.classList.remove("gate-cover");
         document.body.classList.remove("gate-auth");
+        document.body.classList.remove("gate-contact");
         if (email) $("verifyEmail").textContent = email;
+      }
+      /* Contact page: public information, readable without an account. From
+         the front cover it opens in its own gate state (only #contact is
+         shown, mirroring the auth gate); signed-in visitors reach the same
+         section from the header nav anchor. */
+      function showContact() {
+        document.body.classList.add("gate-locked");
+        document.body.classList.add("gate-contact");
+        document.body.classList.remove("gate-cover");
+        document.body.classList.remove("gate-auth");
+        document.body.classList.remove("gate-verify");
+        var sec = $("contact");
+        if (sec && sec.scrollIntoView) sec.scrollIntoView();
       }
       $("tabSignup").addEventListener("click", function () { setTab("signup"); });
       $("tabLogin").addEventListener("click", function () { setTab("login"); });
@@ -5176,6 +5268,24 @@
       $("signupLink").addEventListener("click", function () { setTab("signup"); showAuth(); });
       $("coverLoginBtn").addEventListener("click", function () { setTab("login"); showAuth(); });
       $("coverSignupBtn").addEventListener("click", function () { setTab("signup"); showAuth(); });
+      $("coverContactLink").addEventListener("click", function (ev) { ev.preventDefault(); showContact(); });
+      $("contactBackBtn").addEventListener("click", function () { showCover(); window.scrollTo(0, 0); });
+      /* Contact form: no backend — it composes an email in the visitor's own
+         mail app (mailto:) addressed to the MathsGuru inbox. */
+      $("contactForm").addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var name = $("ctName").value.trim();
+        var email = $("ctEmail").value.trim();
+        var message = $("ctMessage").value.trim();
+        if (!name || !validEmail(email) || !message) {
+          showMsg("contactMsg", "Please add your name, a valid email address and your message.", false);
+          return;
+        }
+        var subject = "MathsGuru: message from " + name;
+        var body = message + "\n\n— " + name + " (" + email + ")";
+        window.location.href = "mailto:contact@mathsgurupk.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+        showMsg("contactMsg", "Your email app should now open with the message ready — just press send there.", true);
+      });
       function showMsg(id, text, ok) {
         var el = $(id);
         el.textContent = text;
