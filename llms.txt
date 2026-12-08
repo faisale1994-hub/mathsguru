@@ -1,0 +1,16 @@
+# MathsGuru
+
+> MathsGuru is a free learning website for Pakistan's Classes 9–12 Mathematics and Statistics students, created by Muhammad Faisal Ejaz. It brings chapter notes, solved exercise PDFs, worked examples, exercise-wise MCQs and step-by-step video lectures together in one place.
+
+## Main Site
+
+- [MathsGuru](https://mathsgurupk.com/): Free Class 9–12 Mathematics and Statistics — chapter notes and exercise solution PDFs, worked examples, exercise-wise MCQs and video lectures.
+- [Contact](https://mathsgurupk.com/#contact): Contact page for MathsGuru, with the site's terms and conditions.
+
+## Video Lectures
+
+- [MathsGuru English on YouTube](https://www.youtube.com/@MathsGuruEnglish): Step-by-step video lectures for Classes 9–12 Mathematics and Statistics.
+
+## Tools
+
+- [Paper Generator](https://paper.mathsgurupk.com/): Free Punjab Board pattern exam paper generator — build papers from MCQs, short questions and long questions.
