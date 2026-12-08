@@ -353,6 +353,9 @@
       body.gate-cover #coverPage { display: flex; }
       body.gate-verify main { display: none; }
       body.gate-verify #verifyPage { display: flex; }
+      #actionPage { display: none; }
+      body.gate-action main { display: none; }
+      body.gate-action #actionPage { display: flex; }
       .verify-card { width: 100%; text-align: left; }
       .verify-card p { color: var(--ink-soft); margin: 10px 0 0; }
       .verify-email { font-weight: 700; color: var(--accent-dark); word-break: break-all; }
@@ -845,6 +848,17 @@
           <button type="button" class="btn" id="verifyResendBtn">Resend verification email</button>
         </div>
         <p class="verify-signout"><a href="#top" id="verifySignOutLink">Sign out</a></p>
+      </div>
+    </section>
+
+    <section id="actionPage" class="cover" aria-label="Email action">
+      <div class="cover-logo" aria-hidden="true"><span class="auth-logo-mark">∑</span><span class="auth-logo-text">MathsGuru</span></div>
+      <div class="auth-card verify-card">
+        <h2 class="auth-screen-title" id="actionTitle">VERIFYING YOUR EMAIL</h2>
+        <p id="actionText">Please wait — we are checking your verification link…</p>
+        <div class="verify-actions">
+          <button type="button" class="btn primary" id="actionBtn" style="display:none">Go to Sign In</button>
+        </div>
       </div>
     </section>
 
@@ -5235,6 +5249,7 @@
         document.body.classList.add("gate-cover");
         document.body.classList.remove("gate-auth");
         document.body.classList.remove("gate-verify");
+        document.body.classList.remove("gate-action");
         document.body.classList.remove("gate-contact");
       }
       function showAuth() {
@@ -5242,6 +5257,7 @@
         document.body.classList.remove("gate-cover");
         document.body.classList.add("gate-auth");
         document.body.classList.remove("gate-verify");
+        document.body.classList.remove("gate-action");
         document.body.classList.remove("gate-contact");
       }
       function showApp() {
@@ -5249,6 +5265,7 @@
         document.body.classList.remove("gate-cover");
         document.body.classList.remove("gate-auth");
         document.body.classList.remove("gate-verify");
+        document.body.classList.remove("gate-action");
         document.body.classList.remove("gate-contact");
       }
       /* Verify-your-email screen: shown while a signed-in account has not
@@ -5259,6 +5276,7 @@
         document.body.classList.add("gate-verify");
         document.body.classList.remove("gate-cover");
         document.body.classList.remove("gate-auth");
+        document.body.classList.remove("gate-action");
         document.body.classList.remove("gate-contact");
         if (email) $("verifyEmail").textContent = email;
       }
@@ -5272,6 +5290,7 @@
         document.body.classList.remove("gate-cover");
         document.body.classList.remove("gate-auth");
         document.body.classList.remove("gate-verify");
+        document.body.classList.remove("gate-action");
         var sec = $("contact");
         if (sec && sec.scrollIntoView) sec.scrollIntoView();
       }
@@ -5347,6 +5366,99 @@
       try { db = firebase.firestore(); } catch (e) { db = null; }
       var storage = null;
       try { storage = firebase.storage(); } catch (e) { storage = null; }
+      /* ---------- email action links, handled on this site ----------
+         The Firebase console can point the email-action handler at
+         https://mathsgurupk.com/ (Authentication -> Templates -> the
+         "customize action URL" option on the email templates). Firebase
+         then sends students to
+           https://mathsgurupk.com/?mode=verifyEmail&oobCode=...&apiKey=...
+         instead of the default mathsguru-7491c.firebaseapp.com handler
+         page, which some students' connections cannot reach at all.
+         This block applies the code here, on the site itself, using the
+         same auth instance as everything else. While it runs, the
+         auth-state listener further down leaves the screen alone
+         (emailActionPending). With no action parameters in the URL the
+         site behaves exactly as before. */
+      var emailAction = null;
+      var emailActionPending = false;
+      try {
+        var actionParams = new URLSearchParams(window.location.search);
+        if (actionParams.get("mode") && actionParams.get("oobCode")) {
+          emailAction = { mode: actionParams.get("mode"), code: actionParams.get("oobCode") };
+        }
+      } catch (e) { emailAction = null; }
+      function showAction() {
+        document.body.classList.add("gate-locked");
+        document.body.classList.add("gate-action");
+        document.body.classList.remove("gate-cover");
+        document.body.classList.remove("gate-auth");
+        document.body.classList.remove("gate-verify");
+        document.body.classList.remove("gate-contact");
+      }
+      /* Take the Firebase parameters back out of the address bar (the
+         code is single-use; leaving it there invites a confusing
+         "already used" message on a reload). Any other parameters and
+         the hash are kept. */
+      function cleanActionUrl() {
+        try {
+          if (!window.history || !window.history.replaceState) return;
+          var p = new URLSearchParams(window.location.search);
+          ["mode", "oobCode", "apiKey", "lang", "continueUrl"].forEach(function (k) { p.delete(k); });
+          var rest = p.toString();
+          window.history.replaceState(null, document.title, window.location.pathname + (rest ? "?" + rest : "") + window.location.hash);
+        } catch (e) {}
+      }
+      function showActionResult(title, text) {
+        $("actionTitle").textContent = title;
+        $("actionText").textContent = text;
+        $("actionBtn").style.display = "";
+      }
+      if (emailAction) {
+        emailActionPending = true;
+        showAction();
+        cleanActionUrl();
+        if (emailAction.mode === "verifyEmail") {
+          if (!auth) {
+            showActionResult("COULD NOT CONNECT", "Could not connect — check your internet connection, then open the verification link from your email again.");
+          } else {
+            auth.applyActionCode(emailAction.code).then(function () {
+              /* If this browser is already signed in as that student,
+                 refresh its cached copy of the verified flag too. */
+              if (auth.currentUser) auth.currentUser.reload().then(function () {}, function () {});
+              showActionResult("EMAIL VERIFIED", "✅ Email verified — your account is ready. Please sign in.");
+            }, function () {
+              showActionResult("LINK EXPIRED", "This verification link has expired or was already used. Sign in and tap 'Resend verification email' to get a fresh link.");
+            });
+          }
+        } else if (emailAction.mode === "resetPassword") {
+          /* Password resets are still completed through the site's own
+             Forgot Password flow; never strand the student here. */
+          showActionResult("RESET YOUR PASSWORD", "To set a new password, open the Sign In screen and tap 'Forgot Password' — we will email you a fresh link to set it.");
+        } else {
+          showActionResult("EMAIL LINK", "This email link cannot be completed here. Please sign in to continue.");
+        }
+      }
+      /* The action screen's button hands control back to the normal
+         flow: a signed-in, now-verified student goes straight into the
+         site (which also records the verification on their document,
+         via markUserVerified); anyone else goes to the Sign In tab. */
+      $("actionBtn").addEventListener("click", function () {
+        emailActionPending = false;
+        var u = auth ? auth.currentUser : null;
+        if (!u) { setTab("login"); showAuth(); return; }
+        u.reload().then(function () {
+          var u2 = auth.currentUser;
+          if (u2 && u2.emailVerified) {
+            setLoggedIn(u2.displayName || u2.email, u2.email);
+            showApp();
+            markUserVerified(u2);
+            loadUserCourses(u2);
+            loadReceipts(u2);
+          } else if (u2) {
+            showVerify(u2.email);
+          } else { setTab("login"); showAuth(); }
+        }, function () { setTab("login"); showAuth(); });
+      });
       function noAuth(id) { showMsg(id, "Could not connect — check your internet connection and reload the page.", false); }
       /* My Courses: the course cards attached to the signed-in account
          (Firestore users/{uid}.courses). Passing null — signed out, no
@@ -5626,6 +5738,9 @@
       })();
       if (auth) {
         auth.onAuthStateChanged(function (user) {
+          /* An email action link is being handled on the action screen:
+             do not let the normal gate flow replace it mid-way. */
+          if (emailActionPending) return;
           if (user) {
             setLoggedIn(user.displayName || user.email, user.email);
             if (user.emailVerified) {
