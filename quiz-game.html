@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>MathsGuru Quiz</title>
+<style>
+  :root{
+    --blue:#1565C0;
+    --blue-deep:#0D47A1;
+    --green:#2E7D32;
+    --green-light:#A5D6A7;
+    --ink:#12314f;
+    --muted:#5b7186;
+    --card:#ffffff;
+    --ok:#2E7D32;
+    --ok-bg:#E8F5E9;
+    --bad:#C62828;
+    --bad-bg:#FDECEA;
+    --radius:18px;
+    --shadow:0 10px 24px rgba(6,38,76,.22);
+  }
+  *{ box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body{ margin:0; padding:0; }
+  body{
+    font-family:"Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background:linear-gradient(165deg, var(--blue-deep) 0%, var(--blue) 46%, var(--green) 115%);
+    background-attachment:fixed;
+    min-height:100vh;
+    color:var(--ink);
+  }
+  .wrap{
+    max-width:480px;
+    margin:0 auto;
+    padding:20px 16px calc(20px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+  }
+  .screen{ display:none; }
+  .screen.active{ display:block; animation:fadeIn .25s ease; }
+  @keyframes fadeIn{ from{ opacity:0; transform:translateY(6px);} to{ opacity:1; transform:none;} }
+  @media (prefers-reduced-motion: reduce){
+    .screen.active{ animation:none; }
+    *{ transition:none !important; }
+  }
+
+  /* ---------- Header / branding ---------- */
+  .brand{ text-align:center; color:#fff; padding:10px 4px 18px; }
+  .logo-badge{
+    width:72px; height:72px; margin:0 auto 12px;
+    border-radius:22px;
+    background:linear-gradient(145deg, #ffffff, #DCEBFA);
+    color:var(--blue);
+    font-size:44px; font-weight:800; line-height:72px;
+    box-shadow:0 12px 26px rgba(0,0,0,.28), inset 0 -4px 0 rgba(21,101,192,.15);
+    font-family:Georgia, "Times New Roman", serif;
+    text-align:center;
+  }
+  .brand h1{ margin:0; font-size:32px; font-weight:800; letter-spacing:.2px; }
+  .brand h1 .guru{ color:var(--green-light); }
+  .brand p{ margin:6px 0 0; font-size:14.5px; color:#DCEBFA; font-weight:600; }
+  .footer-line{
+    text-align:center; color:rgba(255,255,255,.85);
+    font-size:12.5px; margin:20px 6px 4px; line-height:1.5;
+  }
+
+  /* ---------- Home ---------- */
+  .card{
+    background:var(--card); border-radius:var(--radius);
+    box-shadow:var(--shadow); padding:18px;
+  }
+  .pick-label{
+    color:#fff; font-weight:700; font-size:15px; margin:2px 2px 10px;
+    text-shadow:0 1px 3px rgba(0,0,0,.25);
+  }
+  .group-label{
+    color:#fff; font-weight:800; font-size:16.5px;
+    margin:18px 2px 10px; text-shadow:0 1px 3px rgba(0,0,0,.25);
+  }
+  .class-grid3{ display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; }
+  .class-btn2{
+    border:none; cursor:pointer; text-align:center;
+    border-radius:14px; padding:15px 6px;
+    color:#fff; font-family:inherit;
+    font-size:17px; font-weight:800;
+    box-shadow:0 6px 14px rgba(6,38,76,.28);
+    transition:transform .08s ease, filter .15s ease;
+  }
+  .class-btn2:active{ transform:scale(.96); }
+  .g-blue{ background:linear-gradient(150deg, #1E88E5, #1565C0); }
+  .g-green{ background:linear-gradient(150deg, #43A047, #2E7D32); }
+  .g-purple{ background:linear-gradient(150deg, #8E24AA, #6A1B9A); }
+  .g-orange{ background:linear-gradient(150deg, #FB8C00, #E65100); }
+
+  .howto{ margin-top:20px; }
+  .howto h2{ margin:0 0 10px; font-size:17px; color:var(--blue); }
+  .howto ul{ margin:0; padding:0; list-style:none; }
+  .howto li{
+    display:flex; gap:10px; align-items:flex-start;
+    padding:7px 0; font-size:14.5px; line-height:1.45; color:var(--ink);
+  }
+  .howto li + li{ border-top:1px solid #EEF3F8; }
+  .howto .ic{ font-size:17px; line-height:1.3; flex:0 0 auto; }
+
+  .banner-ad{
+    margin-top:18px;
+    border:2px dashed rgba(255,255,255,.75);
+    border-radius:12px;
+    color:#fff; text-align:center;
+    padding:14px 10px;
+    font-weight:700; font-size:14.5px;
+    background:rgba(255,255,255,.08);
+  }
+
+  /* ---------- Class screen ---------- */
+  .screen-head{ display:flex; align-items:center; gap:12px; margin-bottom:16px; }
+  .screen-head h2{ color:#fff; margin:0; font-size:25px; font-weight:800; text-shadow:0 1px 3px rgba(0,0,0,.25); }
+  .back-btn{
+    border:none; cursor:pointer; flex:0 0 auto;
+    background:#fff; color:var(--blue);
+    font-family:inherit; font-weight:800; font-size:15px;
+    border-radius:999px; padding:9px 16px; min-height:40px;
+    box-shadow:0 4px 10px rgba(6,38,76,.25);
+    transition:transform .08s ease;
+  }
+  .back-btn:active{ transform:scale(.96); }
+  .subject-card{ margin-bottom:14px; }
+  .subject-card h3{ margin:0 0 10px; font-size:19.5px; color:var(--ink); }
+  .subject-best{ display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
+  .best-chip{
+    background:#EEF3F8; border-radius:999px; padding:5px 12px;
+    font-size:13.5px; font-weight:700; color:var(--muted);
+  }
+  .best-chip b{ color:var(--ink); }
+  .diff-row{ display:flex; gap:10px; }
+  .diff-btn{
+    flex:1; border:none; cursor:pointer; font-family:inherit;
+    border-radius:12px; padding:13px 10px; min-height:52px;
+    font-size:16.5px; font-weight:800; color:#fff;
+    transition:transform .08s ease, filter .15s ease;
+  }
+  .diff-btn:active{ transform:scale(.97); }
+  .diff-easy{ background:linear-gradient(150deg, #43A047, var(--green)); box-shadow:0 5px 12px rgba(46,125,50,.32); }
+  .diff-normal{ background:linear-gradient(150deg, #1E88E5, var(--blue)); box-shadow:0 5px 12px rgba(21,101,192,.32); }
+
+  /* ---------- Quiz ---------- */
+  .topbar{
+    display:flex; align-items:center; gap:8px; flex-wrap:wrap;
+    margin-bottom:12px;
+  }
+  .pill{
+    background:rgba(255,255,255,.96); color:var(--ink);
+    border-radius:999px; padding:8px 14px;
+    font-weight:800; font-size:14.5px;
+    box-shadow:0 4px 10px rgba(6,38,76,.25);
+    min-height:36px; display:inline-flex; align-items:center;
+  }
+  .pill.class-pill{ background:var(--blue); color:#fff; }
+  .hearts{ margin-left:auto; font-size:19px; letter-spacing:1px; line-height:1; white-space:nowrap; }
+  .hearts .lost{ filter:grayscale(1); opacity:.35; }
+
+  .status-card{
+    display:flex; align-items:center; gap:16px;
+    margin-bottom:12px; padding:14px 18px;
+  }
+  .ring-wrap{ position:relative; width:72px; height:72px; flex:0 0 auto; }
+  .ring-wrap svg{ transform:rotate(-90deg); display:block; }
+  .ring-track{ stroke:#E1EAF3; }
+  .ring-prog{ stroke:var(--blue); transition:stroke .2s ease; }
+  .ring-num{
+    position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    font-size:24px; font-weight:800; color:var(--ink);
+  }
+  .status-info{ flex:1 1 auto; min-width:0; }
+  .q-of{ font-weight:800; font-size:16px; margin-bottom:8px; }
+  .progress{
+    height:10px; border-radius:999px; background:#E1EAF3; overflow:hidden;
+  }
+  .progress > div{
+    height:100%; width:0%; border-radius:999px;
+    background:linear-gradient(90deg, var(--blue), var(--green));
+    transition:width .3s ease;
+  }
+  .correct-count{ margin-top:8px; font-size:13.5px; font-weight:700; color:var(--green); }
+
+  .streak-line{
+    display:none;
+    background:#FFF3E0; color:#E65100;
+    border-radius:12px; padding:9px 14px;
+    font-weight:800; font-size:14.5px; text-align:center;
+    margin-bottom:12px; box-shadow:0 4px 10px rgba(6,38,76,.18);
+  }
+  .streak-line.show{ display:block; }
+
+  .question-card{ padding:20px 18px 18px; }
+  .question-text{
+    font-size:19px; font-weight:700; line-height:1.5;
+    margin:0 0 16px; color:var(--ink); overflow-wrap:break-word;
+  }
+  .options{ display:flex; flex-direction:column; gap:10px; }
+  .opt-btn{
+    display:flex; align-items:center; gap:12px;
+    width:100%; text-align:left; cursor:pointer;
+    font-family:inherit; font-size:16.5px; font-weight:600; color:var(--ink);
+    background:#F4F8FC; border:2px solid #D7E3EF; border-radius:14px;
+    padding:12px 14px; min-height:54px;
+    transition:background .15s ease, border-color .15s ease, transform .06s ease;
+    overflow-wrap:break-word;
+  }
+  .opt-btn:active{ transform:scale(.99); }
+  .opt-btn .letter{
+    flex:0 0 auto; width:30px; height:30px; border-radius:50%;
+    background:var(--blue); color:#fff; font-weight:800; font-size:14.5px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .opt-btn .opt-text{ flex:1 1 auto; min-width:0; }
+  .opt-btn:disabled{ cursor:default; opacity:1; }
+  .opt-btn.correct{
+    background:var(--ok-bg); border-color:var(--ok); color:var(--ok);
+  }
+  .opt-btn.correct .letter{ background:var(--ok); }
+  .opt-btn.wrong{
+    background:var(--bad-bg); border-color:var(--bad); color:var(--bad);
+  }
+  .opt-btn.wrong .letter{ background:var(--bad); }
+  .opt-btn.dim{ opacity:.55; }
+  .feedback{
+    min-height:24px; margin-top:14px;
+    font-size:15.5px; font-weight:800; text-align:center; line-height:1.4;
+  }
+  .feedback.good{ color:var(--ok); }
+  .feedback.bad{ color:var(--bad); }
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    border:none; cursor:pointer; font-family:inherit;
+    border-radius:14px; padding:14px 18px; min-height:52px;
+    font-size:16.5px; font-weight:800; width:100%;
+    transition:transform .08s ease, filter .15s ease, opacity .15s ease;
+  }
+  .btn:active{ transform:scale(.98); }
+  .btn:disabled{ opacity:.45; cursor:default; box-shadow:none; }
+  .btn-green{ background:linear-gradient(150deg, #43A047, var(--green)); color:#fff; box-shadow:0 6px 14px rgba(46,125,50,.35); }
+  .btn-blue{ background:#EAF2FA; color:var(--blue); border:2px solid var(--blue); }
+  .btn-orange{ background:linear-gradient(150deg, #FB8C00, #E65100); color:#fff; box-shadow:0 6px 14px rgba(230,81,0,.35); }
+
+  /* ---------- Out of chances / Ad ---------- */
+  .center-card{ text-align:center; padding:28px 20px 22px; }
+  .center-card .big-emoji{ font-size:56px; line-height:1.15; }
+  .center-card h2{ margin:8px 0 6px; font-size:25px; color:var(--blue); }
+  .center-card .sub-text{ font-size:15.5px; color:var(--muted); font-weight:600; line-height:1.5; margin:0 0 6px; }
+  .center-btns{ display:flex; flex-direction:column; gap:10px; margin-top:18px; }
+  .ad-label{
+    display:inline-block; background:#FFF3E0; color:#E65100;
+    font-weight:800; font-size:12.5px; letter-spacing:1.2px;
+    padding:5px 14px; border-radius:999px; margin-bottom:16px;
+  }
+  .promo-name{ font-size:27px; font-weight:800; color:var(--ink); margin:10px 0 6px; }
+  .promo-name .guru{ color:var(--green); }
+  .promo-text{ font-size:15.5px; color:var(--ink); line-height:1.55; margin:0 0 10px; font-weight:600; }
+  .promo-link{ font-size:16px; font-weight:800; color:var(--blue); margin:0 0 4px; }
+  .promo-by{ font-size:13.5px; color:var(--muted); font-weight:600; margin:0; }
+  .ad-count-label{ font-size:14px; font-weight:700; color:var(--muted); margin-top:18px; }
+  .ad-count{ font-size:46px; font-weight:800; color:var(--blue); line-height:1.1; margin:2px 0 14px; }
+
+  /* ---------- Summary ---------- */
+  .summary-card{ text-align:center; padding:26px 20px 22px; }
+  .trophy{ font-size:58px; line-height:1.1; }
+  .summary-card h2{ margin:6px 0 2px; font-size:25px; color:var(--blue); }
+  .summary-context{ font-size:14.5px; color:var(--muted); font-weight:700; margin:2px 0 0; }
+  .stars{ font-size:38px; letter-spacing:6px; margin:8px 0 2px; line-height:1.2; }
+  .stars .off{ filter:grayscale(1); opacity:.3; }
+  .final-score{ font-size:17px; color:var(--muted); font-weight:700; margin-top:6px; }
+  .final-score b{ display:block; font-size:52px; color:var(--ink); line-height:1.1; }
+  .new-best{
+    display:none; margin:12px auto 0; max-width:280px;
+    background:#FFF8E1; color:#F57F17; border:2px dashed #FFD54F;
+    font-weight:800; font-size:15.5px; border-radius:12px; padding:9px 12px;
+  }
+  .new-best.show{ display:block; }
+  .stat-rows{ margin:18px 0 4px; text-align:left; }
+  .stat-row{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:11px 2px; font-size:15.5px;
+  }
+  .stat-row + .stat-row{ border-top:1px solid #EEF3F8; }
+  .stat-row .k{ color:var(--muted); font-weight:600; }
+  .stat-row .v{ font-weight:800; }
+  .summary-btns{ display:flex; flex-direction:column; gap:10px; margin-top:16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ================= HOME ================= -->
+  <section id="screen-home" class="screen active">
+    <div class="brand">
+      <div class="logo-badge">Σ</div>
+      <h1>Maths<span class="guru">Guru</span> Quiz</h1>
+      <p>Classes 1–12 • Maths • GK • General Ability</p>
+    </div>
+
+    <p class="pick-label">Choose your class to start:</p>
+
+    <p class="group-label">Primary (Classes 1–5)</p>
+    <div class="class-grid3">
+      <button class="class-btn2 g-blue" data-class="1" type="button">Class 1</button>
+      <button class="class-btn2 g-green" data-class="2" type="button">Class 2</button>
+      <button class="class-btn2 g-purple" data-class="3" type="button">Class 3</button>
+      <button class="class-btn2 g-orange" data-class="4" type="button">Class 4</button>
+      <button class="class-btn2 g-blue" data-class="5" type="button">Class 5</button>
+    </div>
+
+    <p class="group-label">Middle (Classes 6–8)</p>
+    <div class="class-grid3">
+      <button class="class-btn2 g-green" data-class="6" type="button">Class 6</button>
+      <button class="class-btn2 g-purple" data-class="7" type="button">Class 7</button>
+      <button class="class-btn2 g-orange" data-class="8" type="button">Class 8</button>
+    </div>
+
+    <p class="group-label">Secondary (Classes 9–12)</p>
+    <div class="class-grid3">
+      <button class="class-btn2 g-blue" data-class="9" type="button">Class 9</button>
+      <button class="class-btn2 g-green" data-class="10" type="button">Class 10</button>
+      <button class="class-btn2 g-purple" data-class="11" type="button">Class 11</button>
+      <button class="class-btn2 g-orange" data-class="12" type="button">Class 12</button>
+    </div>
+
+    <div class="card howto">
+      <h2>📖 How to Play</h2>
+      <ul>
+        <li><span class="ic">🎯</span><span>Pick your <b>class (1–12)</b>, then a <b>subject</b>: Maths, General Knowledge or General Ability.</span></li>
+        <li><span class="ic">😊</span><span>Choose <b>Easy</b> (30 seconds per question) or <b>Normal</b> (20 seconds per question).</span></li>
+        <li><span class="ic">❓</span><span><b>10 questions</b> per round. Right answer = <b>10 points</b> — streaks earn <b>bonus points</b>!</span></li>
+        <li><span class="ic">❤️</span><span>You have <b>5 chances</b>. A wrong answer or running out of time costs 1 chance.</span></li>
+        <li><span class="ic">📺</span><span>Out of chances? <b>Watch an ad</b> to earn 1 more chance and keep playing!</span></li>
+        <li><span class="ic">🏆</span><span>Earn up to <b>3 stars</b> and beat your best score in every portion!</span></li>
+      </ul>
+    </div>
+
+    <p class="footer-line">MathsGuru Quiz • by Muhammad Faisal Ejaz • mathsgurupk.com</p>
+
+    <div class="banner-ad" id="banner-ad">📢 Advertisement</div>
+  </section>
+
+  <!-- ================= CLASS ================= -->
+  <section id="screen-class" class="screen">
+    <div class="screen-head">
+      <button class="back-btn" id="btn-back-home" type="button">← Home</button>
+      <h2 id="class-title">Class 9</h2>
+    </div>
+
+    <div class="card subject-card">
+      <h3>🔢 Maths</h3>
+      <div class="subject-best">
+        <span class="best-chip">Best (Easy): <b id="best-maths-easy">—</b></span>
+        <span class="best-chip">Best (Normal): <b id="best-maths-normal">—</b></span>
+      </div>
+      <div class="diff-row">
+        <button class="diff-btn diff-easy" data-subject="maths" data-diff="easy" type="button">😊 Easy</button>
+        <button class="diff-btn diff-normal" data-subject="maths" data-diff="normal" type="button">🚀 Normal</button>
+      </div>
+    </div>
+
+    <div class="card subject-card">
+      <h3>🌍 General Knowledge</h3>
+      <div class="subject-best">
+        <span class="best-chip">Best (Easy): <b id="best-gk-easy">—</b></span>
+        <span class="best-chip">Best (Normal): <b id="best-gk-normal">—</b></span>
+      </div>
+      <div class="diff-row">
+        <button class="diff-btn diff-easy" data-subject="gk" data-diff="easy" type="button">😊 Easy</button>
+        <button class="diff-btn diff-normal" data-subject="gk" data-diff="normal" type="button">🚀 Normal</button>
+      </div>
+    </div>
+
+    <div class="card subject-card">
+      <h3>🧠 General Ability</h3>
+      <div class="subject-best">
+        <span class="best-chip">Best (Easy): <b id="best-ga-easy">—</b></span>
+        <span class="best-chip">Best (Normal): <b id="best-ga-normal">—</b></span>
+      </div>
+      <div class="diff-row">
+        <button class="diff-btn diff-easy" data-subject="ga" data-diff="easy" type="button">😊 Easy</button>
+        <button class="diff-btn diff-normal" data-subject="ga" data-diff="normal" type="button">🚀 Normal</button>
+      </div>
+    </div>
+
+    <p class="footer-line">MathsGuru Quiz • by Muhammad Faisal Ejaz • mathsgurupk.com</p>
+  </section>
+
+  <!-- ================= QUIZ ================= -->
+  <section id="screen-quiz" class="screen">
+    <div class="topbar">
+      <span class="pill" id="score-pill">⭐ 0</span>
+      <span class="pill class-pill" id="context-pill">Class 9</span>
+      <span class="hearts" id="hearts" aria-label="Chances"></span>
+    </div>
+
+    <div class="card status-card">
+      <div class="ring-wrap" aria-hidden="true">
+        <svg width="72" height="72" viewBox="0 0 72 72">
+          <circle class="ring-track" cx="36" cy="36" r="30" fill="none" stroke-width="7"></circle>
+          <circle class="ring-prog" id="ring-prog" cx="36" cy="36" r="30" fill="none" stroke-width="7"
+                  stroke-linecap="round" stroke-dasharray="188.5" stroke-dashoffset="0"></circle>
+        </svg>
+        <div class="ring-num" id="ring-num">20</div>
+      </div>
+      <div class="status-info">
+        <div class="q-of" id="q-of">Question 1 of 10</div>
+        <div class="progress"><div id="progress-fill"></div></div>
+        <div class="correct-count" id="correct-count">✔ 0 correct</div>
+      </div>
+    </div>
+
+    <div class="streak-line" id="streak-line"></div>
+
+    <div class="card question-card">
+      <p class="question-text" id="question-text"></p>
+      <div class="options" id="options"></div>
+      <div class="feedback" id="feedback" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ================= OUT OF CHANCES ================= -->
+  <section id="screen-ooc" class="screen">
+    <div class="card center-card">
+      <div class="big-emoji">😢</div>
+      <h2>Out of chances!</h2>
+      <p class="sub-text" id="ooc-progress"></p>
+      <p class="sub-text">Watch a short ad to get <b>1 more chance</b> and continue this round.</p>
+      <div class="center-btns">
+        <button class="btn btn-orange" id="btn-watch-ad" type="button">▶ Watch an ad to get 1 more chance</button>
+        <button class="btn btn-blue" id="btn-end-round" type="button">🏁 End round</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PLACEHOLDER AD ================= -->
+  <section id="screen-ad" class="screen">
+    <div class="card center-card">
+      <span class="ad-label">ADVERTISEMENT</span>
+      <div class="logo-badge">Σ</div>
+      <p class="promo-name">Maths<span class="guru">Guru</span></p>
+      <p class="promo-text">Free Maths &amp; Statistics Lectures, Notes, MCQs and Solutions for Classes 1–12</p>
+      <p class="promo-link">🌐 mathsgurupk.com</p>
+      <p class="promo-by">Made by Muhammad Faisal Ejaz</p>
+      <p class="ad-count-label">Your chance unlocks in</p>
+      <div class="ad-count" id="ad-count-num">40</div>
+      <button class="btn btn-green" id="btn-ad-continue" type="button" disabled>Continue ▶</button>
+    </div>
+  </section>
+
+  <!-- ================= SUMMARY ================= -->
+  <section id="screen-summary" class="screen">
+    <div class="card summary-card">
+      <div class="trophy">🏆</div>
+      <h2 id="summary-title">Round Complete!</h2>
+      <p class="summary-context" id="summary-context"></p>
+      <div class="stars" id="summary-stars"></div>
+      <div class="final-score">Your Score<b id="final-score">0</b></div>
+      <div class="new-best" id="new-best">🎉 New Best Score!</div>
+      <div class="stat-rows">
+        <div class="stat-row"><span class="k">✅ Correct answers</span><span class="v" id="stat-correct">0 / 10</span></div>
+        <div class="stat-row"><span class="k">🔥 Best streak</span><span class="v" id="stat-streak">0</span></div>
+        <div class="stat-row"><span class="k" id="stat-best-label">🏅 Best score</span><span class="v" id="stat-best">0</span></div>
+      </div>
+      <div class="summary-btns">
+        <button class="btn btn-green" id="btn-again" type="button">↻ Play Again</button>
+        <button class="btn btn-blue" id="btn-to-class" type="button">📚 Change Class</button>
+        <button class="btn btn-blue" id="btn-to-home" type="button">🏠 Home</button>
+      </div>
+    </div>
+    <p class="footer-line">MathsGuru Quiz • by Muhammad Faisal Ejaz • mathsgurupk.com</p>
+  </section>
+
+</div>
+
+<script>
+"use strict";
+
+/* ============================================================
+   QUESTION BANKS
+   QUESTIONS: Maths, per class "1".."12".
+   GK / GA:   per band "1-5" | "6-8" | "9-12".
+   Every question: { q, o:[4 options], a: correct index,
+                     d: "e" (easy) | "n" (normal) }
+   ============================================================ */
+var QUESTIONS = {"1": [{"a": 1, "d": "e", "o": ["4", "5", "6", "3"], "q": "2 + 3 = ?"}, {"a": 2, "d": "e", "o": ["2", "4", "3", "1"], "q": "5 − 2 = ?"}, {"a": 2, "d": "e", "o": ["6", "9", "8", "10"], "q": "Which number comes after 7?"}, {"a": 0, "d": "e", "o": ["15", "14", "16", "20"], "q": "10 + 5 = ?"}, {"a": 1, "d": "e", "o": ["4", "3", "2", "5"], "q": "A triangle has how many sides?"}, {"a": 2, "d": "e", "o": ["7", "9", "8", "6"], "q": "4 + 4 = ?"}, {"a": 2, "d": "e", "o": ["5", "6", "7", "10"], "q": "How many days are there in a week?"}, {"a": 0, "d": "e", "o": ["5", "4", "6", "3"], "q": "9 − 4 = ?"}, {"a": 1, "d": "e", "o": ["6", "9", "4", "7"], "q": "Which number is bigger?"}, {"a": 3, "d": "e", "o": ["6", "8", "5", "7"], "q": "1 + 6 = ?"}, {"a": 1, "d": "n", "o": ["17", "18", "19", "16"], "q": "13 + 5 = ?"}, {"a": 2, "d": "n", "o": ["8", "10", "9", "7"], "q": "17 − 8 = ?"}, {"a": 2, "d": "n", "o": ["9", "12", "10", "11"], "q": "Complete the pattern: 4, 6, 8, ___"}, {"a": 1, "d": "n", "o": ["4", "5", "2", "20"], "q": "Half of 10 is:"}, {"a": 2, "d": "n", "o": ["12", "14", "13", "11"], "q": "20 − 7 = ?"}, {"a": 2, "d": "n", "o": ["14", "16", "15", "13"], "q": "8 + 7 = ?"}, {"a": 1, "d": "n", "o": ["11", "12", "10", "13"], "q": "5 + 5 + 2 = ?"}, {"a": 2, "d": "n", "o": ["13", "16", "14", "12"], "q": "Which number comes just before 15?"}], "2": [{"a": 1, "d": "e", "o": ["30", "35", "40", "45"], "q": "25 + 10 = ?"}, {"a": 0, "d": "e", "o": ["25", "20", "30", "35"], "q": "40 − 15 = ?"}, {"a": 2, "d": "e", "o": ["5", "8", "6", "9"], "q": "3 × 2 = ?"}, {"a": 1, "d": "e", "o": ["Ones", "Tens", "Hundreds", "None"], "q": "In 47, the digit 4 is in the ___ place:"}, {"a": 2, "d": "e", "o": ["80", "100", "90", "70"], "q": "60 + 30 = ?"}, {"a": 0, "d": "e", "o": ["10", "7", "12", "25"], "q": "2 × 5 = ?"}, {"a": 1, "d": "e", "o": ["5", "10", "15", "40"], "q": "Half of 20 is:"}, {"a": 2, "d": "e", "o": ["80", "99", "90", "89"], "q": "99 − 9 = ?"}, {"a": 2, "d": "e", "o": ["35", "50", "40", "45"], "q": "Complete the pattern: 10, 20, 30, ___"}, {"a": 1, "d": "e", "o": ["3", "4", "2", "6"], "q": "A square has ___ equal sides:"}, {"a": 1, "d": "n", "o": ["73", "83", "93", "76"], "q": "46 + 37 = ?"}, {"a": 0, "d": "n", "o": ["57", "67", "53", "63"], "q": "85 − 28 = ?"}, {"a": 2, "d": "n", "o": ["7", "14", "12", "16"], "q": "4 × 3 = ?"}, {"a": 3, "d": "n", "o": ["12", "16", "9", "14"], "q": "7 × 2 = ?"}, {"a": 1, "d": "n", "o": ["65", "55", "45", "75"], "q": "100 − 45 = ?"}, {"a": 2, "d": "n", "o": ["6", "600", "60", "6000"], "q": "In 365, the place value of 6 is:"}, {"a": 1, "d": "n", "o": ["7", "12", "34", "10"], "q": "3 groups of 4 apples make ___ apples:"}, {"a": 0, "d": "n", "o": ["84", "74", "94", "82"], "q": "58 + 26 = ?"}], "3": [{"a": 1, "d": "e", "o": ["15", "18", "21", "12"], "q": "6 × 3 = ?"}, {"a": 2, "d": "e", "o": ["20", "30", "25", "55"], "q": "5 × 5 = ?"}, {"a": 2, "d": "e", "o": ["4", "6", "5", "8"], "q": "20 ÷ 4 = ?"}, {"a": 2, "d": "e", "o": ["4", "8", "6", "3"], "q": "Half (1/2) of 12 is:"}, {"a": 2, "d": "e", "o": ["350", "450", "400", "300"], "q": "150 + 250 = ?"}, {"a": 0, "d": "e", "o": ["18", "16", "11", "20"], "q": "9 × 2 = ?"}, {"a": 2, "d": "e", "o": ["30", "100", "60", "24"], "q": "How many minutes are there in 1 hour?"}, {"a": 2, "d": "e", "o": ["300", "500", "400", "1000"], "q": "700 − 300 = ?"}, {"a": 2, "d": "e", "o": ["24", "36", "32", "28"], "q": "8 × 4 = ?"}, {"a": 1, "d": "e", "o": ["200", "300", "1000", "30"], "q": "100 + 100 + 100 = ?"}, {"a": 2, "d": "n", "o": ["54", "64", "56", "48"], "q": "7 × 8 = ?"}, {"a": 1, "d": "n", "o": ["8", "9", "7", "6"], "q": "81 ÷ 9 = ?"}, {"a": 2, "d": "n", "o": ["4", "10", "5", "15"], "q": "One fourth (1/4) of 20 is:"}, {"a": 1, "d": "n", "o": ["613", "623", "523", "723"], "q": "345 + 278 = ?"}, {"a": 0, "d": "n", "o": ["81", "99", "72", "89"], "q": "9 × 9 = ?"}, {"a": 1, "d": "n", "o": ["725", "625", "675", "525"], "q": "1000 − 375 = ?"}, {"a": 2, "d": "n", "o": ["25 cm", "15 cm", "20 cm", "10 cm"], "q": "The perimeter of a square with side 5 cm is:"}, {"a": 1, "d": "n", "o": ["36", "42", "48", "67"], "q": "6 × 7 = ?"}], "4": [{"a": 1, "d": "e", "o": ["32", "36", "15", "48"], "q": "12 × 3 = ?"}, {"a": 2, "d": "e", "o": ["6", "7", "8", "9"], "q": "48 ÷ 6 = ?"}, {"a": 1, "d": "e", "o": ["8", "12", "4", "14"], "q": "3/4 of 16 is:"}, {"a": 2, "d": "e", "o": ["45", "52", "50", "60"], "q": "25 × 2 = ?"}, {"a": 1, "d": "e", "o": ["1500", "1600", "1700", "2000"], "q": "900 + 700 = ?"}, {"a": 2, "d": "e", "o": ["1/4", "2", "1", "1/2"], "q": "1/2 + 1/2 = ?"}, {"a": 2, "d": "e", "o": ["3", "5", "4", "6"], "q": "A rectangle has ___ sides:"}, {"a": 1, "d": "e", "o": ["10", "12", "15", "55"], "q": "60 ÷ 5 = ?"}, {"a": 1, "d": "e", "o": ["45", "60", "54", "70"], "q": "15 × 4 = ?"}, {"a": 2, "d": "e", "o": ["400", "450", "500", "600"], "q": "250 + 250 = ?"}, {"a": 1, "d": "n", "o": ["82", "92", "84", "27"], "q": "23 × 4 = ?"}, {"a": 2, "d": "n", "o": ["11", "13", "12", "16"], "q": "96 ÷ 8 = ?"}, {"a": 2, "d": "n", "o": ["6", "9", "12", "15"], "q": "2/3 of 18 is:"}, {"a": 1, "d": "n", "o": ["400", "500", "450", "625"], "q": "125 × 4 = ?"}, {"a": 1, "d": "n", "o": ["26 cm²", "40 cm²", "13 cm²", "45 cm²"], "q": "The area of a rectangle 8 cm long and 5 cm wide is:"}, {"a": 2, "d": "n", "o": ["7.10", "0.07", "0.7", "7.0"], "q": "7/10 written as a decimal is:"}, {"a": 1, "d": "n", "o": ["14", "12", "10", "16"], "q": "144 ÷ 12 = ?"}, {"a": 0, "d": "n", "o": ["321", "311", "421", "331"], "q": "999 − 678 = ?"}], "5": [{"a": 1, "d": "e", "o": ["2/6", "3/4", "1/6", "2/4"], "q": "1/2 + 1/4 = ?"}, {"a": 1, "d": "e", "o": ["0.30", "0.75", "0.7", "1.0"], "q": "0.5 + 0.25 = ?"}, {"a": 2, "d": "e", "o": ["80", "96", "90", "65"], "q": "15 × 6 = ?"}, {"a": 1, "d": "e", "o": ["10", "20", "100", "2"], "q": "10% of 200 is:"}, {"a": 2, "d": "e", "o": ["5", "20", "15", "10"], "q": "3/5 of 25 is:"}, {"a": 1, "d": "e", "o": ["14", "16", "12", "18"], "q": "96 ÷ 6 = ?"}, {"a": 2, "d": "e", "o": ["0", "1", "2", "3"], "q": "The smallest prime number is:"}, {"a": 0, "d": "e", "o": ["100", "90", "120", "80"], "q": "4 × 25 = ?"}, {"a": 1, "d": "e", "o": ["81", "91", "104", "20"], "q": "7 × 13 = ?"}, {"a": 2, "d": "e", "o": ["10", "1000", "100", "50"], "q": "1000 ÷ 10 = ?"}, {"a": 1, "d": "n", "o": ["3", "6", "36", "9"], "q": "The HCF of 12 and 18 is:"}, {"a": 2, "d": "n", "o": ["24", "10", "12", "8"], "q": "The LCM of 4 and 6 is:"}, {"a": 1, "d": "n", "o": ["8", "10", "9", "12.5"], "q": "2.5 × 4 = ?"}, {"a": 1, "d": "n", "o": ["4/3", "1/2", "2/3", "1/3"], "q": "5/6 − 1/3 = ?"}, {"a": 1, "d": "n", "o": ["90", "135", "150", "45"], "q": "45% of 300 is:"}, {"a": 2, "d": "n", "o": ["6", "8", "7", "21"], "q": "The average of 4, 8 and 9 is:"}, {"a": 0, "d": "n", "o": ["91", "84", "20", "97"], "q": "13 × 7 = ?"}, {"a": 1, "d": "n", "o": ["0.34", "0.75", "3.4", "0.25"], "q": "3/4 written as a decimal is:"}], "6": [{"a": 1, "d": "e", "o": ["−8", "2", "−2", "8"], "q": "(−3) + 5 = ?"}, {"a": 2, "d": "e", "o": ["15", "20", "30", "45"], "q": "20% of 150 is:"}, {"a": 1, "d": "e", "o": ["3 : 2", "2 : 3", "6 : 9", "1 : 3"], "q": "6 : 9 in simplest form is:"}, {"a": 1, "d": "e", "o": ["−11", "−5", "5", "11"], "q": "(−8) − (−3) = ?"}, {"a": 1, "d": "e", "o": ["17", "7", "5", "60"], "q": "If x + 5 = 12, then x = ?"}, {"a": 1, "d": "e", "o": ["36 cm²", "81 cm²", "18 cm²", "72 cm²"], "q": "The area of a square of side 9 cm is:"}, {"a": 1, "d": "e", "o": ["6", "9", "5", "27"], "q": "3<sup>2</sup> = ?"}, {"a": 2, "d": "e", "o": ["25", "50", "40", "30"], "q": "50% of 80 is:"}, {"a": 2, "d": "e", "o": ["0", "10", "−10", "−25"], "q": "(−5) + (−5) = ?"}, {"a": 1, "d": "e", "o": ["111", "121", "22", "131"], "q": "11 × 11 = ?"}, {"a": 1, "d": "n", "o": ["−24", "24", "−10", "10"], "q": "(−4) × (−6) = ?"}, {"a": 2, "d": "n", "o": ["14", "48", "24", "12"], "q": "The LCM of 6 and 8 is:"}, {"a": 1, "d": "n", "o": ["6", "12", "18", "72"], "q": "The HCF of 24 and 36 is:"}, {"a": 2, "d": "n", "o": ["24", "30", "36", "48"], "q": "15% of 240 is:"}, {"a": 1, "d": "n", "o": ["84 cm", "38 cm", "19 cm", "42 cm"], "q": "The perimeter of a rectangle 12 cm by 7 cm is:"}, {"a": 1, "d": "n", "o": ["36", "9", "16", "8"], "q": "If 2x = 18, then x = ?"}, {"a": 1, "d": "n", "o": ["9 cm³", "27 cm³", "18 cm³", "36 cm³"], "q": "The volume of a cube of side 3 cm is:"}, {"a": 2, "d": "n", "o": ["65", "9", "33", "45"], "q": "7<sup>2</sup> − 4<sup>2</sup> = ?"}], "7": [{"a": 1, "d": "e", "o": ["−14", "−6", "6", "14"], "q": "(−10) + 4 = ?"}, {"a": 2, "d": "e", "o": ["10", "20", "25", "52"], "q": "5<sup>2</sup> = ?"}, {"a": 1, "d": "e", "o": ["6", "8", "9", "5"], "q": "2<sup>3</sup> = ?"}, {"a": 1, "d": "e", "o": ["30", "27", "60", "9"], "q": "30% of 90 is:"}, {"a": 1, "d": "e", "o": ["8", "22", "15", "105"], "q": "If x − 7 = 15, then x = ?"}, {"a": 2, "d": "e", "o": ["7", "34", "12", "1"], "q": "The value of 3x when x = 4 is:"}, {"a": 1, "d": "e", "o": ["10", "−10", "−3", "3"], "q": "(−2) × 5 = ?"}, {"a": 2, "d": "e", "o": ["x", "7x", "7", "1"], "q": "In 7x, the coefficient of x is:"}, {"a": 0, "d": "e", "o": ["7/16", "7/4", "14/8", "1/2"], "q": "Half of 7/8 is:"}, {"a": 1, "d": "e", "o": ["64", "72", "81", "17"], "q": "9 × 8 = ?"}, {"a": 1, "d": "n", "o": ["−9", "9", "−6", "6"], "q": "(−3)<sup>2</sup> = ?"}, {"a": 1, "d": "n", "o": ["11/12", "3/2", "18/12", "6/7"], "q": "(2/3) × (9/4) = ?"}, {"a": 1, "d": "n", "o": ["7", "4", "14", "5"], "q": "If 2x + 3 = 11, then x = ?"}, {"a": 1, "d": "n", "o": ["20%", "25%", "10%", "100%"], "q": "A shirt bought for Rs 400 is sold for Rs 500. The profit % is:"}, {"a": 1, "d": "n", "o": ["36", "12", "24", "6"], "q": "The value of 3x<sup>2</sup> when x = 2 is:"}, {"a": 2, "d": "n", "o": ["Rs 150", "Rs 985", "Rs 850", "Rs 1150"], "q": "After a 15% discount, the price of a Rs 1000 item is:"}, {"a": 2, "d": "n", "o": ["2<sup>8</sup>", "4<sup>6</sup>", "2<sup>6</sup>", "16"], "q": "2<sup>4</sup> × 2<sup>2</sup> = ?"}, {"a": 2, "d": "n", "o": ["3", "9", "7", "19/3"], "q": "The median of 3, 7, 9 is:"}], "8": [{"a": 1, "d": "e", "o": ["8", "9", "18", "81"], "q": "√81 = ?"}, {"a": 1, "d": "e", "o": ["4", "2", "8", "3"], "q": "∛8 = ?"}, {"a": 1, "d": "e", "o": ["14", "49", "77", "28"], "q": "7<sup>2</sup> = ?"}, {"a": 1, "d": "e", "o": ["8", "15", "5/3", "2"], "q": "If x/3 = 5, then x = ?"}, {"a": 2, "d": "e", "o": ["25", "75", "100", "125"], "q": "25% of 400 is:"}, {"a": 1, "d": "e", "o": ["20", "100", "1000", "10"], "q": "10<sup>2</sup> = ?"}, {"a": 1, "d": "e", "o": ["12", "64", "16", "81"], "q": "4<sup>3</sup> = ?"}, {"a": 2, "d": "e", "o": ["24", "122", "144", "96"], "q": "12<sup>2</sup> = ?"}, {"a": 1, "d": "e", "o": ["6", "7", "8", "49"], "q": "√49 = ?"}, {"a": 1, "d": "e", "o": ["40", "9", "50", "225"], "q": "If 5x = 45, then x = ?"}, {"a": 2, "d": "n", "o": ["15", "35", "25", "45"], "q": "√625 = ?"}, {"a": 1, "d": "n", "o": ["32", "64", "128", "36"], "q": "(2<sup>3</sup>)<sup>2</sup> = ?"}, {"a": 1, "d": "n", "o": ["(x + 1)(x + 6)", "(x + 2)(x + 3)", "(x − 2)(x − 3)", "(x + 5)(x + 1)"], "q": "Factors of x<sup>2</sup> + 5x + 6 are:"}, {"a": 1, "d": "n", "o": ["x = 5", "x = 6", "x = 10/3", "x = 18"], "q": "Solve: 3x − 4 = 14"}, {"a": 1, "d": "n", "o": ["Rs 10", "Rs 100", "Rs 110", "Rs 1000"], "q": "Simple interest on Rs 1000 at 10% per year for 1 year is:"}, {"a": 1, "d": "n", "o": ["1", "−1", "101", "−101"], "q": "(−1)<sup>101</sup> = ?"}, {"a": 1, "d": "n", "o": ["4", "28", "100", "14"], "q": "8<sup>2</sup> − 6<sup>2</sup> = ?"}, {"a": 2, "d": "n", "o": ["15", "53", "125", "75"], "q": "5<sup>3</sup> = ?"}], "9": [{"q": "If A = {1, 2, 3, 4} and B = {3, 4, 5}, then A ∩ B = ?", "o": ["{3, 4}", "{1, 2, 5}", "{1, 2, 3, 4, 5}", "{5}"], "a": 0, "d": "e"}, {"q": "If A = {1, 2, 3, 4} and B = {3, 4, 5}, then A ∪ B = ?", "o": ["{3, 4}", "{1, 2, 3, 4, 5}", "{1, 5}", "{2, 3}"], "a": 1, "d": "e"}, {"q": "If U = {1,2,…,10} and A = {2, 4, 6, 8, 10}, then A′ = ?", "o": ["{2, 4, 6}", "{1, 3, 5, 7, 9}", "{1, 2, 3}", "{5, 7, 9, 10}"], "a": 1, "d": "n"}, {"q": "A set having no element is called:", "o": ["Singleton set", "Finite set", "Empty set", "Power set"], "a": 2, "d": "e"}, {"q": "The power set of {a} has how many elements?", "o": ["1", "2", "3", "4"], "a": 1, "d": "n"}, {"q": "log<sub>10</sub> 100 = ?", "o": ["1", "10", "2", "100"], "a": 2, "d": "e"}, {"q": "log<sub>2</sub> 8 = ?", "o": ["2", "4", "3", "8"], "a": 2, "d": "e"}, {"q": "log<sub>10</sub> 5 + log<sub>10</sub> 2 = ?", "o": ["log<sub>10</sub> 7", "log<sub>10</sub> 25", "7", "1"], "a": 3, "d": "n"}, {"q": "log<sub>3</sub> (1/9) = ?", "o": ["−2", "2", "−1/2", "9"], "a": 0, "d": "n"}, {"q": "If log<sub>10</sub> x = 2, then x = ?", "o": ["20", "100", "10", "1000"], "a": 1, "d": "n"}, {"q": "(x + 3)(x − 3) = ?", "o": ["x<sup>2</sup> + 9", "x<sup>2</sup> − 6x − 9", "x<sup>2</sup> − 9", "x<sup>2</sup> + 6x − 9"], "a": 2, "d": "e"}, {"q": "(a + b)<sup>2</sup> = ?", "o": ["a<sup>2</sup> + b<sup>2</sup>", "a<sup>2</sup> + 2ab + b<sup>2</sup>", "a<sup>2</sup> − 2ab + b<sup>2</sup>", "2a<sup>2</sup> + 2b<sup>2</sup>"], "a": 1, "d": "n"}, {"q": "Factors of x<sup>2</sup> − 5x + 6 are:", "o": ["(x − 1)(x − 6)", "(x − 2)(x − 3)", "(x + 2)(x + 3)", "(x − 5)(x − 1)"], "a": 1, "d": "n"}, {"q": "a<sup>3</sup> − b<sup>3</sup> = ?", "o": ["(a − b)(a<sup>2</sup> + ab + b<sup>2</sup>)", "(a − b)(a<sup>2</sup> − ab + b<sup>2</sup>)", "(a + b)(a<sup>2</sup> − ab + b<sup>2</sup>)", "(a − b)<sup>3</sup>"], "a": 0, "d": "n"}, {"q": "(x<sup>2</sup>)<sup>3</sup> = ?", "o": ["x<sup>5</sup>", "x<sup>8</sup>", "x<sup>6</sup>", "x<sup>9</sup>"], "a": 2, "d": "e"}, {"q": "Solve: 3x − 7 = 11", "o": ["x = 4", "x = 6", "x = 5", "x = 7"], "a": 1, "d": "e"}, {"q": "Solve: 5x + 3 = 18", "o": ["x = 5", "x = 4", "x = 3", "x = 2"], "a": 2, "d": "n"}, {"q": "√144 + ∛27 = ?", "o": ["13", "15", "17", "12"], "a": 1, "d": "e"}, {"q": "Which of the following is an irrational number?", "o": ["√9", "0.5", "1/3", "√2"], "a": 3, "d": "n"}, {"q": "If x : y = 2 : 3 and x = 10, then y = ?", "o": ["12", "15", "20", "6"], "a": 1, "d": "n"}, {"q": "The midpoint of (2, 4) and (6, 8) is:", "o": ["(4, 6)", "(3, 5)", "(8, 12)", "(4, 4)"], "a": 0, "d": "e"}, {"q": "The conjugate of 3 + √5 is:", "o": ["3 − √5", "−3 + √5", "√5 − 3", "3 + √3"], "a": 0, "d": "n"}], "10": [{"q": "The roots of x<sup>2</sup> − 7x + 12 = 0 are:", "o": ["2 and 6", "3 and 4", "−3 and −4", "1 and 12"], "a": 1, "d": "e"}, {"q": "The discriminant of x<sup>2</sup> + 4x + 4 = 0 is:", "o": ["16", "8", "0", "−16"], "a": 2, "d": "e"}, {"q": "Sum of the roots of 2x<sup>2</sup> − 5x + 3 = 0 is:", "o": ["5/2", "−5/2", "3/2", "5"], "a": 0, "d": "e"}, {"q": "Product of the roots of x<sup>2</sup> − 6x + 8 = 0 is:", "o": ["6", "−6", "−8", "8"], "a": 3, "d": "n"}, {"q": "If b<sup>2</sup> − 4ac &lt; 0, the roots of ax<sup>2</sup> + bx + c = 0 are:", "o": ["Real and equal", "Real and unequal", "Complex (non-real)", "Always zero"], "a": 2, "d": "n"}, {"q": "Solve: x<sup>2</sup> = 49", "o": ["x = 7 only", "x = ±7", "x = ±49", "x = 24.5"], "a": 1, "d": "e"}, {"q": "One root of x<sup>2</sup> + kx + 6 = 0 is 2. Then k = ?", "o": ["5", "−5", "4", "−4"], "a": 1, "d": "n"}, {"q": "For equal roots of x<sup>2</sup> − 6x + k = 0, k = ?", "o": ["6", "36", "9", "3"], "a": 2, "d": "n"}, {"q": "If a : b = 4 : 7 and a + b = 33, then b = ?", "o": ["12", "21", "18", "14"], "a": 1, "d": "e"}, {"q": "The third proportional to 4 and 8 is:", "o": ["12", "16", "32", "6"], "a": 1, "d": "e"}, {"q": "The mean proportional between 4 and 9 is:", "o": ["6.5", "6", "13", "36"], "a": 1, "d": "n"}, {"q": "If y ∝ x and y = 12 when x = 3, the constant of variation k = ?", "o": ["36", "4", "9", "15"], "a": 1, "d": "n"}, {"q": "If x ∝ 1/y, and x = 2 when y = 5, then x when y = 10 is:", "o": ["4", "1", "10", "25"], "a": 1, "d": "n"}, {"q": "1 / (x(x + 1)) in partial fractions is:", "o": ["1/x + 1/(x+1)", "1/x − 1/(x+1)", "x − (x+1)", "1/(2x+1)"], "a": 1, "d": "n"}, {"q": "The angle in a semicircle is:", "o": ["An acute angle", "An obtuse angle", "A right angle", "A straight angle"], "a": 2, "d": "e"}, {"q": "The angle at the centre of a circle is ___ the angle at the circumference on the same chord:", "o": ["Equal to", "Half of", "Double of", "One fourth of"], "a": 2, "d": "n"}, {"q": "A tangent to a circle is perpendicular to:", "o": ["The chord", "The radius at the point of contact", "The diameter only", "The secant"], "a": 1, "d": "e"}, {"q": "Two circles touch externally. The distance between their centres equals:", "o": ["Difference of radii", "Sum of radii", "Product of radii", "Twice the larger radius"], "a": 1, "d": "n"}, {"q": "A chord is 6 cm from the centre of a circle of radius 10 cm. The chord length is:", "o": ["8 cm", "12 cm", "16 cm", "20 cm"], "a": 2, "d": "n"}, {"q": "Equal chords of a circle are ___ from the centre:", "o": ["Equidistant", "Parallel", "Perpendicular", "Unequal"], "a": 0, "d": "e"}, {"q": "(√5 + √3)(√5 − √3) = ?", "o": ["8", "2", "√8", "15"], "a": 1, "d": "n"}, {"q": "In standard form, a quadratic equation is written as:", "o": ["ax + b = 0", "ax<sup>3</sup> + bx + c = 0", "ax<sup>2</sup> + bx + c = 0, a ≠ 0", "x<sup>2</sup> = c only"], "a": 2, "d": "e"}], "11": [{"q": "i<sup>17</sup> = ?  (i = √−1)", "o": ["−1", "1", "i", "−i"], "a": 2, "d": "n"}, {"q": "(3 + 2i)(3 − 2i) = ?", "o": ["5", "13", "9 − 4i", "6"], "a": 1, "d": "n"}, {"q": "The modulus |3 − 4i| = ?", "o": ["7", "1", "5", "25"], "a": 2, "d": "e"}, {"q": "√(−16) = ?", "o": ["−4", "4i", "−4i", "16i"], "a": 1, "d": "e"}, {"q": "If z = 2 + 3i, then z + z̄ = ?", "o": ["6i", "4", "5", "−4"], "a": 1, "d": "e"}, {"q": "For A = [[2, 3], [1, 4]], |A| = ?", "o": ["11", "5", "8", "−5"], "a": 1, "d": "n"}, {"q": "The transpose of [[1, 2], [3, 4]] is:", "o": ["[[1, 3], [2, 4]]", "[[4, 3], [2, 1]]", "[[1, 2], [3, 4]]", "[[2, 1], [4, 3]]"], "a": 0, "d": "n"}, {"q": "A is a 2×3 matrix and B is a 3×2 matrix. The order of AB is:", "o": ["3×3", "2×2", "2×3", "3×2"], "a": 1, "d": "n"}, {"q": "A matrix A is singular if:", "o": ["|A| = 1", "|A| = 0", "A = I", "A is square"], "a": 1, "d": "n"}, {"q": "sin<sup>2</sup>θ + cos<sup>2</sup>θ = ?", "o": ["0", "2", "1", "tan<sup>2</sup>θ"], "a": 2, "d": "e"}, {"q": "sin 30° = ?", "o": ["√3/2", "1/2", "1", "0"], "a": 1, "d": "e"}, {"q": "tan 45° = ?", "o": ["0", "1/√3", "√3", "1"], "a": 3, "d": "e"}, {"q": "cos 60° + sin 30° = ?", "o": ["1", "√3", "1/2", "3/2"], "a": 0, "d": "n"}, {"q": "sin(90° − θ) = ?", "o": ["sin θ", "cos θ", "tan θ", "−sin θ"], "a": 1, "d": "n"}, {"q": "sin 2θ = ?", "o": ["2 sin θ", "sin<sup>2</sup>θ", "2 sin θ cos θ", "cos 2θ"], "a": 2, "d": "n"}, {"q": "cos(−θ) = ?", "o": ["−cos θ", "cos θ", "−sin θ", "sin θ"], "a": 1, "d": "n"}, {"q": "180° in radians equals:", "o": ["π/2", "2π", "π", "π/4"], "a": 2, "d": "e"}, {"q": "The period of sin x is:", "o": ["π", "2π", "π/2", "4π"], "a": 1, "d": "e"}, {"q": "The 10th term of the A.P. 3, 7, 11, … is:", "o": ["35", "43", "39", "47"], "a": 2, "d": "n"}, {"q": "The common ratio of the G.P. 2, 6, 18, … is:", "o": ["2", "4", "3", "12"], "a": 2, "d": "e"}, {"q": "1 + 2 + 3 + … + n = ?", "o": ["n<sup>2</sup>", "n(n + 1)/2", "n(n − 1)/2", "2n"], "a": 1, "d": "n"}, {"q": "5! = ?", "o": ["25", "60", "120", "20"], "a": 2, "d": "e"}], "12": [{"q": "lim<sub>x→2</sub> (x<sup>2</sup> − 4)/(x − 2) = ?", "o": ["0", "2", "∞", "4"], "a": 3, "d": "n"}, {"q": "lim<sub>x→0</sub> (sin x)/x = ?", "o": ["0", "1", "∞", "Does not exist"], "a": 1, "d": "e"}, {"q": "lim<sub>x→∞</sub> (1/x) = ?", "o": ["1", "∞", "0", "−1"], "a": 2, "d": "e"}, {"q": "d/dx (x<sup>5</sup>) = ?", "o": ["5x<sup>4</sup>", "x<sup>4</sup>", "5x<sup>5</sup>", "20x<sup>3</sup>"], "a": 0, "d": "e"}, {"q": "d/dx (3x<sup>2</sup> + 2x) = ?", "o": ["3x + 2", "6x + 2", "6x", "x<sup>3</sup> + x<sup>2</sup>"], "a": 1, "d": "n"}, {"q": "d/dx (e<sup>x</sup>) = ?", "o": ["x e<sup>x−1</sup>", "e<sup>x</sup>", "1/x", "e"], "a": 1, "d": "e"}, {"q": "d/dx (ln x) = ?", "o": ["x", "e<sup>x</sup>", "1/x", "ln x / x"], "a": 2, "d": "e"}, {"q": "d/dx (sin x) = ?", "o": ["−cos x", "cos x", "−sin x", "tan x"], "a": 1, "d": "e"}, {"q": "d/dx (cos x) = ?", "o": ["sin x", "cos x", "−sin x", "−cos x"], "a": 2, "d": "n"}, {"q": "d/dx (tan x) = ?", "o": ["sec<sup>2</sup> x", "cot x", "−sec<sup>2</sup> x", "sec x tan x"], "a": 0, "d": "n"}, {"q": "The derivative of a constant is:", "o": ["1", "The constant itself", "0", "Undefined"], "a": 2, "d": "e"}, {"q": "d/dx (√x) = ?", "o": ["1/(2√x)", "2√x", "√x/2", "1/√x"], "a": 0, "d": "n"}, {"q": "d/dx [(2x + 1)<sup>3</sup>] = ?", "o": ["3(2x + 1)<sup>2</sup>", "6(2x + 1)<sup>2</sup>", "2(2x + 1)<sup>3</sup>", "(2x + 1)<sup>2</sup>"], "a": 1, "d": "n"}, {"q": "The second derivative of x<sup>3</sup> is:", "o": ["3x<sup>2</sup>", "6x", "6", "x"], "a": 1, "d": "n"}, {"q": "The slope of the curve y = x<sup>2</sup> at x = 2 is:", "o": ["2", "8", "4", "16"], "a": 2, "d": "n"}, {"q": "∫ 2x dx = ?", "o": ["2x<sup>2</sup> + C", "x<sup>2</sup> + C", "x + C", "2 + C"], "a": 1, "d": "e"}, {"q": "∫ x<sup>3</sup> dx = ?", "o": ["3x<sup>2</sup> + C", "x<sup>4</sup>/4 + C", "x<sup>4</sup> + C", "4x<sup>4</sup> + C"], "a": 1, "d": "n"}, {"q": "∫ e<sup>x</sup> dx = ?", "o": ["e<sup>x</sup> + C", "x e<sup>x</sup> + C", "ln x + C", "e<sup>x+1</sup> + C"], "a": 0, "d": "e"}, {"q": "∫ (1/x) dx = ?", "o": ["−1/x<sup>2</sup> + C", "x ln x + C", "ln|x| + C", "1 + C"], "a": 2, "d": "n"}, {"q": "∫ cos x dx = ?", "o": ["−sin x + C", "sin x + C", "−cos x + C", "tan x + C"], "a": 1, "d": "e"}, {"q": "∫<sub>0</sub><sup>1</sup> x dx = ?", "o": ["1", "1/2", "0", "2"], "a": 1, "d": "n"}, {"q": "∫<sub>0</sub><sup>2</sup> 3 dx = ?", "o": ["3", "2", "6", "9"], "a": 2, "d": "n"}]};
+var GK = {"1-5": [{"a": 2, "d": "e", "o": ["Karachi", "Lahore", "Islamabad", "Quetta"], "q": "What is the capital of Pakistan?"}, {"a": 1, "d": "e", "o": ["Punjabi", "Urdu", "Sindhi", "English"], "q": "The national language of Pakistan is:"}, {"a": 1, "d": "e", "o": ["Lion", "Markhor", "Deer", "Horse"], "q": "The national animal of Pakistan is:"}, {"a": 2, "d": "e", "o": ["Allama Iqbal", "Liaquat Ali Khan", "Quaid-e-Azam Muhammad Ali Jinnah", "Ayub Khan"], "q": "The founder of Pakistan is:"}, {"a": 1, "d": "e", "o": ["14 August", "23 March", "25 December", "6 September"], "q": "Pakistan Day is celebrated on:"}, {"a": 1, "d": "e", "o": ["23 March", "14 August", "25 December", "1 January"], "q": "The Independence Day of Pakistan is:"}, {"a": 2, "d": "e", "o": ["Mars", "Earth", "Jupiter", "Saturn"], "q": "Which is the largest planet?"}, {"a": 1, "d": "e", "o": ["CO<sub>2</sub>", "H<sub>2</sub>O", "O<sub>2</sub>", "NaCl"], "q": "The chemical formula of water is:"}, {"a": 1, "d": "e", "o": ["Rose", "Jasmine", "Tulip", "Sunflower"], "q": "The national flower of Pakistan is:"}, {"a": 2, "d": "e", "o": ["West", "North", "East", "South"], "q": "The Sun rises in the:"}, {"a": 1, "d": "n", "o": ["Peacock", "Chakor", "Eagle", "Sparrow"], "q": "The national bird of Pakistan is:"}, {"a": 1, "d": "n", "o": ["Cricket", "Hockey", "Football", "Squash"], "q": "The national game of Pakistan is:"}, {"a": 2, "d": "n", "o": ["Karachi", "Islamabad", "Lahore", "Multan"], "q": "Minar-e-Pakistan is located in:"}, {"a": 2, "d": "n", "o": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"], "q": "The largest ocean in the world is:"}, {"a": 1, "d": "n", "o": ["Ayub Khan", "Iskander Mirza", "Liaquat Ali Khan", "Zia-ul-Haq"], "q": "The first President of Pakistan was:"}, {"a": 2, "d": "n", "o": ["Won", "Yuan", "Yen", "Ringgit"], "q": "The currency of Japan is:"}, {"a": 1, "d": "n", "o": ["Madinah", "Makkah", "Taif", "Jerusalem"], "q": "The Holy Prophet Muhammad (ﷺ) was born in:"}, {"a": 1, "d": "n", "o": ["Ramadan", "Muharram", "Safar", "Rajab"], "q": "The first month of the Islamic calendar is:"}], "6-8": [{"a": 1, "d": "e", "o": ["Shanghai", "Beijing", "Tokyo", "Seoul"], "q": "What is the capital of China?"}, {"a": 2, "d": "e", "o": ["River Indus", "River Amazon", "River Nile", "River Yangtze"], "q": "The longest river in the world is:"}, {"a": 1, "d": "e", "o": ["Thar", "Sahara", "Gobi", "Kalahari"], "q": "The largest desert in the world is:"}, {"a": 1, "d": "e", "o": ["Isaac Newton", "Thomas Edison", "Albert Einstein", "Graham Bell"], "q": "The electric bulb was invented by:"}, {"a": 1, "d": "e", "o": ["Ayub Khan", "Liaquat Ali Khan", "Zulfikar Ali Bhutto", "Muhammad Ali Jinnah"], "q": "The first Prime Minister of Pakistan was:"}, {"a": 2, "d": "e", "o": ["Mirza Ghalib", "Faiz Ahmed Faiz", "Allama Iqbal", "Mir Taqi Mir"], "q": "The national poet of Pakistan is:"}, {"a": 1, "d": "e", "o": ["90°C", "100°C", "120°C", "50°C"], "q": "Water boils at:"}, {"a": 2, "d": "e", "o": ["Jeddah", "Makkah", "Riyadh", "Dubai"], "q": "The capital of Saudi Arabia is:"}, {"a": 1, "d": "e", "o": ["Mars", "Earth", "Venus", "Jupiter"], "q": "We live on the planet:"}, {"a": 1, "d": "e", "o": ["Surah Al-Baqarah", "Surah Al-Fatiha", "Surah Yaseen", "Surah Al-Ikhlas"], "q": "The first Surah of the Holy Quran is:"}, {"a": 2, "d": "n", "o": ["1948", "1950", "1947", "1956"], "q": "Pakistan became a member of the UNO in:"}, {"a": 2, "d": "n", "o": ["1947", "1973", "1956", "1962"], "q": "The first constitution of Pakistan was enforced in:"}, {"a": 2, "d": "n", "o": ["Punjab", "Sindh", "Balochistan", "Khyber Pakhtunkhwa"], "q": "The largest province of Pakistan by area is:"}, {"a": 1, "d": "n", "o": ["First", "Second", "Third", "Fourth"], "q": "K2 is the ___ highest mountain in the world:"}, {"a": 2, "d": "n", "o": ["Dollar", "Euro", "Pound", "Franc"], "q": "The currency of the United Kingdom is:"}, {"a": 1, "d": "n", "o": ["Allama Iqbal", "Hafeez Jalandhari", "Faiz Ahmed Faiz", "Josh Malihabadi"], "q": "The national anthem of Pakistan was written by:"}, {"a": 1, "d": "n", "o": ["1930", "1940", "1947", "1906"], "q": "The Pakistan Resolution was passed in:"}, {"a": 1, "d": "n", "o": ["Japan", "China", "Korea", "India"], "q": "The Great Wall is located in:"}], "9-12": [{"a": 2, "d": "e", "o": ["Sydney", "Melbourne", "Canberra", "Perth"], "q": "What is the capital of Australia?"}, {"a": 1, "d": "e", "o": ["Geneva", "New York", "London", "Paris"], "q": "The headquarters of the UNO is in:"}, {"a": 1, "d": "e", "o": ["Fatima Jinnah", "Benazir Bhutto", "Hina Rabbani Khar", "Maryam Nawaz"], "q": "The first female Prime Minister of Pakistan was:"}, {"a": 2, "d": "e", "o": ["Ag", "Fe", "Au", "Gd"], "q": "The chemical symbol of gold is:"}, {"a": 1, "d": "e", "o": ["Africa", "Asia", "Europe", "Australia"], "q": "The largest continent in the world is:"}, {"a": 1, "d": "e", "o": ["Dr A. Q. Khan", "Dr Abdus Salam", "Malala Yousafzai", "Dr Samar Mubarakmand"], "q": "Pakistan's first Nobel Prize winner was:"}, {"a": 1, "d": "e", "o": ["Lahore", "Karachi", "Islamabad", "Hyderabad"], "q": "Mazar-e-Quaid (Quaid-e-Azam's mausoleum) is in:"}, {"a": 2, "d": "e", "o": ["2012", "2013", "2014", "2016"], "q": "Malala Yousafzai won the Nobel Peace Prize in:"}, {"a": 2, "d": "e", "o": ["India", "Iran", "Afghanistan", "China"], "q": "The Durand Line is the border between Pakistan and:"}, {"a": 1, "d": "e", "o": ["150,000 km/s", "300,000 km/s", "30,000 km/s", "3,000 km/s"], "q": "The speed of light is approximately:"}, {"a": 1, "d": "n", "o": ["1947", "1949", "1951", "1956"], "q": "The Objective Resolution was passed in:"}, {"a": 2, "d": "n", "o": ["River Jhelum", "River Chenab", "River Indus", "River Ravi"], "q": "The longest river of Pakistan is:"}, {"a": 1, "d": "n", "o": ["Chaudhry Rehmat Ali", "Amiruddin Kidwai", "Syed Ameer Ali", "Liaquat Ali Khan"], "q": "The national flag of Pakistan was designed by:"}, {"a": 1, "d": "n", "o": ["1905", "1906", "1909", "1916"], "q": "The Simla Deputation met Lord Minto in:"}, {"a": 1, "d": "n", "o": ["Mangla Dam", "Tarbela Dam", "Warsak Dam", "Hub Dam"], "q": "The largest dam of Pakistan is:"}, {"a": 2, "d": "n", "o": ["Yen", "Won", "Yuan", "Dollar"], "q": "The currency of China is:"}, {"a": 1, "d": "n", "o": ["1947", "1951", "1961", "1972"], "q": "The first census in Pakistan was held in:"}, {"a": 2, "d": "n", "o": ["Babur", "Akbar", "Aurangzeb", "Shah Jahan"], "q": "The Badshahi Mosque in Lahore was built by:"}]};
+var GA = {"1-5": [{"a": 1, "d": "e", "o": ["9", "10", "12", "14"], "q": "Complete the series: 2, 4, 6, 8, ___"}, {"a": 1, "d": "e", "o": ["8", "9", "10", "11"], "q": "Complete the series: 1, 3, 5, 7, ___"}, {"a": 1, "d": "e", "o": ["F", "G", "H", "D"], "q": "Complete the series: A, C, E, ___"}, {"a": 2, "d": "e", "o": ["Apple", "Banana", "Car", "Mango"], "q": "Odd one out: Apple, Banana, Car, Mango"}, {"a": 2, "d": "e", "o": ["16", "18", "20", "25"], "q": "Complete the series: 5, 10, 15, ___"}, {"a": 1, "d": "e", "o": ["3", "4", "5", "6"], "q": "A square has ___ sides:"}, {"a": 3, "d": "e", "o": ["Cat", "Dog", "Cow", "Fish"], "q": "Odd one out: Cat, Dog, Cow, Fish"}, {"a": 2, "d": "e", "o": ["Sunday", "Wednesday", "Tuesday", "Friday"], "q": "The day after Monday is:"}, {"a": 1, "d": "e", "o": ["6", "7", "9", "5"], "q": "Complete the series: 10, 9, 8, ___"}, {"a": 1, "d": "e", "o": ["2", "3", "4", "5"], "q": "A triangle has ___ corners:"}, {"a": 2, "d": "n", "o": ["13", "14", "15", "18"], "q": "Complete the series: 3, 6, 9, 12, ___"}, {"a": 1, "d": "n", "o": ["V", "W", "U", "A"], "q": "Complete the series: Z, Y, X, ___"}, {"a": 3, "d": "n", "o": ["13", "14", "15", "16"], "q": "Complete the series: 1, 2, 4, 7, 11, ___"}, {"a": 1, "d": "n", "o": ["Shoes", "Toes", "Leg", "Heel"], "q": "Hand is to Fingers as Foot is to:"}, {"a": 3, "d": "n", "o": ["2", "3", "5", "8"], "q": "Odd one out: 2, 3, 5, 8"}, {"a": 1, "d": "n", "o": ["East", "West", "North", "South"], "q": "The Sun sets in the:"}, {"a": 1, "d": "n", "o": ["24", "28", "30", "35"], "q": "Complete the series: 7, 14, 21, ___"}, {"a": 2, "d": "n", "o": ["Cotton", "Iron", "Both are equal", "Cannot say"], "q": "Which is heavier: 1 kg of cotton or 1 kg of iron?"}], "6-8": [{"a": 2, "d": "e", "o": ["20", "24", "32", "64"], "q": "Complete the series: 2, 4, 8, 16, ___"}, {"a": 1, "d": "e", "o": ["P", "U", "Y", "X"], "q": "Complete the series: A, E, I, O, ___"}, {"a": 3, "d": "e", "o": ["121", "144", "169", "150"], "q": "Odd one out: 121, 144, 169, 150"}, {"a": 3, "d": "e", "o": ["20", "21", "22", "23"], "q": "Complete the series: 11, 13, 17, 19, ___"}, {"a": 1, "d": "e", "o": ["Book", "School", "Student", "Class"], "q": "Doctor is to Hospital as Teacher is to:"}, {"a": 2, "d": "e", "o": ["60", "75", "70", "85"], "q": "Complete the series: 100, 90, 80, ___"}, {"a": 3, "d": "e", "o": ["L", "M", "O", "P"], "q": "Complete the series: B, D, G, K, ___"}, {"a": 1, "d": "e", "o": ["28", "29", "30", "31"], "q": "February has ___ days in a leap year:"}, {"a": 2, "d": "e", "o": ["6", "7", "8", "10"], "q": "Complete the series: 1, 1, 2, 3, 5, ___"}, {"a": 1, "d": "e", "o": ["West", "East", "South", "North"], "q": "If you face North and turn right, you face:"}, {"a": 2, "d": "n", "o": ["30", "32", "36", "49"], "q": "Complete the series: 1, 4, 9, 16, 25, ___"}, {"a": 1, "d": "n", "o": ["21", "24", "27", "30"], "q": "If A = 1, B = 2, C = 3, then C + A + T (T = 20) = ?"}, {"a": 1, "d": "n", "o": ["12", "13", "14", "15"], "q": "Complete the series: 2, 3, 5, 7, 11, ___"}, {"a": 1, "d": "n", "o": ["Colour", "Artist", "Frame", "Museum"], "q": "Book is to Author as Painting is to:"}, {"a": 2, "d": "n", "o": ["Mercury", "Venus", "Moon", "Mars"], "q": "Odd one out: Mercury, Venus, Moon, Mars"}, {"a": 1, "d": "n", "o": ["Cousin", "Uncle", "Nephew", "Brother"], "q": "Your mother's brother is your:"}, {"a": 1, "d": "n", "o": ["2", "1", "0", "6"], "q": "Complete the series: 81, 27, 9, 3, ___"}, {"a": 1, "d": "n", "o": ["Saturday", "Sunday", "Monday", "Thursday"], "q": "If yesterday was Friday, tomorrow will be:"}], "9-12": [{"a": 2, "d": "e", "o": ["36", "40", "42", "56"], "q": "Complete the series: 2, 6, 12, 20, 30, ___"}, {"a": 2, "d": "e", "o": ["49", "50", "65", "66"], "q": "Complete the series: 3, 5, 9, 17, 33, ___"}, {"a": 2, "d": "e", "o": ["8", "27", "100", "125"], "q": "Odd one out: 8, 27, 100, 125"}, {"a": 0, "d": "e", "o": ["D4", "E4", "D5", "C4"], "q": "Complete the series: A1, B2, C3, ___"}, {"a": 2, "d": "e", "o": ["West", "South", "North", "East"], "q": "Facing East, you turn left. You now face:"}, {"a": 1, "d": "e", "o": ["Sharp", "Cut", "Steel", "Spoon"], "q": "Pen is to Write as Knife is to:"}, {"a": 2, "d": "e", "o": ["11", "12", "13", "21"], "q": "Complete the series: 1, 1, 2, 3, 5, 8, ___"}, {"a": 3, "d": "e", "o": ["Gold", "Silver", "Iron", "Wood"], "q": "Odd one out: Gold, Silver, Iron, Wood"}, {"a": 3, "d": "e", "o": ["250", "375", "500", "625"], "q": "Complete the series: 5, 25, 125, ___"}, {"a": 1, "d": "e", "o": ["10", "12", "14", "18"], "q": "Which number is divisible by both 3 and 4?"}, {"a": 2, "d": "n", "o": ["128", "130", "131", "135"], "q": "Complete the series: 7, 11, 19, 35, 67, ___"}, {"a": 0, "d": "n", "o": ["24", "26", "21", "30"], "q": "If D = 4, O = 15, G = 7, then DOG = ? (add the values)"}, {"a": 2, "d": "n", "o": ["200", "210", "225", "256"], "q": "Complete the series: 121, 144, 169, 196, ___"}, {"a": 1, "d": "n", "o": ["E", "D", "C", "F"], "q": "Complete the series: Z, X, U, Q, J, ___"}, {"a": 1, "d": "n", "o": ["North-West", "North-East", "South-East", "South-West"], "q": "A man walks 5 km East, then turns left and walks 3 km. From his starting point, he is towards the:"}, {"a": 2, "d": "n", "o": ["Wind", "Rain", "Pressure", "Humidity"], "q": "Thermometer is to Temperature as Barometer is to:"}, {"a": 3, "d": "n", "o": ["169", "196", "225", "250"], "q": "Odd one out: 169, 196, 225, 250"}, {"a": 2, "d": "n", "o": ["12", "18", "24", "30"], "q": "Ali is twice as old as Bilal. The sum of their ages is 36. Ali's age is:"}]};
+
+var ROUND_LEN = 10;
+var RING_C = 188.5;   /* 2 * PI * r(30) */
+var AD_SECONDS = 40;
+
+var SUBJECT_NAMES = { maths: "Maths", gk: "General Knowledge", ga: "General Ability" };
+
+function bandFor(cls) {
+  var c = parseInt(cls, 10);
+  if (c <= 5) return "1-5";
+  if (c <= 8) return "6-8";
+  return "9-12";
+}
+function portionBank(cls, subject) {
+  if (subject === "maths") return QUESTIONS[String(cls)];
+  var band = bandFor(cls);
+  return subject === "gk" ? GK[band] : GA[band];
+}
+function diffLabel(diff) { return diff === "easy" ? "Easy" : "Normal"; }
+
+/* ---------- persistence (best score per class+subject+difficulty) ---------- */
+function bestKey(cls, subject, diff) { return "mgq_best_" + cls + "_" + subject + "_" + diff; }
+function getBest(cls, subject, diff) {
+  try {
+    var v = localStorage.getItem(bestKey(cls, subject, diff));
+    return v === null ? null : parseInt(v, 10);
+  } catch (e) { return null; }
+}
+function setBest(cls, subject, diff, val) {
+  try { localStorage.setItem(bestKey(cls, subject, diff), String(val)); } catch (e) {}
+}
+
+/* ---------- sound (WebAudio, generated in code) ---------- */
+var audioCtx = null;
+function ensureAudio() {
+  if (!audioCtx) {
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (AC) audioCtx = new AC();
+    } catch (e) { audioCtx = null; }
+  }
+  if (audioCtx && audioCtx.state === "suspended") { audioCtx.resume(); }
+}
+function tone(freq, startIn, dur, type, vol) {
+  if (!audioCtx) return;
+  var t0 = audioCtx.currentTime + startIn;
+  var osc = audioCtx.createOscillator();
+  var gain = audioCtx.createGain();
+  osc.type = type || "sine";
+  osc.frequency.setValueAtTime(freq, t0);
+  gain.gain.setValueAtTime(0.0001, t0);
+  gain.gain.exponentialRampToValueAtTime(vol || 0.18, t0 + 0.015);
+  gain.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+  osc.connect(gain); gain.connect(audioCtx.destination);
+  osc.start(t0); osc.stop(t0 + dur + 0.05);
+}
+function sndCorrect() { tone(659.25, 0, 0.14, "sine", 0.2); tone(987.77, 0.1, 0.22, "sine", 0.2); }
+function sndWrong()   { tone(160, 0, 0.28, "sawtooth", 0.12); tone(110, 0.05, 0.3, "sawtooth", 0.1); }
+function sndTick()    { tone(1150, 0, 0.05, "square", 0.06); }
+function sndFanfare() {
+  tone(523.25, 0, 0.16, "triangle", 0.22);
+  tone(659.25, 0.14, 0.16, "triangle", 0.22);
+  tone(783.99, 0.28, 0.16, "triangle", 0.22);
+  tone(1046.5, 0.42, 0.34, "triangle", 0.24);
+}
+
+/* ---------- helpers ---------- */
+function $(id) { return document.getElementById(id); }
+function shuffle(arr) {
+  var a = arr.slice();
+  for (var i = a.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+/* ---------- Android bridge: banner ---------- */
+function setNativeBanner(visible) {
+  try {
+    if (window.Android && typeof Android.setBannerVisible === "function") {
+      Android.setBannerVisible(!!visible);
+    }
+  } catch (e) {}
+}
+/* Called by the Android wrapper when a real native banner takes over:
+   hide the in-page placeholder strip. */
+window.onNativeBannerReady = function () {
+  var b = $("banner-ad");
+  if (b) b.style.display = "none";
+};
+
+var SCREENS = ["home", "class", "quiz", "ooc", "ad", "summary"];
+function showScreen(name) {
+  SCREENS.forEach(function (s) {
+    $("screen-" + s).classList.toggle("active", s === name);
+  });
+  setNativeBanner(name === "home");
+  window.scrollTo(0, 0);
+}
+
+/* ---------- class screen ---------- */
+var currentClass = null;
+function openClass(cls) {
+  currentClass = cls;
+  $("class-title").textContent = "Class " + cls;
+  ["maths", "gk", "ga"].forEach(function (s) {
+    var be = getBest(cls, s, "easy");
+    var bn = getBest(cls, s, "normal");
+    $("best-" + s + "-easy").textContent = be === null ? "—" : String(be);
+    $("best-" + s + "-normal").textContent = bn === null ? "—" : String(bn);
+  });
+  showScreen("class");
+}
+
+/* ---------- game state ---------- */
+var G = null;
+var timerId = null;
+var advanceId = null;
+var adTimerId = null;
+
+function stopTimers() {
+  if (timerId) { clearInterval(timerId); timerId = null; }
+  if (advanceId) { clearTimeout(advanceId); advanceId = null; }
+  if (adTimerId) { clearInterval(adTimerId); adTimerId = null; }
+}
+
+function startRound(cls, subject, diff) {
+  ensureAudio();
+  stopTimers();
+  var bank = portionBank(cls, subject);
+  var poolIdx = [];
+  bank.forEach(function (q, i) {
+    if (diff === "normal" || q.d === "e") poolIdx.push(i);
+  });
+  var order = shuffle(poolIdx).slice(0, ROUND_LEN);
+  G = {
+    cls: cls,
+    subject: subject,
+    diff: diff,
+    bank: bank,
+    order: order,               /* indices into bank */
+    idx: 0,                     /* current question position 0..9 */
+    score: 0,
+    correct: 0,
+    streak: 0,
+    bestStreak: 0,
+    lives: 5,
+    answered: false,
+    optOrder: null,             /* shuffled display order of option indices */
+    correctPos: -1,             /* display position of the correct option */
+    timePerQ: diff === "easy" ? 30 : 20
+  };
+  $("context-pill").textContent = "Class " + cls + " • " + SUBJECT_NAMES[subject] + " • " + diffLabel(diff);
+  updateHud();
+  showScreen("quiz");
+  nextQuestion();
+}
+
+function updateHud() {
+  $("score-pill").textContent = "⭐ " + G.score;
+  var h = "";
+  for (var i = 0; i < 5; i++) {
+    h += '<span class="' + (i < G.lives ? "" : "lost") + '">❤️</span>';
+  }
+  $("hearts").innerHTML = h;
+  $("correct-count").textContent = "✔ " + G.correct + " correct";
+  var sl = $("streak-line");
+  if (G.streak >= 2) {
+    sl.textContent = "🔥 Streak ×" + G.streak + " — bonus points!";
+    sl.classList.add("show");
+  } else {
+    sl.classList.remove("show");
+  }
+}
+
+function nextQuestion() {
+  if (G.idx >= ROUND_LEN) { endRound(); return; }
+  G.answered = false;
+  var q = G.bank[G.order[G.idx]];
+  G.optOrder = shuffle([0, 1, 2, 3]);
+  G.correctPos = G.optOrder.indexOf(q.a);
+
+  $("q-of").textContent = "Question " + (G.idx + 1) + " of " + ROUND_LEN;
+  $("progress-fill").style.width = (G.idx / ROUND_LEN * 100) + "%";
+  $("question-text").innerHTML = q.q;
+  $("feedback").textContent = "";
+  $("feedback").className = "feedback";
+
+  var box = $("options");
+  box.innerHTML = "";
+  var letters = ["A", "B", "C", "D"];
+  G.optOrder.forEach(function (origIdx, pos) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "opt-btn";
+    btn.innerHTML = '<span class="letter">' + letters[pos] + '</span><span class="opt-text">' + q.o[origIdx] + "</span>";
+    btn.addEventListener("click", function () { answer(pos); });
+    box.appendChild(btn);
+  });
+
+  updateHud();
+  startTimer();
+}
+
+function setRing(frac, secsLeft) {
+  var ring = $("ring-prog");
+  ring.style.strokeDashoffset = String(RING_C * (1 - frac));
+  var col = frac <= 0.25 ? "#C62828" : (frac <= 0.5 ? "#EF6C00" : "#1565C0");
+  ring.style.stroke = col;
+  var num = $("ring-num");
+  num.textContent = String(secsLeft);
+  num.style.color = col === "#1565C0" ? "" : col;
+}
+
+function startTimer() {
+  if (timerId) clearInterval(timerId);
+  var totalMs = G.timePerQ * 1000;
+  var remainMs = totalMs;
+  var lastWhole = G.timePerQ;
+  setRing(1, G.timePerQ);
+  timerId = setInterval(function () {
+    remainMs -= 100;
+    if (remainMs < 0) remainMs = 0;
+    var secsLeft = Math.ceil(remainMs / 1000);
+    setRing(remainMs / totalMs, secsLeft);
+    if (secsLeft !== lastWhole) {
+      lastWhole = secsLeft;
+      if (secsLeft <= 5 && secsLeft > 0 && !G.answered) sndTick();
+    }
+    if (remainMs <= 0) {
+      clearInterval(timerId); timerId = null;
+      timeUp();
+    }
+  }, 100);
+}
+
+function lockOptions(pickedPos) {
+  var btns = $("options").children;
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].disabled = true;
+    if (i === G.correctPos) btns[i].classList.add("correct");
+    else if (i === pickedPos) btns[i].classList.add("wrong");
+    else btns[i].classList.add("dim");
+  }
+}
+
+function scheduleAdvance() {
+  $("progress-fill").style.width = ((G.idx + 1) / ROUND_LEN * 100) + "%";
+  advanceId = setTimeout(function () {
+    advanceId = null;
+    G.idx++;
+    if (G.idx >= ROUND_LEN) { endRound(); return; }
+    if (G.lives <= 0) { showOutOfChances(); return; }
+    nextQuestion();
+  }, 1500);
+}
+
+function answer(pos) {
+  if (!G || G.answered) return;
+  G.answered = true;
+  if (timerId) { clearInterval(timerId); timerId = null; }
+  lockOptions(pos);
+  var fb = $("feedback");
+  if (pos === G.correctPos) {
+    G.streak++;
+    if (G.streak > G.bestStreak) G.bestStreak = G.streak;
+    var pts = 10 + (G.streak >= 2 ? (G.streak - 1) * 2 : 0);
+    G.score += pts;
+    G.correct++;
+    fb.textContent = "✅ Correct! +" + pts + " points";
+    fb.className = "feedback good";
+    sndCorrect();
+  } else {
+    G.streak = 0;
+    G.lives--;
+    fb.textContent = "❌ Wrong! The correct answer is highlighted.";
+    fb.className = "feedback bad";
+    sndWrong();
+  }
+  updateHud();
+  scheduleAdvance();
+}
+
+function timeUp() {
+  if (!G || G.answered) return;
+  G.answered = true;
+  lockOptions(-1);
+  G.streak = 0;
+  G.lives--;
+  var fb = $("feedback");
+  fb.textContent = "⏰ Time up! The correct answer is highlighted.";
+  fb.className = "feedback bad";
+  sndWrong();
+  updateHud();
+  scheduleAdvance();
+}
+
+/* ---------- out of chances + rewarded ad ---------- */
+function showOutOfChances() {
+  stopTimers();
+  $("ooc-progress").textContent =
+    "You reached question " + (G.idx + 1) + " of " + ROUND_LEN +
+    " — " + G.correct + " correct, score " + G.score + ".";
+  showScreen("ooc");
+}
+
+var waitingNativeAd = false;
+function watchAd() {
+  ensureAudio();
+  if (window.Android && typeof Android.showRewardedAd === "function") {
+    waitingNativeAd = true;
+    try {
+      Android.showRewardedAd();
+    } catch (e) {
+      waitingNativeAd = false;
+      runPlaceholderAd();
+    }
+  } else {
+    runPlaceholderAd();
+  }
+}
+/* Called by the Android wrapper with the rewarded-ad result. */
+window.onRewardedAdResult = function (ok) {
+  if (!waitingNativeAd) return;
+  waitingNativeAd = false;
+  if (ok) { grantChance(); }
+  else { runPlaceholderAd(); }
+};
+
+function runPlaceholderAd() {
+  showScreen("ad");
+  var left = AD_SECONDS;
+  var numEl = $("ad-count-num");
+  var btn = $("btn-ad-continue");
+  numEl.textContent = String(left);
+  btn.disabled = true;
+  btn.textContent = "Continue ▶ (" + left + "s)";
+  if (adTimerId) clearInterval(adTimerId);
+  adTimerId = setInterval(function () {
+    left--;
+    if (left <= 0) {
+      clearInterval(adTimerId); adTimerId = null;
+      numEl.textContent = "0";
+      btn.disabled = false;
+      btn.textContent = "Continue ▶";
+    } else {
+      numEl.textContent = String(left);
+      btn.textContent = "Continue ▶ (" + left + "s)";
+    }
+  }, 1000);
+}
+
+function grantChance() {
+  if (!G) { showScreen("home"); return; }
+  if (adTimerId) { clearInterval(adTimerId); adTimerId = null; }
+  G.lives += 1;
+  updateHud();
+  showScreen("quiz");
+  nextQuestion();
+}
+
+function endRound() {
+  stopTimers();
+  var outOfLives = G.lives <= 0;
+  var pct = G.correct / ROUND_LEN;
+  var stars = pct >= 0.8 ? 3 : (pct >= 0.5 ? 2 : 1);
+
+  var prevBest = getBest(G.cls, G.subject, G.diff);
+  var isNewBest = G.score > 0 && (prevBest === null || G.score > prevBest);
+  if (isNewBest) setBest(G.cls, G.subject, G.diff, G.score);
+  var bestNow = getBest(G.cls, G.subject, G.diff);
+
+  $("summary-title").textContent = outOfLives ? "Out of Chances!" : "Round Complete!";
+  $("summary-context").textContent =
+    "Class " + G.cls + " • " + SUBJECT_NAMES[G.subject] + " • " + diffLabel(G.diff);
+  var starHtml = "";
+  for (var i = 0; i < 3; i++) {
+    starHtml += i < stars ? "<span>⭐</span>" : '<span class="off">⭐</span>';
+  }
+  $("summary-stars").innerHTML = starHtml;
+  $("final-score").textContent = String(G.score);
+  $("new-best").classList.toggle("show", isNewBest);
+  $("stat-correct").textContent = G.correct + " / " + ROUND_LEN;
+  $("stat-streak").textContent = String(G.bestStreak);
+  $("stat-best-label").textContent = "🏅 Best (" + diffLabel(G.diff) + ")";
+  $("stat-best").textContent = bestNow === null ? "—" : String(bestNow);
+
+  showScreen("summary");
+  if (stars === 3) sndFanfare();
+}
+
+/* ---------- wiring ---------- */
+document.querySelectorAll(".class-btn2").forEach(function (btn) {
+  btn.addEventListener("click", function () { openClass(btn.getAttribute("data-class")); });
+});
+document.querySelectorAll(".diff-btn").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    if (currentClass !== null) {
+      startRound(currentClass, btn.getAttribute("data-subject"), btn.getAttribute("data-diff"));
+    }
+  });
+});
+$("btn-back-home").addEventListener("click", function () { showScreen("home"); });
+$("btn-watch-ad").addEventListener("click", watchAd);
+$("btn-end-round").addEventListener("click", function () { if (G) endRound(); });
+$("btn-ad-continue").addEventListener("click", function () { grantChance(); });
+$("btn-again").addEventListener("click", function () {
+  if (G) startRound(G.cls, G.subject, G.diff);
+});
+$("btn-to-class").addEventListener("click", function () {
+  stopTimers();
+  if (G) openClass(G.cls); else showScreen("home");
+});
+$("btn-to-home").addEventListener("click", function () {
+  stopTimers();
+  showScreen("home");
+});
+
+setNativeBanner(true);
+</script>
+</body>
+</html>
