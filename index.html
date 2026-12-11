@@ -624,6 +624,12 @@
       .video-preroll video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; }
       .video-preroll-label { position: absolute; top: 10px; left: 10px; z-index: 3; background: rgba(0, 0, 0, .65); color: #fff; font-size: .78rem; font-weight: 600; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px; }
       .video-preroll-count { position: absolute; left: 0; right: 0; bottom: 12px; z-index: 3; text-align: center; color: #fff; font-size: .95rem; font-weight: 600; text-shadow: 0 1px 4px rgba(0, 0, 0, .85); }
+      /* PDF download ad gate (Sunny, 2026-12-11): full-screen 20-second
+         unskippable promo before every PDF download; sits above every
+         other layer (PDF reader overlay is z-index 200). */
+      .pdf-ad-gate { position: fixed; inset: 0; z-index: 9999; background: #000; }
+      .pdf-ad-gate[hidden] { display: none !important; }
+      .pdf-ad-gate video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; }
       .video-note { margin: 12px 0 0; color: var(--ink-soft); font-size: .93rem; }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
@@ -18666,21 +18672,28 @@
         });
         function pdfDownloadClick(ev) {
           if (!pdfCurrent) return; /* no source wired up: keep the plain link behaviour */
-          if (pdfCurrent.kind === "url") {
-            /* A book file: let the link work as a plain, direct download of
-               the real file. Routing it through fetch + a Blob produced an
-               EMPTY saved file in in-app browsers (WhatsApp's webview cannot
-               write blob: downloads properly), while a direct link hands the
-               real file URL to the phone's own download manager, which saves
-               the actual bytes. */
-            var st = overlay.querySelector("#pdfPanelDlStatus");
-            if (st) st.textContent = "Downloading the file — check your phone's Downloads folder when it finishes. If the saved file opens empty, come back and use Share / Save PDF below instead.";
+          /* Every PDF download first plays the 20-second ad gate (Sunny,
+             2026-12-11); the real download starts only when the ad ends.
+             The current source is captured now, because the gate is async. */
+          ev.preventDefault();
+          var cur = pdfCurrent;
+          var st = overlay.querySelector("#pdfPanelDlStatus");
+          if (cur.kind === "url") {
+            /* A book file: after the ad, hand the real file URL to the
+               phone's own download manager through a temporary direct
+               link. Routing it through fetch + a Blob produced an EMPTY
+               saved file in in-app browsers (WhatsApp's webview cannot
+               write blob: downloads properly). */
+            if (st) st.textContent = "Your download starts after a short 20-second ad…";
+            runPdfAdGate(function () {
+              startDirectDownload(cur.url, cur.filename);
+              if (st) st.textContent = "Downloading the file — check your phone's Downloads folder when it finishes. If the saved file opens empty, come back and use Share / Save PDF below instead.";
+            });
             return;
           }
           /* Generated notes exist only as bytes on this page, so they are
-             saved in code via a Blob. */
-          ev.preventDefault();
-          savePdfFile(pdfCurrent, overlay.querySelector("#pdfPanelDlStatus"));
+             saved in code via a Blob — after the same ad gate. */
+          runPdfAdGate(function () { savePdfFile(cur, st); });
         }
         overlay.querySelector("#pdfPanelDownload").addEventListener("click", pdfDownloadClick);
         overlay.querySelector("#pdfPanelDownloadTop").addEventListener("click", pdfDownloadClick);
@@ -19060,6 +19073,91 @@
         var p = video.play();
         if (p && p.catch) p.catch(function () {});
       }
+      /* PDF download ad gate (Sunny, 2026-12-11): EVERY PDF download first
+         plays a 20-second MathsGuru promo (pdf-ad-20s.mp4, a same-origin
+         file, so the page CSP already allows it as media) with no skip and
+         no close control; only when the ad ends does the download start.
+         The countdown is driven by the video's own playback, with the same
+         safety pattern as the lecture pre-roll: if playback has not begun
+         within ~2.5s, or 22s pass without the video ending, the download
+         proceeds anyway — a stalled ad can never trap the student. */
+      var pdfGateState = null;
+      function ensurePdfAdGate() {
+        var layer = document.getElementById("pdfAdGate");
+        if (layer) return layer;
+        layer = document.createElement("div");
+        layer.id = "pdfAdGate";
+        layer.className = "pdf-ad-gate";
+        layer.hidden = true;
+        layer.innerHTML =
+          '<video id="pdfAdGateVideo" src="pdf-ad-20s.mp4" playsinline preload="auto"></video>' +
+          '<span class="video-preroll-label">Advertisement</span>' +
+          '<div class="video-preroll-count" id="pdfAdGateCount">Your download starts in 20s</div>';
+        document.body.appendChild(layer);
+        return layer;
+      }
+      function finishPdfAdGate() {
+        if (!pdfGateState) return;
+        var done = pdfGateState.done;
+        if (pdfGateState.tick) clearInterval(pdfGateState.tick);
+        if (pdfGateState.video) { try { pdfGateState.video.pause(); } catch (e) {} }
+        pdfGateState = null;
+        var layer = document.getElementById("pdfAdGate");
+        if (layer) layer.hidden = true;
+        if (done) done();
+      }
+      function runPdfAdGate(done) {
+        if (pdfGateState) return; /* a gate is already showing */
+        var layer = ensurePdfAdGate();
+        var video = layer.querySelector("#pdfAdGateVideo");
+        var count = layer.querySelector("#pdfAdGateCount");
+        if (!video) { done(); return; }
+        layer.hidden = false;
+        if (count) count.textContent = "Your download starts in 20s";
+        var startedAt = Date.now(), began = false;
+        pdfGateState = { video: video, done: done, tick: null };
+        var onTime = function () {
+          if (!pdfGateState || pdfGateState.video !== video) return;
+          began = true;
+          var left = Math.ceil((video.duration || 20) - video.currentTime);
+          if (left < 0) left = 0;
+          if (count) count.textContent = "Your download starts in " + left + "s";
+        };
+        video.ontimeupdate = onTime;
+        video.onplaying = function () { began = true; };
+        video.onended = finishPdfAdGate;
+        video.onerror = function () {
+          setTimeout(function () { if (pdfGateState && pdfGateState.video === video) finishPdfAdGate(); }, 2000);
+        };
+        pdfGateState.tick = setInterval(function () {
+          if (!pdfGateState || pdfGateState.video !== video) return;
+          var elapsed = (Date.now() - startedAt) / 1000;
+          if ((!began && elapsed > 2.5 && video.readyState < 2) || elapsed > 22) finishPdfAdGate();
+          else onTime();
+        }, 250);
+        try { video.currentTime = 0; } catch (e) {}
+        video.muted = false;
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {
+          /* Playback with sound can be refused even after a tap in some
+             webviews — fall back to muted playback rather than no ad. */
+          video.muted = true;
+          var p2 = video.play();
+          if (p2 && p2.catch) p2.catch(function () {});
+        });
+      }
+      /* Start a direct download of a real file URL through a temporary
+         anchor — the same hand-off to the phone's download manager as a
+         native <a download> tap (never a Blob, which in-app browsers save
+         as an empty file). */
+      function startDirectDownload(url, filename) {
+        var a = document.createElement("a");
+        a.href = url;
+        a.setAttribute("download", filename || "");
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function () { a.remove(); }, 1000);
+      }
       function showVideoPanel(title, watchUrl) {
         var id = watchUrl.split("/").pop().split(/[?&#]/)[0];
         if (!id) return;
@@ -19185,21 +19283,28 @@
         showVideoPanel(title, url);
       });
 
-      /* Inline book Download links are plain, direct downloads of the real
-         file in assets/ — deliberately NOT intercepted. An earlier version
-         fetched the file and re-saved it through a Blob link; in in-app
-         browsers (WhatsApp's webview) that produced a downloaded file with
-         nothing in it, because those webviews cannot write blob: downloads.
-         A direct <a download> to the real file URL hands the URL to the
-         phone's own download manager, which saves the actual bytes. This
-         listener only updates the link text as visible feedback — it never
-         prevents the native download. */
+      /* Inline book Download links point at the real file in assets/. They
+         ARE intercepted now, but only to play the 20-second ad gate first
+         (Sunny, 2026-12-11): when the ad ends, the download is started
+         through a temporary direct <a download> to the same real file URL,
+         which hands the URL to the phone's own download manager exactly
+         like a native tap. It is still never routed through fetch + a
+         Blob — an earlier version did that and in-app browsers (WhatsApp's
+         webview) saved an EMPTY file, because those webviews cannot write
+         blob: downloads. */
       document.addEventListener("click", function (ev) {
         var a = ev.target && ev.target.closest ? ev.target.closest("[data-download-pdf]") : null;
         if (!a) return;
+        ev.preventDefault();
+        var url = a.getAttribute("href");
+        var name = a.getAttribute("data-download-name") || "";
         var original = a.textContent;
-        a.textContent = "✓ Download started — check Downloads";
-        setTimeout(function () { a.textContent = original; }, 4000);
+        a.textContent = "Advertisement — download starts in 20s…";
+        runPdfAdGate(function () {
+          startDirectDownload(url, name);
+          a.textContent = "✓ Download started — check Downloads";
+          setTimeout(function () { a.textContent = original; }, 4000);
+        });
       });
 
       selectTopic("mixed");
