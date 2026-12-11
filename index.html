@@ -797,7 +797,44 @@
         nav.main a, .dash-icon, .course-tab, .auth-tabs button, .quiz-topic, .chip { transition: none; }
       }
     </style>
-  </head>
+  
+  <style>
+  /* THEME: COLOURFUL (Demo 3) — Sunny pick 2026-12-11. CSS-only re-skin: palette, header, buttons, cards. No layout or JS changes. */
+  :root {
+    --bg: #fff7ec; --bg-soft: #fdf2f8; --card: #ffffff;
+    --ink: #33272a; --ink-soft: #8a6d7b; --line: #fbcfe8;
+    --accent: #db2777; --accent-dark: #9d174d; --accent-soft: #fdf2f8;
+    --brand: #7c3aed; --amber: #f59e0b; --amber-soft: #fef3c7;
+    --board: #7c3aed; --board-ink: #ffffff;
+    --shadow: 0 4px 0 #ffe1b3; --shadow-lg: 0 6px 0 #ffe1b3, 0 12px 24px rgba(219,39,119,.10);
+    --radius: 18px;
+  }
+  ::selection { background: #fbcfe8; }
+  header.site { background: linear-gradient(90deg, #7c3aed, #db2777); border-bottom: none; box-shadow: 0 2px 14px rgba(124,58,237,.35); }
+  header.site .brand { color: #ffffff; }
+  header.site .brand .guru { color: #ffffff; }
+  header.site .brand .sigma { background: #ffffff; color: #db2777; border-radius: 12px; }
+  header.site nav.main a { color: #ffe4f1; }
+  header.site nav.main a:hover { color: #ffffff; background: rgba(255,255,255,.18); }
+  header.site .user-chip { background: rgba(255,255,255,.16); color: #ffffff; border-color: rgba(255,255,255,.35); }
+  header.site .user-chip button { color: #fde68a; }
+  .hero { background: linear-gradient(180deg, #fdf2f8, #fff7ec); }
+  .hero h1 { color: #7c3aed; }
+  .hero h1 em { color: #db2777; text-decoration-color: #f9a8d4; }
+  .hero-stats span { background: #ffffff; border-color: #fbcfe8; color: #9d174d; }
+  .btn.primary { background: #fbbf24; border-color: #fbbf24; color: #451a03; font-weight: 800; }
+  .btn.primary:hover { background: #f59e0b; border-color: #f59e0b; color: #451a03; }
+  .dash-card, .topic-card, .quiz-card, .contact-card, .auth-card, .solver-card {
+    border: 2px solid #ffe4c7; border-radius: 20px; box-shadow: 0 4px 0 #ffe1b3;
+  }
+  .dash-card:nth-child(6n+1), .topic-card:nth-child(6n+1) { background: #e0f2fe; }
+  .dash-card:nth-child(6n+2), .topic-card:nth-child(6n+2) { background: #dcfce7; }
+  .dash-card:nth-child(6n+3), .topic-card:nth-child(6n+3) { background: #fef9c3; }
+  .dash-card:nth-child(6n+4), .topic-card:nth-child(6n+4) { background: #ffe4e6; }
+  .dash-card:nth-child(6n+5), .topic-card:nth-child(6n+5) { background: #ede9fe; }
+  .dash-card:nth-child(6n+6), .topic-card:nth-child(6n+6) { background: #ffedd5; }
+  </style>
+</head>
   <body class="gate-locked gate-cover">
     <div id="mgWatermark" aria-hidden="true"></div>
     <div id="mgProtectToast" role="status" aria-live="polite">Screenshots and copying are disabled to protect course content</div>
