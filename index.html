@@ -615,6 +615,15 @@
          reader, with a 16:9 YouTube (youtube-nocookie) embed inside. */
       .video-frame-wrap { position: relative; width: 100%; max-width: 900px; margin: 0 auto; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; overflow: hidden; flex: none; }
       .video-frame-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+      /* Lecture pre-roll ad (Sunny, 2026-12-11): a 10-second, unskippable
+         promo layer that covers the player until it finishes, with an
+         "Advertisement" badge and a countdown to the lecture. It carries
+         no controls of its own, so there is nothing to skip or close. */
+      .video-preroll { position: absolute; inset: 0; z-index: 2; background: #000; }
+      .video-preroll[hidden] { display: none !important; }
+      .video-preroll video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; }
+      .video-preroll-label { position: absolute; top: 10px; left: 10px; z-index: 3; background: rgba(0, 0, 0, .65); color: #fff; font-size: .78rem; font-weight: 600; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px; }
+      .video-preroll-count { position: absolute; left: 0; right: 0; bottom: 12px; z-index: 3; text-align: center; color: #fff; font-size: .95rem; font-weight: 600; text-shadow: 0 1px 4px rgba(0, 0, 0, .85); }
       .video-note { margin: 12px 0 0; color: var(--ink-soft); font-size: .93rem; }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
@@ -18976,7 +18985,8 @@
               '<button class="btn" type="button" id="videoPanelBack">← Back to course</button>' +
               '<h3 id="videoPanelTitle">Video lecture</h3>' +
             '</div>' +
-            '<div class="video-frame-wrap"><iframe id="videoPanelFrame" title="Video lecture" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' +
+            '<div class="video-frame-wrap"><iframe id="videoPanelFrame" title="Video lecture" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>' +
+            '<div class="video-preroll" id="videoPreroll" hidden><video id="videoPrerollVideo" src="lecture-ad-10s.mp4" muted playsinline autoplay preload="auto"></video><span class="video-preroll-label">Advertisement</span><div class="video-preroll-count" id="videoPrerollCount">Your lecture starts in 10s</div></div></div>' +
             '<div class="pdf-panel-actions">' +
               '<a class="btn primary" id="videoPanelWatch" href="#" target="_blank" rel="noopener">Watch on YouTube</a>' +
               '<button class="btn" type="button" id="videoPanelClose">← Back to course</button>' +
@@ -18990,6 +19000,66 @@
         videoPanel = overlay;
         return overlay;
       }
+      /* Pre-roll ad (Sunny, 2026-12-11): EVERY lecture view first plays
+         the 10-second MathsGuru promo (lecture-ad-10s.mp4, a same-origin
+         file, so the page CSP's default-src 'self' already allows it as
+         media) with no skip and no close control; only when the ad ends
+         does the YouTube embed load, with autoplay. The countdown is
+         driven by the video's own playback (timeupdate), with a timer
+         alongside it so a stalled or failed ad can never trap the
+         student: if playback has not begun within ~2s, or 12s pass
+         without the video ending, the lecture loads anyway. Opening any
+         lecture — the same one again or a different one — restarts the
+         pre-roll from the beginning. */
+      var prerollState = null;
+      function stopPreroll() {
+        if (!prerollState) return;
+        if (prerollState.tick) clearInterval(prerollState.tick);
+        if (prerollState.video) { try { prerollState.video.pause(); } catch (e) {} }
+        prerollState = null;
+      }
+      function finishPreroll() {
+        if (!prerollState) return;
+        var frame = prerollState.frame, src = prerollState.src, layer = prerollState.layer;
+        stopPreroll();
+        if (layer) layer.hidden = true;
+        frame.src = src;
+      }
+      function startPreroll(panel, embedSrc) {
+        stopPreroll();
+        var frame = panel.querySelector("#videoPanelFrame");
+        var layer = panel.querySelector("#videoPreroll");
+        var video = panel.querySelector("#videoPrerollVideo");
+        var count = panel.querySelector("#videoPrerollCount");
+        frame.removeAttribute("src");
+        if (!layer || !video) { frame.src = embedSrc; return; }
+        layer.hidden = false;
+        if (count) count.textContent = "Your lecture starts in 10s";
+        var startedAt = Date.now(), began = false;
+        prerollState = { video: video, frame: frame, layer: layer, src: embedSrc, tick: null };
+        var onTime = function () {
+          if (!prerollState || prerollState.video !== video) return;
+          began = true;
+          var left = Math.ceil((video.duration || 10) - video.currentTime);
+          if (left < 0) left = 0;
+          if (count) count.textContent = "Your lecture starts in " + left + "s";
+        };
+        video.ontimeupdate = onTime;
+        video.onplaying = function () { began = true; };
+        video.onended = finishPreroll;
+        video.onerror = function () {
+          setTimeout(function () { if (prerollState && prerollState.video === video) finishPreroll(); }, 2000);
+        };
+        prerollState.tick = setInterval(function () {
+          if (!prerollState || prerollState.video !== video) return;
+          var elapsed = (Date.now() - startedAt) / 1000;
+          if ((!began && elapsed > 2 && video.readyState < 2) || elapsed > 12) finishPreroll();
+          else onTime();
+        }, 250);
+        try { video.currentTime = 0; } catch (e) {}
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+      }
       function showVideoPanel(title, watchUrl) {
         var id = watchUrl.split("/").pop().split(/[?&#]/)[0];
         if (!id) return;
@@ -18997,12 +19067,15 @@
         panel.querySelector("#videoPanelTitle").textContent = title;
         var watch = panel.querySelector("#videoPanelWatch");
         watch.href = watchUrl;
-        panel.querySelector("#videoPanelFrame").src = "https://www.youtube-nocookie.com/embed/" + id + "?rel=0";
         panel.classList.add("open");
         document.body.classList.add("pdf-open");
+        startPreroll(panel, "https://www.youtube-nocookie.com/embed/" + id + "?rel=0&autoplay=1");
       }
       function closeVideoPanel() {
         if (!videoPanel) return;
+        stopPreroll();
+        var layer = videoPanel.querySelector("#videoPreroll");
+        if (layer) layer.hidden = true;
         videoPanel.classList.remove("open");
         document.body.classList.remove("pdf-open");
         var frame = videoPanel.querySelector("#videoPanelFrame");
