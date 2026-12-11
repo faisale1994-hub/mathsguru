@@ -112,6 +112,27 @@
     background:rgba(255,255,255,.08);
   }
 
+  /* ---------- Adsterra banners (banner ads only — same units as mathsgurupk.com) ---------- */
+  .qg-ad{ margin:16px auto 6px; text-align:center; max-width:100%; }
+  .qg-ad-label{
+    display:block; font-size:11px; letter-spacing:.08em; text-transform:uppercase;
+    color:rgba(255,255,255,.75); font-weight:700; margin-bottom:6px;
+  }
+  .qg-ad-slot{ margin:0 auto; overflow:hidden; max-width:100%; }
+  .qg-ad-slot iframe{ max-width:100%; display:block; margin:0 auto; }
+  .qg-ad-728{ width:728px; height:90px; }
+  .qg-ad-320{ width:320px; height:50px; }
+  .qg-ad-300{ width:300px; height:250px; }
+  /* The 728x90 slot is wider than the 480px game column: centre it on the column. */
+  .qg-ad-top .qg-ad-slot{ position:relative; left:50%; transform:translateX(-50%); }
+  .qg-ad-mobile{ display:none; }
+  @media (max-width:768px){
+    .qg-ad-desktop{ display:none; }
+    .qg-ad-mobile{ display:block; }
+  }
+  .qg-ad-in-card{ margin:14px auto 2px; }
+  .qg-ad-in-card .qg-ad-label{ color:var(--muted); }
+
   /* ---------- Class screen ---------- */
   .screen-head{ display:flex; align-items:center; gap:12px; margin-bottom:16px; }
   .screen-head h2{ color:#fff; margin:0; font-size:25px; font-weight:800; text-shadow:0 1px 3px rgba(0,0,0,.25); }
@@ -300,6 +321,38 @@
       <p>Classes 1–12 • Maths • GK • General Ability</p>
     </div>
 
+    <div class="qg-ad qg-ad-top qg-ad-desktop" role="complementary" aria-label="Advertisement">
+      <span class="qg-ad-label">Advertisement</span>
+      <div class="qg-ad-slot qg-ad-728">
+<script>
+  atOptions = {
+    'key' : '31cd72518dbf2b40266ff184504f33b4',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/31cd72518dbf2b40266ff184504f33b4"></script>
+      </div>
+    </div>
+
+    <div class="qg-ad qg-ad-top qg-ad-mobile" role="complementary" aria-label="Advertisement">
+      <span class="qg-ad-label">Advertisement</span>
+      <div class="qg-ad-slot qg-ad-320">
+<script>
+  atOptions = {
+    'key' : '379531128d5155d74c8607e7b74920ff',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/379531128d5155d74c8607e7b74920ff"></script>
+      </div>
+    </div>
+
     <p class="pick-label">Choose your class to start:</p>
 
     <p class="group-label">Primary (Classes 1–5)</p>
@@ -336,6 +389,22 @@
         <li><span class="ic">📺</span><span>Out of chances? <b>Watch an ad</b> to earn 1 more chance and keep playing!</span></li>
         <li><span class="ic">🏆</span><span>Earn up to <b>3 stars</b> and beat your best score in every portion!</span></li>
       </ul>
+    </div>
+
+    <div class="qg-ad" role="complementary" aria-label="Advertisement">
+      <span class="qg-ad-label">Advertisement</span>
+      <div class="qg-ad-slot qg-ad-300">
+<script>
+  atOptions = {
+    'key' : '588ee5fee254c9f8e4d05949360e60df',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/588ee5fee254c9f8e4d05949360e60df"></script>
+      </div>
     </div>
 
     <p class="footer-line">MathsGuru Quiz • by Muhammad Faisal Ejaz • mathsgurupk.com</p>
@@ -445,6 +514,21 @@
       <p class="promo-text">Free Maths &amp; Statistics Lectures, Notes, MCQs and Solutions for Classes 1–12</p>
       <p class="promo-link">🌐 mathsgurupk.com</p>
       <p class="promo-by">Made by Muhammad Faisal Ejaz</p>
+      <div class="qg-ad qg-ad-in-card" role="complementary" aria-label="Advertisement">
+        <span class="qg-ad-label">Advertisement</span>
+        <div class="qg-ad-slot qg-ad-300">
+<script>
+  atOptions = {
+    'key' : '588ee5fee254c9f8e4d05949360e60df',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/588ee5fee254c9f8e4d05949360e60df"></script>
+        </div>
+      </div>
       <p class="ad-count-label">Your chance unlocks in</p>
       <div class="ad-count" id="ad-count-num">40</div>
       <button class="btn btn-green" id="btn-ad-continue" type="button" disabled>Continue ▶</button>
