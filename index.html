@@ -237,6 +237,12 @@
       .nav-maths-menu[hidden] { display: none; }
       .nav-maths-in { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px; padding-top: 12px; padding-bottom: 12px; }
       .maths-points-title { grid-column: 1 / -1; font-weight: 800; color: var(--accent); font-size: 1.05rem; }
+      #mgCourseOverlay { position: fixed; inset: 0; z-index: 150; background: var(--bg, #fffdf7); overflow-y: auto; }
+      #mgCourseOverlay[hidden] { display: none; }
+      .mg-co-bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: var(--card); border-bottom: 2px solid var(--accent); }
+      .mg-co-bar b { font-size: 1.1rem; }
+      #mgCoClose { margin-left: auto; font: inherit; font-weight: 700; cursor: pointer; border: 2px solid var(--accent); background: var(--accent); color: #fff; border-radius: 10px; padding: 8px 14px; }
+      #mgCoBody { padding: 14px 16px 40px; max-width: 1100px; margin: 0 auto; }
 
       /* Sections */
       section.block { padding: 52px 0 6px; }
@@ -886,6 +892,10 @@
         <div class="wrap nav-maths-in" id="navClassPointsIn"></div>
       </div>
     </header>
+    <div id="mgCourseOverlay" hidden>
+      <div class="mg-co-bar"><b id="mgCoTitle">Course</b><button type="button" id="mgCoClose" onclick="__mgCloseCourse()">✕ Close</button></div>
+      <div id="mgCoBody"></div>
+    </div>
     <script>
       /* Maths menu helpers (Sunny's design, 2026-12-12): defined early and
          called from inline onclick handlers so the menus work even if a
@@ -900,8 +910,6 @@
       }
       var __mgPoints = [["chapter", "Chapters — Chapter PDFs"], ["exsol", "Exercise PDFs"], ["examples", "Worked Examples"], ["exmcq", "Exercise MCQs"], ["lecture", "Lectures"]];
       function __mgPointsPanelFor(el) {
-        // The points panel sits next to the menu the student used:
-        // header menu -> #navClassPoints, dashboard menu -> #dashClassPoints.
         var p = el;
         while (p) {
           if (p.id === "navMathsMenu") return document.getElementById("navClassPoints");
@@ -921,34 +929,63 @@
         });
         host.innerHTML = html;
         panel.hidden = false;
-        panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
+      var __mgDetailHome = null;
       function __mgOpenCourseTab(name, kind) {
         ["navMathsMenu", "navClassPoints", "mathsMenu", "dashClassPoints"].forEach(function (id) {
           var e = document.getElementById(id);
           if (e) e.hidden = true;
         });
-        var books = document.getElementById("books");
-        if (books) books.scrollIntoView({ behavior: "smooth", block: "start" });
-        setTimeout(function () {
-          var host = document.getElementById("fileBookList");
-          if (!host) return;
-          var cards = host.querySelectorAll(".course-card");
-          for (var i = 0; i < cards.length; i++) {
-            var h = cards[i].querySelector("h3");
-            if (h && h.textContent.trim() === name) {
-              var openBtn = cards[i].querySelector(".course-open");
-              if (openBtn) openBtn.click();
-              break;
-            }
+        var host = document.getElementById("fileBookList");
+        if (!host) return;
+        var cards = host.querySelectorAll(".course-card");
+        for (var i = 0; i < cards.length; i++) {
+          var h = cards[i].querySelector("h3");
+          if (h && h.textContent.trim() === name) {
+            var openBtn = cards[i].querySelector(".course-open");
+            if (openBtn) openBtn.click();
+            break;
           }
-          setTimeout(function () {
-            var sec = document.getElementById("books");
-            if (!sec) return;
-            var tab = sec.querySelector('.course-tab[data-tab-kind="' + kind + '"]');
-            if (tab) tab.click();
-          }, 60);
-        }, 450);
+        }
+        // The course detail is the visible child of the host that is not the card grid.
+        var detail = null;
+        for (var j = 0; j < host.children.length; j++) {
+          var c = host.children[j];
+          if (!c.hidden && !c.querySelector(".course-card")) { detail = c; break; }
+        }
+        if (!detail) return;
+        if (!__mgDetailHome) __mgDetailHome = { parent: detail.parentNode, next: detail.nextSibling };
+        document.getElementById("mgCoTitle").textContent = name.replace("Math ", "Class ") + " — " + name;
+        document.getElementById("mgCoBody").appendChild(detail);
+        var overlay = document.getElementById("mgCourseOverlay");
+        overlay.hidden = false;
+        overlay.scrollTop = 0;
+        document.body.style.overflow = "hidden";
+        setTimeout(function () {
+          var tab = detail.querySelector('.course-tab[data-tab-kind="' + kind + '"]');
+          if (tab) tab.click();
+        }, 60);
+      }
+      function __mgCloseCourse() {
+        var overlay = document.getElementById("mgCourseOverlay");
+        overlay.hidden = true;
+        document.body.style.overflow = "";
+        var body = document.getElementById("mgCoBody");
+        if (__mgDetailHome && body.firstChild) {
+          var detail = body.firstChild;
+          // Reset the course view to its card grid (its own Back button does
+          // exactly this) so the Maths section is tidy when the student
+          // scrolls there later.
+          var btns = detail.querySelectorAll("button");
+          for (var i = 0; i < btns.length; i++) {
+            if (/back/i.test(btns[i].textContent || "")) { btns[i].click(); break; }
+          }
+          if (__mgDetailHome.next && __mgDetailHome.next.parentNode === __mgDetailHome.parent) {
+            __mgDetailHome.parent.insertBefore(detail, __mgDetailHome.next);
+          } else {
+            __mgDetailHome.parent.appendChild(detail);
+          }
+        }
       }
     </script>
 
