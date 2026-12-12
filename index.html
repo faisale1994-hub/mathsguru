@@ -909,26 +909,34 @@
         return false;
       }
       var __mgPoints = [["chapter", "Chapters — Chapter PDFs"], ["exsol", "Exercise PDFs"], ["examples", "Worked Examples"], ["exmcq", "Exercise MCQs"], ["lecture", "Lectures"]];
-      function __mgPointsPanelFor(el) {
+      function __mgMenuGrid(el) {
         var p = el;
         while (p) {
-          if (p.id === "navMathsMenu") return document.getElementById("navClassPoints");
-          if (p.id === "mathsMenu") return document.getElementById("dashClassPoints");
+          if (p.id === "navMathsMenu") return p.querySelector(".nav-maths-in");
+          if (p.id === "mathsMenu") return p;
           p = p.parentElement;
         }
-        return document.getElementById("navClassPoints");
+        return null;
       }
+      var __mgClassesHTML = {};
       function __mgOpenClass(name, el) {
-        var panel = __mgPointsPanelFor(el);
-        if (!panel) return;
-        var host = panel.id === "navClassPoints" ? document.getElementById("navClassPointsIn") : panel;
+        var grid = __mgMenuGrid(el);
+        if (!grid) return;
+        var key = grid.id || "dashGrid";
+        if (!__mgClassesHTML[key]) __mgClassesHTML[key] = grid.innerHTML;
         var cls = name.replace("Math ", "Class ");
-        var html = '<div class="maths-points-title">' + cls + " — " + name + " &middot; choose a section:</div>";
+        var html = '<div class="maths-points-title">' + cls + " — " + name + "</div>";
         __mgPoints.forEach(function (pt) {
           html += '<button type="button" class="maths-class" onclick="__mgOpenCourseTab(\'' + name + "\', '" + pt[0] + '')"><span class="dash-text"><b>' + pt[1] + '</b></span><span class="dash-arrow" aria-hidden="true">›</span></button>';
         });
-        host.innerHTML = html;
-        panel.hidden = false;
+        html += '<button type="button" class="maths-class" onclick="__mgBackToClasses(this)"><span class="dash-text"><b>← All Classes</b><small>Class 9, 10, 11, 12</small></span></button>';
+        grid.innerHTML = html;
+      }
+      function __mgBackToClasses(el) {
+        var grid = __mgMenuGrid(el) || (el.closest ? el.closest(".nav-maths-in, .maths-menu") : null);
+        if (!grid) return;
+        var key = grid.id || "dashGrid";
+        if (__mgClassesHTML[key]) grid.innerHTML = __mgClassesHTML[key];
       }
       var __mgDetailHome = null;
       function __mgOpenCourseTab(name, kind) {
