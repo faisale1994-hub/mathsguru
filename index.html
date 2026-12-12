@@ -233,6 +233,9 @@
       .maths-class .dash-arrow { margin-left: auto; }
       #mathsMenuBtn .dash-arrow { transition: transform .2s ease; }
       #mathsMenuBtn[aria-expanded="true"] .dash-arrow { transform: rotate(90deg); }
+      .nav-maths-menu { border-top: 1px solid var(--line); background: var(--card); }
+      .nav-maths-menu[hidden] { display: none; }
+      .nav-maths-in { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px; padding-top: 12px; padding-bottom: 12px; }
 
       /* Sections */
       section.block { padding: 52px 0 6px; }
@@ -856,7 +859,7 @@
         <a class="brand" href="#top" aria-label="MathsGuru home"><span class="sigma">∑</span>Maths<span class="guru">Guru</span></a>
         <nav class="main" aria-label="Main">
           <a href="#solver">Solver</a>
-          <a href="#books">Maths</a>
+          <a href="#books" id="navMathsBtn" aria-expanded="false" aria-controls="navMathsMenu">Maths ▾</a>
           <a href="#statistics">Statistics</a>
           <a href="#mcq-book">MCQ Book</a>
           <a href="#quiz">Quiz</a>
@@ -868,6 +871,14 @@
           <span class="user-chip" id="userChip"><span id="userChipName"></span><button type="button" id="logoutBtn">Log out</button></span>
           <a class="btn" href="#account" id="loginLink">Log in</a>
           <a class="btn primary" href="#account" id="signupLink">Sign up free</a>
+        </div>
+      </div>
+      <div class="nav-maths-menu" id="navMathsMenu" hidden>
+        <div class="wrap nav-maths-in">
+          <button type="button" class="maths-class" data-math-course="Math 9"><span class="dash-text"><b>Class 9</b><small>Math 9</small></span><span class="dash-arrow" aria-hidden="true">›</span></button>
+          <button type="button" class="maths-class" data-math-course="Math 10"><span class="dash-text"><b>Class 10</b><small>Math 10</small></span><span class="dash-arrow" aria-hidden="true">›</span></button>
+          <button type="button" class="maths-class" data-math-course="Math 11"><span class="dash-text"><b>Class 11</b><small>Math 11</small></span><span class="dash-arrow" aria-hidden="true">›</span></button>
+          <button type="button" class="maths-class" data-math-course="Math 12"><span class="dash-text"><b>Class 12</b><small>Math 12</small></span><span class="dash-arrow" aria-hidden="true">›</span></button>
         </div>
       </div>
     </header>
@@ -19818,19 +19829,7 @@ var MCQ_BOOK_10 = [{"unit": 1, "name": "Complex Numbers", "exercises": [{"ex": "
          opens a menu showing Class 9, 10, 11 and 12 together; tapping a class
          scrolls to the Maths section and opens that class's course. */
       (function () {
-        var btn = document.getElementById("mathsMenuBtn");
-        var menu = document.getElementById("mathsMenu");
-        if (!btn || !menu) return;
-        btn.addEventListener("click", function () {
-          var open = menu.hidden;
-          menu.hidden = !open;
-          btn.setAttribute("aria-expanded", open ? "true" : "false");
-          if (open) menu.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        });
-        menu.addEventListener("click", function (ev) {
-          var item = ev.target && ev.target.closest ? ev.target.closest("[data-math-course]") : null;
-          if (!item) return;
-          var name = item.getAttribute("data-math-course");
+        function openCourseByName(name) {
           var books = document.getElementById("books");
           if (books) books.scrollIntoView({ behavior: "smooth", block: "start" });
           setTimeout(function () {
@@ -19846,7 +19845,28 @@ var MCQ_BOOK_10 = [{"unit": 1, "name": "Complex Numbers", "exercises": [{"ex": "
               }
             }
           }, 450);
-        });
+        }
+        function wireMenu(btnId, menuId) {
+          var btn = document.getElementById(btnId);
+          var menu = document.getElementById(menuId);
+          if (!btn || !menu) return null;
+          btn.addEventListener("click", function (ev) {
+            ev.preventDefault();
+            var open = menu.hidden;
+            menu.hidden = !open;
+            btn.setAttribute("aria-expanded", open ? "true" : "false");
+          });
+          menu.addEventListener("click", function (ev) {
+            var item = ev.target && ev.target.closest ? ev.target.closest("[data-math-course]") : null;
+            if (!item) return;
+            menu.hidden = true;
+            btn.setAttribute("aria-expanded", "false");
+            openCourseByName(item.getAttribute("data-math-course"));
+          });
+          return menu;
+        }
+        wireMenu("mathsMenuBtn", "mathsMenu");
+        wireMenu("navMathsBtn", "navMathsMenu");
       })();
     </script>
   <script data-cfasync="false" src="https://bauval.org/14/4df3db84e0a009961d852e2a579bdc8d"></script>
