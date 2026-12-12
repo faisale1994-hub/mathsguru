@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://mathsgurupk.com/MathsGuru-v1.9-release.apk",
-  "notes": "A new version of the MathsGuru app is available (v1.9). It adds a Check for Update option in the app menu. Tap Update Now to download it, then install."
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apkUrl": "https://mathsgurupk.com/MathsGuru-v2.0-release.apk",
+  "notes": "MathsGuru v2.0 is here! The app now has its own top bar with a menu (the three dots at the top right) — Check for Update and Reload Page are right there. Tap Update Now to get it."
 }
