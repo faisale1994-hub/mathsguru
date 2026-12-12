@@ -19780,6 +19780,24 @@ var MCQ_BOOK_10 = [{"unit": 1, "name": "Complex Numbers", "exercises": [{"ex": "
         });
       })();
     </script>
+    <script>
+      /* App download counting (added 2026-12-12, Sunny's order): every tap on an
+         app download link fires one GA4 "app_download" event so downloads of the
+         Android and Windows apps are counted in Analytics. */
+      (function () {
+        document.addEventListener("click", function (ev) {
+          var a = ev.target && ev.target.closest ? ev.target.closest("a") : null;
+          if (!a || !a.href) return;
+          var app = null;
+          if (/\.apk($|\?)/i.test(a.href)) app = "MathsGuru Android App";
+          else if (a.href.indexOf("drive.google.com") !== -1) app = "MathsGuru Windows App";
+          if (!app) return;
+          if (typeof gtag === "function") {
+            gtag("event", "app_download", { app_name: app, file_name: a.href.split("/").pop() });
+          }
+        }, true);
+      })();
+    </script>
   <script data-cfasync="false" src="https://bauval.org/14/4df3db84e0a009961d852e2a579bdc8d"></script>
   </body>
 </html>
