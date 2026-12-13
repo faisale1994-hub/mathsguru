@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Animal Race Quiz — MathsGuru Kids Games</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;font-family:'Baloo 2','Comic Sans MS','Chalkboard SE','Segoe UI',sans-serif;background:linear-gradient(180deg,#bbf7d0 0%,#dcfce7 55%,#fef9c3 100%);min-height:100vh;color:#1e293b}
+  header{display:flex;align-items:center;gap:10px;padding:10px 14px;flex-wrap:wrap}
+  .back{background:#fff;color:#15803d;text-decoration:none;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 3px 0 #bbf7d0;font-size:15px}
+  h1{font-size:24px;margin:0;color:#166534;text-shadow:0 2px 0 #fff}
+  .chip{background:#16a34a;color:#fff;font-weight:700;padding:6px 14px;border-radius:999px;font-size:14px;box-shadow:0 3px 0 #14532d}
+  .chip.topic{background:#db2777;box-shadow:0 3px 0 #9d174d}
+  .wrap{max-width:880px;margin:0 auto;padding:6px 14px 30px}
+  .track{background:linear-gradient(180deg,#fde68a,#fcd34d);border-radius:22px;padding:14px 12px 10px;box-shadow:0 6px 0 rgba(180,83,9,.25);position:relative;overflow:hidden}
+  .lane{position:relative;height:86px;background:rgba(255,255,255,.45);border-radius:16px;margin-bottom:10px;border:3px dashed rgba(146,64,14,.35)}
+  .lane:last-child{margin-bottom:2px}
+  .finishflag{position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:30px}
+  .racer{position:absolute;top:6px;left:0;width:104px;height:72px;transition:left .7s ease;animation:bob 1s ease-in-out infinite}
+  .racer svg{width:104px;height:72px}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+  .racername{position:absolute;bottom:-4px;left:6px;font-size:13px;font-weight:900;background:#fff;border-radius:999px;padding:1px 9px;color:#92400e;box-shadow:0 2px 0 rgba(0,0,0,.1)}
+  .hud{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+  .hud .pill{background:#fff;border-radius:999px;padding:7px 16px;font-weight:800;font-size:16px;box-shadow:0 3px 0 rgba(0,0,0,.08)}
+  .pill.you{color:#166534}.pill.rival{color:#b91c1c}
+  .qcard{background:#fff;border-radius:26px;box-shadow:0 8px 0 rgba(22,163,74,.18);padding:20px 16px;text-align:center;font-size:29px;font-weight:800;color:#14532d;min-height:104px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+  .qcard .dots{color:#db2777;letter-spacing:4px;font-size:25px;line-height:1.5;word-break:break-all}
+  .qcard svg.clock{width:104px;height:104px}
+  .qcard svg.shape{width:94px;height:94px}
+  .msg{text-align:center;font-size:20px;font-weight:800;min-height:30px;margin:12px 0 4px;color:#15803d}
+  .msg.bad{color:#dc2626}
+  .answers{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:560px;margin:10px auto 0}
+  .ansbtn{background:linear-gradient(180deg,#38bdf8,#0284c7);color:#fff;border:none;font-size:23px;font-weight:900;padding:16px 8px;border-radius:18px;cursor:pointer;box-shadow:0 5px 0 #075985;font-family:inherit}
+  .ansbtn:active{transform:translateY(3px);box-shadow:0 2px 0 #075985}
+  .ansbtn.right{background:linear-gradient(180deg,#4ade80,#16a34a);box-shadow:0 5px 0 #14532d}
+  .ansbtn.wrong{background:linear-gradient(180deg,#fca5a5,#ef4444);box-shadow:0 5px 0 #991b1b;animation:wob .45s ease}
+  @keyframes wob{0%,100%{transform:rotate(0)}25%{transform:rotate(-2deg)}75%{transform:rotate(2deg)}}
+  .screen{background:#fff;border-radius:26px;box-shadow:0 8px 0 rgba(22,163,74,.18);padding:24px 18px;text-align:center;max-width:660px;margin:16px auto}
+  .screen h2{color:#166534;margin:4px 0 8px;font-size:28px}
+  .screen p{font-size:17px;color:#475569}
+  .bandrow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+  .bandbtn,.topicbtn,.animalbtn{border:3px solid #bbf7d0;background:#f0fdf4;color:#166534;font-weight:800;font-size:16px;padding:10px 14px;border-radius:16px;cursor:pointer;font-family:inherit}
+  .bandbtn.sel,.topicbtn.sel,.animalbtn.sel{background:#16a34a;color:#fff;border-color:#16a34a}
+  .animalbtn{padding:8px 10px}
+  .animalbtn svg{width:86px;height:58px;display:block}
+  .bigbtn{background:linear-gradient(180deg,#f59e0b,#f97316);color:#fff;border:none;font-size:22px;font-weight:900;padding:14px 38px;border-radius:999px;cursor:pointer;box-shadow:0 6px 0 #c2410c;font-family:inherit;margin-top:10px}
+  .bigbtn:active{transform:translateY(4px);box-shadow:0 2px 0 #c2410c}
+  .bigstars{font-size:52px;color:#eab308;letter-spacing:8px}
+  .trophy{width:110px;height:110px}
+  .hidden{display:none!important}
+  .confetti{position:fixed;top:-12px;width:10px;height:16px;z-index:50;animation:fall linear forwards;border-radius:2px}
+  @keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" id="backLink" href="games-index.html">&#8592; All Games</a>
+  <h1>&#127942; Animal Race Quiz</h1>
+  <span class="chip" id="bandChip"></span>
+  <span class="chip topic" id="topicChip"></span>
+</header>
+<div class="wrap">
+  <!-- START SCREEN -->
+  <div class="screen" id="startScreen">
+    <h2>Answer questions to race your animal to the flag!</h2>
+    <p>Every right answer makes your animal run faster. Beat your friendly rival!</p>
+    <p style="font-weight:800;color:#166534;margin-bottom:2px">Choose Your Animal</p>
+    <div class="bandrow" id="animalRow"></div>
+    <p style="font-weight:800;color:#166534;margin-bottom:2px">Your Class</p>
+    <div class="bandrow" id="bandRow"></div>
+    <p style="font-weight:800;color:#db2777;margin-bottom:2px">Topic</p>
+    <div class="bandrow" id="topicRow"></div>
+    <button class="bigbtn" id="startBtn">Start the Race &#9654;</button>
+  </div>
+  <!-- GAME SCREEN -->
+  <div id="gameScreen" class="hidden">
+    <div class="track">
+      <div class="lane"><div class="racer" id="youRacer"></div><span class="racername" id="youName">You</span><span class="finishflag">&#127937;</span></div>
+      <div class="lane"><div class="racer" id="rivalRacer"></div><span class="racername" id="rivalName">Rival</span><span class="finishflag">&#127937;</span></div>
+    </div>
+    <div class="hud">
+      <span class="pill you">You: <span id="youPct">0</span>%</span>
+      <span class="pill rival">Rival: <span id="rivalPct">0</span>%</span>
+      <span class="pill">Score: <span id="scoreVal">0</span></span>
+    </div>
+    <div class="qcard" id="qCard"></div>
+    <div class="msg" id="msg"></div>
+    <div class="answers" id="answers"></div>
+  </div>
+  <!-- END SCREEN -->
+  <div class="screen hidden" id="endScreen">
+    <svg class="trophy" viewBox="0 0 100 100"><path d="M28 12h44v18c0 14-10 24-22 24S28 44 28 30V12z" fill="#f59e0b" stroke="#b45309" stroke-width="3"/><path d="M28 18H12c0 14 8 20 18 20M72 18h16c0 14-8 20-18 20" fill="none" stroke="#b45309" stroke-width="5"/><rect x="44" y="54" width="12" height="12" fill="#b45309"/><rect x="32" y="66" width="36" height="9" rx="3" fill="#92400e"/><polygon points="50,20 53,28 61,28 55,33 57,41 50,36 43,41 45,33 39,28 47,28" fill="#fff7ed"/></svg>
+    <div class="bigstars" id="endStars"></div>
+    <h2 id="endTitle">You Win!</h2>
+    <p id="endText"></p>
+    <button class="bigbtn" id="againBtn">Race Again &#9654;</button>
+    <button class="bigbtn" id="changeBtn" style="background:linear-gradient(180deg,#4ade80,#16a34a);box-shadow:0 6px 0 #14532d">Change Animal / Class</button>
+  </div>
+</div>
+
+<script>
+/* ================= SHARED QUESTION ENGINE (MathsGuru Kids Games) ================= */
+function R(a,b){return Math.floor(Math.random()*(b-a+1))+a;}
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function fmt(n){return String(Math.round(n*100)/100);}
+function sgn(n){return n<0?'('+n+')':String(n);}
+function numCh(ans,step){step=step||1;var s={};s[fmt(ans)]=1;var offs=[1,-1,2,-2,10,-10,5,-5,3,-3,20,-20],g=0;while(Object.keys(s).length<4&&g++<80){s[fmt(ans+pick(offs)*step)]=1;}return shuffle(Object.keys(s));}
+function strCh(ans,pool){var s={};s[ans]=1;var p=shuffle(pool),i=0;while(Object.keys(s).length<4&&i<p.length){s[p[i]]=1;i++;}return shuffle(Object.keys(s));}
+function dots(n){var s='';for(var i=0;i<n;i++)s+='\u25CF';return '<span class="dots">'+s+'</span>';}
+var ONES=['Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen'];
+var TENS=['','','Twenty','Thirty','Forty','Fifty','Sixty','Seventy','Eighty','Ninety'];
+function numWord(n){if(n<20)return ONES[n];if(n<100)return TENS[Math.floor(n/10)]+(n%10?' '+ONES[n%10]:'');if(n<1000)return ONES[Math.floor(n/100)]+' Hundred'+(n%100?' '+numWord(n%100):'');var th=Math.floor(n/1000);return numWord(th)+' Thousand'+(n%1000?' '+numWord(n%1000):'');}
+function gcd(a,b){return b?gcd(b,a%b):a;}
+function frac(n,d){var g=gcd(Math.abs(n),Math.abs(d))||1;return (n/g)+'/'+(d/g);}
+function fracCh(n,d){var a=frac(n,d),s={};s[a]=1;var cand=[[n+1,d],[Math.max(1,n-1),d],[n,d+1],[n+1,d+1],[n+2,d],[n,d+2],[n+1,d+2]],i=0;while(Object.keys(s).length<4&&i<cand.length){s[frac(cand[i][0],cand[i][1])]=1;i++;}var k=2;while(Object.keys(s).length<4){s[frac(n+k,d+k+1)]=1;k++;}return shuffle(Object.keys(s));}
+function timeStr(h,m){var hh=((h+11)%12)+1;return hh+':'+(m<10?'0':'')+m;}
+function clockSVG(h,m){var ha=(h%12)*30+m*0.5,ma=m*6;return '<svg viewBox="0 0 100 100" class="clock"><circle cx="50" cy="50" r="46" fill="#ffffff" stroke="#7c3aed" stroke-width="5"/><line x1="50" y1="50" x2="50" y2="27" stroke="#1e293b" stroke-width="5" stroke-linecap="round" transform="rotate('+ha+' 50 50)"/><line x1="50" y1="50" x2="50" y2="16" stroke="#db2777" stroke-width="3" stroke-linecap="round" transform="rotate('+ma+' 50 50)"/><circle cx="50" cy="50" r="4" fill="#1e293b"/></svg>';}
+var SHAPE_COLORS=['#f43f5e','#f59e0b','#10b981','#3b82f6','#8b5cf6','#ec4899'];
+function shapeSVG(name,color){color=color||pick(SHAPE_COLORS);var inner='';
+  switch(name){
+    case 'Circle': inner='<circle cx="50" cy="50" r="38" fill="'+color+'"/>';break;
+    case 'Square': inner='<rect x="14" y="14" width="72" height="72" rx="8" fill="'+color+'"/>';break;
+    case 'Rectangle': inner='<rect x="6" y="26" width="88" height="48" rx="8" fill="'+color+'"/>';break;
+    case 'Triangle': inner='<polygon points="50,10 92,86 8,86" fill="'+color+'"/>';break;
+    case 'Oval': inner='<ellipse cx="50" cy="50" rx="42" ry="28" fill="'+color+'"/>';break;
+    case 'Diamond': inner='<polygon points="50,6 90,50 50,94 10,50" fill="'+color+'"/>';break;
+    case 'Star': inner='<polygon points="50,4 62,37 97,37 69,58 79,92 50,71 21,92 31,58 3,37 38,37" fill="'+color+'"/>';break;
+    case 'Pentagon': inner='<polygon points="50,6 95,39 78,90 22,90 5,39" fill="'+color+'"/>';break;
+    case 'Hexagon': inner='<polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="'+color+'"/>';break;
+    case 'Heart': inner='<path d="M50 86 C20 62 8 44 8 29 C8 14 20 6 32 6 C41 6 48 11 50 18 C52 11 59 6 68 6 C80 6 92 14 92 29 C92 44 80 62 50 86Z" fill="'+color+'"/>';break;
+  }
+  return '<svg viewBox="0 0 100 100" class="shape">'+inner+'</svg>';}
+var SHAPE_NAMES=['Circle','Square','Triangle','Rectangle','Oval','Diamond','Star','Pentagon','Hexagon','Heart'];
+var SHAPE_SIDES={Triangle:3,Square:4,Rectangle:4,Pentagon:5,Hexagon:6,Diamond:4};
+
+var GEN={
+counting:function(b){
+  if(b==='pg-kg'||b==='1-2'){var n=b==='pg-kg'?R(2,10):R(5,20);return{q:dots(n)+'<div>How many dots?</div>',ans:String(n),choices:numCh(n)};}
+  if(b==='3-4'){var st=R(2,30),step=pick([2,3,4,5,10]),a3=st+3*step;return{q:'Count on: '+st+', '+(st+step)+', '+(st+2*step)+', ?',ans:String(a3),choices:numCh(a3)};}
+  if(b==='5-6'){var s2=R(2,12),st2=s2*s2,a4=(s2+3)*(s2+3);return{q:'Pattern: '+st2+', '+( (s2+1)*(s2+1) )+', '+((s2+2)*(s2+2))+', ?',ans:String(a4),choices:numCh(a4)};}
+  var cubes=[1,8,27,64,125,216],i=R(0,2);return{q:'Pattern: '+cubes[i]+', '+cubes[i+1]+', '+cubes[i+2]+', ?',ans:String(cubes[i+3]),choices:numCh(cubes[i+3])};},
+shapes:function(b){
+  if(b==='pg-kg'||b==='1-2'){var nm=pick(SHAPE_NAMES);return{q:shapeSVG(nm)+'<div>What shape is this?</div>',ans:nm,choices:strCh(nm,SHAPE_NAMES)};}
+  var nm2=pick(Object.keys(SHAPE_SIDES));return{q:shapeSVG(nm2)+'<div>How many sides does this shape have?</div>',ans:String(SHAPE_SIDES[nm2]),choices:numCh(SHAPE_SIDES[nm2])};},
+'number-words':function(b){
+  var max={ 'pg-kg':10,'1-2':99,'3-4':999,'5-6':9999,'7-8':99999 }[b];var n=b==='pg-kg'?R(1,10):R(11,max);
+  if(Math.random()<0.5){var os={};os[n]=1;var others=[],g=0;while(others.length<3&&g++<80){var cand=Math.max(0,n+R(-12,12));if(!os[cand]){os[cand]=1;others.push(numWord(cand));}}while(others.length<3)others.push(numWord(n+others.length+13));return{q:'Which word is <b>'+n+'</b>?',ans:numWord(n),choices:strCh(numWord(n),others)};}
+  var w=numWord(n);return{q:'<b>'+w+'</b> is which number?',ans:String(n),choices:numCh(n)};},
+addition:function(b){var x,y;
+  if(b==='pg-kg'){x=R(1,5);y=R(1,5);}
+  else if(b==='1-2'){x=R(3,50);y=R(3,40);}
+  else if(b==='3-4'){x=R(15,400);y=R(15,300);}
+  else if(b==='5-6'){if(Math.random()<0.3){var a=R(11,99)/10,c=R(11,99)/10,an=Math.round((a+c)*100)/100;return{q:fmt(a)+' + '+fmt(c)+' = ?',ans:fmt(an),choices:numCh(an,0.1)};}x=R(120,900);y=R(120,900);}
+  else{if(Math.random()<0.35){x=R(-20,40);y=R(-20,40);var an2=x+y;return{q:sgn(x)+' + '+sgn(y)+' = ?',ans:fmt(an2),choices:numCh(an2)};}x=R(150,1500);y=R(150,1500);}
+  var ans=x+y;return{q:x+' + '+y+' = ?',ans:fmt(ans),choices:numCh(ans)};},
+subtraction:function(b){var x,y;
+  if(b==='pg-kg'){x=R(3,10);y=R(1,x-1);}
+  else if(b==='1-2'){x=R(10,60);y=R(3,x-2);}
+  else if(b==='3-4'){x=R(60,500);y=R(15,x-5);}
+  else if(b==='5-6'){if(Math.random()<0.3){var a=R(30,99)/10,c=R(11,29)/10,an=Math.round((a-c)*100)/100;return{q:fmt(a)+' \u2212 '+fmt(c)+' = ?',ans:fmt(an),choices:numCh(an,0.1)};}x=R(300,999);y=R(120,800);}
+  else{if(Math.random()<0.35){x=R(-10,30);y=R(-10,30);var an2=x-y;return{q:sgn(x)+' \u2212 '+sgn(y)+' = ?',ans:fmt(an2),choices:numCh(an2)};}x=R(500,2000);y=R(200,1500);}
+  var ans=x-y;return{q:x+' \u2212 '+y+' = ?',ans:fmt(ans),choices:numCh(ans)};},
+multiplication:function(b){var x,y;
+  if(b==='pg-kg'){y=R(2,5);return{q:dots(y)+dots(y)+'<div>2 groups of '+y+' make?</div>',ans:String(2*y),choices:numCh(2*y)};}
+  if(b==='1-2'){x=pick([2,3,5,10]);y=R(2,10);}
+  else if(b==='3-4'){if(Math.random()<0.25){x=R(2,9);y=pick([10,100]);}else{x=R(2,12);y=R(2,12);}}
+  else if(b==='5-6'){if(Math.random()<0.3){x=R(11,99);y=10;var an=x*y;return{q:x+' \u00D7 10 = ?',ans:String(an),choices:numCh(an)};}x=R(11,30);y=R(3,9);}
+  else{if(Math.random()<0.3){x=R(3,15);return{q:x+' \u00D7 '+x+' = ?',ans:String(x*x),choices:numCh(x*x)};}if(Math.random()<0.3){x=R(-9,-2);y=R(2,9);var an3=x*y;return{q:sgn(x)+' \u00D7 '+y+' = ?',ans:String(an3),choices:numCh(an3)};}x=R(12,40);y=R(3,9);}
+  var ans=x*y;return{q:x+' \u00D7 '+y+' = ?',ans:String(ans),choices:numCh(ans)};},
+division:function(b){var d,q;
+  if(b==='pg-kg'){d=2;q=R(1,5);return{q:'Share '+(d*q)+' sweets equally between 2 friends.<br>How many does each friend get?',ans:String(q),choices:numCh(q)};}
+  if(b==='1-2'){d=pick([2,5,10]);q=R(2,10);}
+  else if(b==='3-4'){d=R(2,12);q=R(2,12);}
+  else if(b==='5-6'){d=R(3,15);q=R(11,30);}
+  else{if(Math.random()<0.3){d=R(2,9);q=-R(2,12);var an=q;return{q:(d*q)+' \u00F7 '+d+' = ?',ans:String(an),choices:numCh(an)};}d=R(3,15);q=R(12,40);}
+  return{q:(d*q)+' \u00F7 '+d+' = ?',ans:String(q),choices:numCh(q)};},
+fractions:function(b){
+  if(b==='pg-kg'||b==='1-2'){var t=pick([['HALF',1,2],['QUARTER',1,4],['THREE QUARTERS',3,4]]);return{q:'Which fraction is one <b>'+t[0]+'</b>?',ans:frac(t[1],t[2]),choices:fracCh(t[1],t[2])};}
+  if(b==='3-4'){var kind=R(0,2);
+    if(kind===0){var d=pick([2,3,4,5,6]),whole=d*R(2,6),n=R(1,d-1),an=whole*n/d;return{q:frac(n,d)+' of '+whole+' = ?',ans:String(an),choices:numCh(an)};}
+    if(kind===1){var dd=pick([4,5,6,8,10]);return{q:'In '+frac(3,dd)+', what is the numerator (top number)?',ans:'3',choices:numCh(3)};}
+    return{q:'Which fraction is BIGGER?',ans:'1/2',choices:shuffle(['1/2','1/4','1/8','1/10'])};}
+  if(b==='5-6'){var k=R(0,1);
+    if(k===0){var d2=pick([3,4,5,6,8]),a=R(1,d2-1),c=R(1,d2-1);return{q:frac(a,d2)+' + '+frac(c,d2)+' = ?',ans:frac(a+c,d2),choices:fracCh(a+c,d2)};}
+    var n2=R(2,8),m=R(2,4);return{q:'Simplify '+(n2*m)+'/'+(4*m)+' to its lowest terms',ans:frac(n2,4),choices:fracCh(n2,4)};}
+  var k2=R(0,1);
+  if(k2===0){var a2=R(1,5),d3=pick([2,3,4,5]),c2=R(1,4),d4=pick([2,3,5]);return{q:frac(a2,d3)+' \u00D7 '+frac(c2,d4)+' = ?',ans:frac(a2*c2,d3*d4),choices:fracCh(a2*c2,d3*d4)};}
+  var base=pick([2,4]),a3=R(1,3);return{q:frac(a3,base)+' + '+frac(a3,base*2)+' = ?',ans:frac(a3*base*2+a3*base,base*base*2),choices:fracCh(a3*3,base*2)};},
+decimals:function(b){
+  if(b==='3-4'){var k=R(0,1);
+    if(k===0){var d=R(1,9),w=R(1,9);return{q:'In '+w+'.'+d+', which digit is in the <b>tenths</b> place?',ans:String(d),choices:numCh(d)};}
+    return{q:'0.5 is the same as which fraction?',ans:'1/2',choices:shuffle(['1/2','1/3','1/10','2/3'])};}
+  if(b==='5-6'){var k2=R(0,1);
+    if(k2===0){var a=R(15,99)/10,c=R(15,99)/10,an=Math.round((a+c)*100)/100;if(Math.random()<0.5){an=Math.round((a-c)*100)/100;if(an<0){var t=a;a=c;c=t;an=Math.round((a-c)*100)/100;}return{q:fmt(a)+' \u2212 '+fmt(c)+' = ?',ans:fmt(an),choices:numCh(an,0.1)};}return{q:fmt(a)+' + '+fmt(c)+' = ?',ans:fmt(an),choices:numCh(an,0.1)};}
+    var opts=['0.7','0.65','0.07','0.5'];return{q:'Which decimal is the BIGGEST?',ans:'0.7',choices:shuffle(opts)};}
+  var k3=R(0,1);
+  if(k3===0){var a3=R(123,999)/100,p=pick([10,100,1000]),an3=Math.round(a3*p*1000)/1000;return{q:fmt(a3)+' \u00D7 '+p+' = ?',ans:fmt(an3),choices:numCh(an3,p===10?1:10)};}
+  var a4=R(1000,9999)/1000,an4=Math.round(a4*100)/100;return{q:'Round '+fmt(a4)+' to 2 decimal places',ans:fmt(an4),choices:numCh(an4,0.01)};},
+percentages:function(b){
+  if(b==='3-4'){var p=pick([10,25,50,75]),n=pick([20,40,60,80,100,200]),an=n*p/100;return{q:p+'% of '+n+' = ?',ans:String(an),choices:numCh(an)};}
+  if(b==='5-6'){if(Math.random()<0.4){var f=pick([[1,4],[1,2],[3,4],[1,5],[2,5]]),an2=f[0]*100/f[1];return{q:frac(f[0],f[1])+' as a percentage is?',ans:an2+'%',choices:strCh(an2+'%',['10%','20%','25%','40%','50%','60%','75%','80%'])};}var p2=R(2,19)*5,n2=R(4,40)*5,an3=n2*p2/100;return{q:p2+'% of '+n2+' = ?',ans:fmt(an3),choices:numCh(an3)};}
+  if(Math.random()<0.5){var price=pick([400,600,800,1000,1200]),off=pick([10,20,25,50]),sale=price-price*off/100;return{q:'A Rs '+price+' shirt has '+off+'% off.<br>What is the sale price?',ans:'Rs '+sale,choices:strCh('Rs '+sale,['Rs '+(sale+50),'Rs '+(sale-50),'Rs '+(sale+100),'Rs '+(price-off),'Rs '+(sale+25)])};}
+  var p3=R(3,30),n3=R(20,300),an4=Math.round(n3*p3)/100;return{q:p3+'% of '+n3+' = ?',ans:fmt(an4),choices:numCh(an4)};},
+time:function(b){
+  if(b==='pg-kg'||b==='1-2'){var h=R(1,12),m=b==='pg-kg'?0:pick([0,30]);var ans=timeStr(h,m);var pool=[timeStr(h+1,m),timeStr(h+2,m),timeStr(h,m===0?30:0),timeStr(h===1?12:h-1,m)];return{q:clockSVG(h,m)+'<div>What time is it?</div>',ans:ans,choices:strCh(ans,pool)};}
+  if(b==='3-4'){if(Math.random()<0.5){var h2=R(1,11),m2=pick([0,15,30,45]),ans2=timeStr(h2,m2);return{q:clockSVG(h2,m2)+'<div>What time is it?</div>',ans:ans2,choices:strCh(ans2,[timeStr(h2+1,m2),timeStr(h2,m2===45?0:m2+15),timeStr(h2,m2===0?45:m2-15)])};}var hrs=R(2,6);return{q:'How many minutes are in '+hrs+' hours?',ans:String(hrs*60),choices:numCh(hrs*60)};}
+  if(b==='5-6'){var sh=R(1,6),sm=pick([0,15,30]),dur=pick([45,60,75,90,105,120]);var em=sh*60+sm+dur,eh=Math.floor(em/60),em2=em%60;var anstr=dur<60?(dur+' min'):(Math.floor(dur/60)+' h '+(dur%60?(dur%60+' min'):'00 min'));var pool2=['1 h 00 min','45 min','2 h 00 min','1 h 15 min','30 min','2 h 30 min'];return{q:'A film starts at '+timeStr(sh,sm)+' and ends at '+timeStr(eh,em2)+'.<br>How long is the film?',ans:anstr,choices:strCh(anstr,pool2)};}
+  var sh2=R(7,11),dur2=R(35,95),tot=sh2*60+dur2,an5=tot;return{q:'How many minutes from '+sh2+':00 to '+Math.floor(tot/60)+':'+(tot%60<10?'0':'')+(tot%60)+'?',ans:String(dur2),choices:numCh(dur2)};},
+money:function(b){
+  if(b==='pg-kg'){var a=pick([1,2,5]),c=pick([1,2,5]),an=a+c;return{q:'Rs '+a+' + Rs '+c+' = ?',ans:'Rs '+an,choices:strCh('Rs '+an,['Rs '+(an+1),'Rs '+(an+2),'Rs '+(an+5),'Rs '+(an>1?an-1:an+3)])};}
+  if(b==='1-2'){if(Math.random()<0.5){var a2=pick([10,20,50]),c2=pick([5,10,20]),an2=a2+c2;return{q:'You have a Rs '+a2+' note and a Rs '+c2+' note.<br>How much money do you have?',ans:'Rs '+an2,choices:strCh('Rs '+an2,['Rs '+(an2+10),'Rs '+(an2-5),'Rs '+(an2+20),'Rs '+(an2+5)])};}var price=R(5,45),an3=50-price;return{q:'A pencil costs Rs '+price+'. You pay with Rs 50.<br>How much change do you get?',ans:'Rs '+an3,choices:strCh('Rs '+an3,['Rs '+(an3+5),'Rs '+(an3-5),'Rs '+(an3+10),'Rs '+(price)])};}
+  if(b==='3-4'){var items=[R(20,90),R(30,120),R(15,60)],tot2=items[0]+items[1]+items[2];if(Math.random()<0.5)return{q:'Toys cost Rs '+items[0]+', Rs '+items[1]+' and Rs '+items[2]+'.<br>Total cost?',ans:'Rs '+tot2,choices:strCh('Rs '+tot2,['Rs '+(tot2+10),'Rs '+(tot2-10),'Rs '+(tot2+20),'Rs '+(tot2+5)])};var ch=500-tot2;return{q:'You buy things for Rs '+tot2+' and pay Rs 500.<br>Your change is?',ans:'Rs '+ch,choices:strCh('Rs '+ch,['Rs '+(ch+10),'Rs '+(ch-10),'Rs '+(ch+50),'Rs '+(ch-20)])};}
+  if(b==='5-6'){var n=R(3,9),each=pick([25,40,50,60,80]),tot3=n*each;return{q:n+' notebooks at Rs '+each+' each cost?',ans:'Rs '+tot3,choices:strCh('Rs '+tot3,['Rs '+(tot3+each),'Rs '+(tot3-each),'Rs '+(tot3+10),'Rs '+(tot3+20)])};}
+  var buy=pick([200,250,400,500]),profit=pick([30,50,75,100]);return{q:'Ali buys a bat for Rs '+buy+' and sells it for Rs '+(buy+profit)+'.<br>How much profit does he make?',ans:'Rs '+profit,choices:strCh('Rs '+profit,['Rs '+(profit+10),'Rs '+(profit-10>0?profit-10:profit+20),'Rs '+(profit+25),'Rs '+(profit+50)])};},
+measurement:function(b){
+  if(b==='pg-kg'){var t=pick([['Which animal is the TALLEST?','Giraffe',['Elephant','Cat','Ant']],['Which holds the MOST water?','Bucket',['Cup','Spoon','Teacup']],['Which animal is the SMALLEST?','Ant',['Dog','Mouse','Horse']]]);return{q:t[0],ans:t[1],choices:strCh(t[1],t[2])};}
+  if(b==='1-2'){var t2=pick([['A pencil is about 15 ___ long.','cm',['m','km','L']],['Milk in a bottle is measured in ___','Litres',['cm','kg','metres']],['Your height is measured in ___','cm',['Litres','kg','hours']]]);return{q:t2[0],ans:t2[1],choices:strCh(t2[1],t2[2])};}
+  if(b==='3-4'){var k=R(0,1);if(k===0){var m=R(2,9);return{q:m+' metres = ? centimetres',ans:String(m*100),choices:numCh(m*100)};}var cm=pick([150,200,250,300,350]);return{q:cm+' cm = ? metres',ans:fmt(cm/100),choices:numCh(cm/100,0.5)};}
+  if(b==='5-6'){var k2=R(0,1);if(k2===0){var kg=R(2,9);return{q:kg+' kg = ? grams',ans:String(kg*1000),choices:numCh(kg*1000)};}var L=R(3,12),W=R(2,9);return{q:'Perimeter of a rectangle '+L+' cm by '+W+' cm?',ans:(2*(L+W))+' cm',choices:strCh((2*(L+W))+' cm',[(L+W)+' cm',(L*W)+' cm',(2*(L+W)+4)+' cm',(2*(L+W)-4)+' cm'])};}
+  var L2=R(6,15),W2=R(4,12);if(Math.random()<0.5)return{q:'Area of a rectangle '+L2+' m by '+W2+' m?',ans:(L2*W2)+' m\u00B2',choices:strCh((L2*W2)+' m\u00B2',[(L2+W2)+' m\u00B2',((L2+2)*W2)+' m\u00B2',((L2-1)*W2)+' m\u00B2'])};var km=R(2,9);return{q:km+' km = ? metres',ans:String(km*1000),choices:numCh(km*1000)};},
+integers:function(b){
+  if(b==='3-4'){var t=R(2,15),drop=R(1,t);return{q:'The temperature was '+t+'\u00B0C. It falls by '+drop+' degrees.<br>New temperature?',ans:(t-drop)+'\u00B0C',choices:strCh((t-drop)+'\u00B0C',[(t-drop+2)+'\u00B0C',[(t-drop-2)+'\u00B0C'][0],(t+drop)+'\u00B0C',(t)+'\u00B0C'])};}
+  if(b==='5-6'){var a=R(-9,9),c=R(2,12),an=a+c;if(Math.random()<0.5){an=a-c;return{q:sgn(a)+' \u2212 '+c+' = ?',ans:String(an),choices:numCh(an)};}return{q:sgn(a)+' + '+c+' = ?',ans:String(an),choices:numCh(an)};}
+  var k=R(0,2);
+  if(k===0){var a2=-R(2,9),c2=R(2,9);return{q:sgn(a2)+' \u00D7 '+c2+' = ?',ans:String(a2*c2),choices:numCh(a2*c2)};}
+  if(k===1){var pool=['-8','-3','0','2','-15','5'];var sm=pick(pool);return{q:'Which is the SMALLEST number?',ans:'-15',choices:shuffle(['-15','-8','0','5'])};}
+  var a3=R(-15,5),c3=R(-12,12),an3=a3+c3;return{q:sgn(a3)+' + '+sgn(c3)+' = ?',ans:String(an3),choices:numCh(an3)};},
+'algebra-basics':function(b){
+  if(b==='pg-kg'||b==='1-2'){var a=R(2,9),an=R(2,9);return{q:a+' + ? = '+(a+an),ans:String(an),choices:numCh(an)};}
+  if(b==='3-4'){if(Math.random()<0.5){var f=R(2,9),p=f*R(2,9);return{q:'? \u00D7 '+f+' = '+p,ans:String(p/f),choices:numCh(p/f)};}var a2=R(10,60),an2=R(5,40);return{q:a2+' + ? = '+(a2+an2),ans:String(an2),choices:numCh(an2)};}
+  if(b==='5-6'){if(Math.random()<0.5){var a3=R(2,15),s=a3+R(3,20);return{q:'x + '+a3+' = '+s+'<br>x = ?',ans:String(s-a3),choices:numCh(s-a3)};}var f2=R(2,9),x=R(2,12);return{q:f2+'x = '+(f2*x)+'<br>x = ?',ans:String(x),choices:numCh(x)};}
+  if(Math.random()<0.5){var f3=R(2,6),x2=R(2,12),c=R(1,10),rhs=f3*x2+c;return{q:f3+'x + '+c+' = '+rhs+'<br>x = ?',ans:String(x2),choices:numCh(x2)};}
+  var xv=R(2,9);return{q:'If x = '+xv+', what is 3x + 4?',ans:String(3*xv+4),choices:numCh(3*xv+4)};}
+};
+var TOPIC_LABEL={counting:'Counting',shapes:'Shapes','number-words':'Number Words',addition:'Addition',subtraction:'Subtraction',multiplication:'Multiplication',division:'Division',fractions:'Fractions',decimals:'Decimals',percentages:'Percentages',time:'Time',money:'Money',measurement:'Measurement',integers:'Integers','algebra-basics':'Algebra Basics',mixed:'Mixed Topics'};
+var BAND_LABEL={'pg-kg':'Playgroup\u2013KG','1-2':'Classes 1\u20132','3-4':'Classes 3\u20134','5-6':'Classes 5\u20136','7-8':'Classes 7\u20138'};
+var BAND_TOPICS={'pg-kg':['counting','shapes','number-words','addition','subtraction','money','time','measurement','fractions'],
+'1-2':['counting','shapes','number-words','addition','subtraction','multiplication','division','money','time','measurement','fractions'],
+'3-4':['addition','subtraction','multiplication','division','fractions','decimals','percentages','time','money','measurement','number-words','algebra-basics','integers'],
+'5-6':['addition','subtraction','multiplication','division','fractions','decimals','percentages','time','money','measurement','integers','algebra-basics','number-words'],
+'7-8':['addition','subtraction','multiplication','division','fractions','decimals','percentages','time','money','measurement','integers','algebra-basics','counting']};
+function resolveTopic(band,topic){
+  if(topic&&topic!=='mixed'){
+    if(band==='pg-kg'&&(topic==='decimals'||topic==='percentages'||topic==='integers'))return topic==='percentages'?'fractions':'counting';
+    if(band==='1-2'&&topic==='percentages')return 'fractions';
+    if(band==='1-2'&&topic==='integers')return 'addition';
+    if(band==='1-2'&&topic==='decimals')return 'money';
+    if((band==='pg-kg'||band==='1-2')&&topic==='algebra-basics')return 'algebra-basics';
+    return topic;
+  }
+  return pick(BAND_TOPICS[band]||BAND_TOPICS['3-4']);
+}
+function genQ(band,topic){var t=resolveTopic(band,topic);var f=GEN[t]||GEN.addition;var q=f(band);q.topic=t;return q;}
+/* ================= END ENGINE ================= */
+
+/* ---------- sound (WebAudio, no files) ---------- */
+var AC=null;
+function beep(freq,dur,type,vol,when){try{if(!AC)AC=new (window.AudioContext||window.webkitAudioContext)();var o=AC.createOscillator(),g=AC.createGain();o.type=type||'sine';o.frequency.value=freq;g.gain.setValueAtTime(vol||0.15,AC.currentTime+(when||0));g.gain.exponentialRampToValueAtTime(0.001,AC.currentTime+(when||0)+dur);o.connect(g);g.connect(AC.destination);o.start(AC.currentTime+(when||0));o.stop(AC.currentTime+(when||0)+dur);}catch(e){}}
+function sndGood(){beep(660,0.12,'sine',0.16);beep(880,0.18,'sine',0.16,0.1);}
+function sndBad(){beep(160,0.2,'sawtooth',0.08);}
+function sndWin(){[523,659,784,1046].forEach(function(f,i){beep(f,0.22,'triangle',0.18,i*0.13);});}
+function confetti(){var colors=['#f43f5e','#f59e0b','#10b981','#3b82f6','#8b5cf6','#ec4899'];for(var i=0;i<46;i++){var d=document.createElement('div');d.className='confetti';d.style.left=Math.random()*100+'vw';d.style.background=pick(colors);d.style.animationDuration=(1.2+Math.random()*1.4)+'s';document.body.appendChild(d);setTimeout(function(el){return function(){el.remove();};}(d),3000);}}
+
+/* ---------- animals (SVG) ---------- */
+var ANIMALS={
+Rabbit:{name:'Rabbit',svg:'<svg viewBox="0 0 120 90"><ellipse cx="58" cy="64" rx="34" ry="19" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/><circle cx="92" cy="50" r="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/><ellipse cx="85" cy="20" rx="6" ry="19" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/><ellipse cx="85" cy="22" rx="3" ry="12" fill="#f9a8d4"/><ellipse cx="99" cy="20" rx="6" ry="19" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/><ellipse cx="99" cy="22" rx="3" ry="12" fill="#f9a8d4"/><circle cx="97" cy="48" r="2.6" fill="#1e293b"/><circle cx="107" cy="54" r="2.4" fill="#db2777"/><ellipse cx="25" cy="62" rx="10" ry="7" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><rect x="42" y="78" width="14" height="6" rx="3" fill="#e2e8f0"/><rect x="70" y="78" width="14" height="6" rx="3" fill="#e2e8f0"/></svg>'},
+Turtle:{name:'Turtle',svg:'<svg viewBox="0 0 120 90"><path d="M18 68 a36 26 0 0 1 72 0 z" fill="#22c55e" stroke="#15803d" stroke-width="2.5"/><path d="M30 68 a24 17 0 0 1 48 0 z" fill="#86efac"/><ellipse cx="54" cy="50" rx="7" ry="5" fill="#16a34a"/><ellipse cx="38" cy="58" rx="6" ry="4" fill="#16a34a"/><ellipse cx="70" cy="58" rx="6" ry="4" fill="#16a34a"/><circle cx="98" cy="58" r="11" fill="#a3e635" stroke="#65a30d" stroke-width="2.5"/><circle cx="101" cy="56" r="2.2" fill="#1e293b"/><rect x="26" y="68" width="12" height="7" rx="3" fill="#a3e635"/><rect x="66" y="68" width="12" height="7" rx="3" fill="#a3e635"/></svg>'},
+Cat:{name:'Cat',svg:'<svg viewBox="0 0 120 90"><path d="M22 70 q-14 -4 -10 -22" fill="none" stroke="#f97316" stroke-width="7" stroke-linecap="round"/><ellipse cx="58" cy="64" rx="32" ry="18" fill="#fb923c" stroke="#ea580c" stroke-width="2.5"/><circle cx="90" cy="48" r="17" fill="#fb923c" stroke="#ea580c" stroke-width="2.5"/><polygon points="78,38 80,22 90,32" fill="#fb923c" stroke="#ea580c" stroke-width="2"/><polygon points="94,32 104,22 106,38" fill="#fb923c" stroke="#ea580c" stroke-width="2"/><circle cx="85" cy="46" r="2.6" fill="#1e293b"/><circle cx="97" cy="46" r="2.6" fill="#1e293b"/><path d="M89 54 q3 2 6 0" stroke="#1e293b" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M104 50 l12 -2 M104 56 l12 2 M76 50 l-12 -2 M76 56 l-12 2" stroke="#1e293b" stroke-width="1.6"/><rect x="42" y="78" width="13" height="6" rx="3" fill="#ea580c"/><rect x="68" y="78" width="13" height="6" rx="3" fill="#ea580c"/></svg>'},
+Horse:{name:'Horse',svg:'<svg viewBox="0 0 120 90"><path d="M16 40 q-10 14 -4 30" fill="none" stroke="#92400e" stroke-width="6" stroke-linecap="round"/><rect x="24" y="42" width="52" height="24" rx="11" fill="#b45309" stroke="#92400e" stroke-width="2.5"/><path d="M70 46 L88 20 L100 26 L88 50 Z" fill="#b45309" stroke="#92400e" stroke-width="2.5"/><ellipse cx="97" cy="24" rx="12" ry="7" fill="#b45309" stroke="#92400e" stroke-width="2.5" transform="rotate(28 97 24)"/><path d="M82 14 q-6 12 -2 24" stroke="#78350f" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="99" cy="21" r="2.2" fill="#1e293b"/><rect x="30" y="62" width="7" height="20" rx="3" fill="#92400e"/><rect x="46" y="62" width="7" height="20" rx="3" fill="#92400e"/><rect x="62" y="62" width="7" height="20" rx="3" fill="#92400e"/><rect x="28" y="80" width="11" height="5" rx="2" fill="#451a03"/><rect x="60" y="80" width="11" height="5" rx="2" fill="#451a03"/></svg>'}
+};
+
+/* ---------- game state ---------- */
+var QS=(typeof location!=='undefined')?new URLSearchParams(location.search):new URLSearchParams('');
+var state={band:QS.get('band')||'3-4',topic:QS.get('topic')||'mixed',animal:'Rabbit',you:0,rival:0,score:0,asked:0,lock:false,cur:null,rivalKey:''};
+if(!BAND_LABEL[state.band])state.band='3-4';
+if(!TOPIC_LABEL[state.topic])state.topic='mixed';
+var PRAISE=['Shabash!','Great job!','Super fast!','Well done!','Zabardast!'];
+function $(id){return document.getElementById(id);}
+function setChips(){
+  $('bandChip').textContent=BAND_LABEL[state.band];
+  $('topicChip').textContent='Topic: '+(state.topic==='mixed'?'Mixed Topics':TOPIC_LABEL[state.topic]);
+}
+function buildPickers(){
+  var ar=$('animalRow');ar.innerHTML='';
+  Object.keys(ANIMALS).forEach(function(k){var b=document.createElement('button');b.className='animalbtn'+(k===state.animal?' sel':'');b.innerHTML=ANIMALS[k].svg+'<span>'+ANIMALS[k].name+'</span>';b.onclick=function(){state.animal=k;buildPickers();};ar.appendChild(b);});
+  var br=$('bandRow');br.innerHTML='';
+  Object.keys(BAND_LABEL).forEach(function(b){var btn=document.createElement('button');btn.className='bandbtn'+(b===state.band?' sel':'');btn.textContent=BAND_LABEL[b];btn.onclick=function(){state.band=b;buildPickers();};br.appendChild(btn);});
+  var tr=$('topicRow');tr.innerHTML='';
+  var keys=['mixed'].concat(Object.keys(TOPIC_LABEL).filter(function(k){return k!=='mixed';}));
+  keys.forEach(function(t){var btn=document.createElement('button');btn.className='topicbtn'+(t===state.topic?' sel':'');btn.textContent=TOPIC_LABEL[t];btn.onclick=function(){state.topic=t;buildPickers();setChips();};tr.appendChild(btn);});
+}
+function startGame(){
+  state.you=0;state.rival=0;state.score=0;state.asked=0;state.lock=false;
+  var others=Object.keys(ANIMALS).filter(function(k){return k!==state.animal;});
+  state.rivalKey=pick(others);
+  $('youRacer').innerHTML=ANIMALS[state.animal].svg;
+  $('rivalRacer').innerHTML=ANIMALS[state.rivalKey].svg;
+  $('youName').textContent='You ('+ANIMALS[state.animal].name+')';
+  $('rivalName').textContent='Rival ('+ANIMALS[state.rivalKey].name+')';
+  $('startScreen').classList.add('hidden');$('endScreen').classList.add('hidden');$('gameScreen').classList.remove('hidden');
+  setChips();drawRace();nextQ();
+}
+function drawRace(){
+  $('youRacer').style.left=(Math.min(state.you,100)*0.84)+'%';
+  $('rivalRacer').style.left=(Math.min(state.rival,100)*0.84)+'%';
+  $('youPct').textContent=Math.min(state.you,100);
+  $('rivalPct').textContent=Math.min(state.rival,100);
+  $('scoreVal').textContent=state.score;
+}
+function nextQ(){
+  state.lock=false;state.asked++;
+  state.cur=genQ(state.band,state.topic);
+  $('qCard').innerHTML=state.cur.q;
+  $('msg').textContent='';$('msg').className='msg';
+  var box=$('answers');box.innerHTML='';
+  state.cur.choices.forEach(function(c){
+    var b=document.createElement('button');b.className='ansbtn';b.textContent=c;
+    b.onclick=function(){answer(b,c);};
+    box.appendChild(b);
+  });
+}
+function answer(btn,val){
+  if(state.lock)return;
+  if(val===state.cur.ans){
+    state.lock=true;btn.classList.add('right');sndGood();
+    state.score+=10;state.you+=R(11,15);state.rival+=R(5,8);
+    $('msg').textContent=pick(PRAISE)+' Your '+ANIMALS[state.animal].name+' runs ahead!';
+    $('msg').className='msg';
+    drawRace();
+    setTimeout(function(){if(state.you>=100||state.rival>=100)endGame();else nextQ();},900);
+  }else{
+    btn.classList.add('wrong');btn.disabled=true;sndBad();
+    state.rival+=R(4,6);
+    $('msg').textContent='Oops! The rival runs a little. Try again!';$('msg').className='msg bad';
+    drawRace();
+    if(state.rival>=100)setTimeout(endGame,700);
+  }
+}
+function starStr(n){var s='';for(var i=0;i<3;i++)s+=i<n?'\u2605':'\u2606';return s;}
+function endGame(){
+  $('gameScreen').classList.add('hidden');$('endScreen').classList.remove('hidden');
+  var win=state.you>=state.rival;
+  var margin=state.you-state.rival;
+  var stars=win?(margin>=25?3:2):1;
+  $('endStars').textContent=starStr(stars);
+  if(win){$('endTitle').textContent='You Win the Race!';sndWin();confetti();}
+  else{$('endTitle').textContent='Good Race! The rival was lucky this time.';}
+  $('endText').textContent='Your '+ANIMALS[state.animal].name+' reached '+Math.min(state.you,100)+'% and the '+ANIMALS[state.rivalKey].name+' reached '+Math.min(state.rival,100)+'%. You answered '+state.asked+' questions and scored '+state.score+' points!';
+}
+function init(){
+  var back=QS.get('back');if(back)$('backLink').href=back;
+  buildPickers();setChips();
+  $('startBtn').onclick=startGame;
+  $('againBtn').onclick=startGame;
+  $('changeBtn').onclick=function(){$('endScreen').classList.add('hidden');$('startScreen').classList.remove('hidden');buildPickers();};
+  if(QS.get('band')||QS.get('topic')){startGame();}
+}
+if(typeof document!=='undefined'&&document.getElementById&&document.getElementById('startBtn'))init();
+</script>
+</body>
+</html>

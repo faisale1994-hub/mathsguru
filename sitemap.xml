@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://mathsgurupk.com/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://mathsgurupk.com/</loc></url>
+  <url><loc>https://mathsgurupk.com/maths-9.html</loc></url>
+  <url><loc>https://mathsgurupk.com/maths-10.html</loc></url>
+  <url><loc>https://mathsgurupk.com/maths-11.html</loc></url>
+  <url><loc>https://mathsgurupk.com/maths-12.html</loc></url>
+  <url><loc>https://mathsgurupk.com/statistics.html</loc></url>
+  <url><loc>https://mathsgurupk.com/mcq-book.html</loc></url>
+  <url><loc>https://mathsgurupk.com/quiz.html</loc></url>
+  <url><loc>https://mathsgurupk.com/solver.html</loc></url>
+  <url><loc>https://mathsgurupk.com/ugc-net.html</loc></url>
+  <url><loc>https://mathsgurupk.com/primary.html</loc></url>
 </urlset>

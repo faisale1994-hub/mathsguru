@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kids Maths Games — MathsGuru</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Baloo 2','Comic Sans MS','Chalkboard SE','Segoe UI',sans-serif;background:linear-gradient(180deg,#fef3c7 0%,#fef9c3 40%,#dcfce7 100%);min-height:100vh;color:#1e293b}
+  .hero{text-align:center;padding:34px 16px 8px}
+  .hero h1{font-size:38px;margin:0;color:#6d28d9}
+  .hero p{font-size:19px;color:#475569;max-width:620px;margin:10px auto 0}
+  .mascot{font-size:0;margin:14px auto 0;width:150px}
+  .cards{max-width:1020px;margin:26px auto;padding:0 16px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .card{background:#fff;border-radius:28px;box-shadow:0 10px 0 rgba(0,0,0,.08);padding:22px 20px;text-align:center;text-decoration:none;color:inherit;display:block;transition:transform .15s ease}
+  .card:hover{transform:translateY(-5px)}
+  .card .art{height:130px;display:flex;align-items:center;justify-content:center}
+  .card h2{margin:8px 0 6px;font-size:25px}
+  .card p{color:#475569;font-size:16px;margin:0 0 14px}
+  .play{display:inline-block;color:#fff;font-weight:900;font-size:18px;padding:11px 30px;border-radius:999px}
+  .b1 h2{color:#0369a1}.b1 .play{background:linear-gradient(180deg,#38bdf8,#0284c7);box-shadow:0 5px 0 #075985}
+  .b2 h2{color:#9d174d}.b2 .play{background:linear-gradient(180deg,#f472b6,#db2777);box-shadow:0 5px 0 #9d174d}
+  .b3 h2{color:#166534}.b3 .play{background:linear-gradient(180deg,#4ade80,#16a34a);box-shadow:0 5px 0 #14532d}
+  .bands{margin-top:14px;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+  .bands a{font-size:13.5px;font-weight:800;background:#f1f5f9;color:#334155;border-radius:999px;padding:6px 11px;text-decoration:none}
+  .bands a:hover{background:#e2e8f0}
+  .balloonmini{width:74px;height:92px;border-radius:50% 50% 50% 50%/55% 55% 45% 45%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:24px;font-weight:900;margin:0 4px;box-shadow:inset -8px -8px 0 rgba(0,0,0,.08);animation:bob 2.6s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .pie{width:78px;height:78px;border-radius:50%;border:4px solid #9d174d;background:conic-gradient(#f59e0b 0 50%,#e2e8f0 50% 100%);display:inline-block}
+  .matchchip{display:inline-block;background:#fdf2f8;border:3px solid #f9a8d4;color:#9d174d;font-weight:900;border-radius:14px;padding:9px 13px;margin:0 4px;font-size:19px}
+  .note{max-width:760px;margin:0 auto 44px;background:#fff;border-radius:20px;padding:16px 20px;text-align:center;color:#475569;font-size:16px;box-shadow:0 6px 0 rgba(0,0,0,.06)}
+</style>
+</head>
+<body>
+<div class="hero">
+  <svg class="mascot" viewBox="0 0 120 90"><ellipse cx="58" cy="64" rx="34" ry="19" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/><circle cx="92" cy="50" r="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/><ellipse cx="85" cy="20" rx="6" ry="19" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/><ellipse cx="85" cy="22" rx="3" ry="12" fill="#f9a8d4"/><ellipse cx="99" cy="20" rx="6" ry="19" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/><ellipse cx="99" cy="22" rx="3" ry="12" fill="#f9a8d4"/><circle cx="97" cy="48" r="2.6" fill="#1e293b"/><circle cx="107" cy="54" r="2.4" fill="#db2777"/><ellipse cx="25" cy="62" rx="10" ry="7" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/></svg>
+  <h1>Kids Maths Games</h1>
+  <p>Learn maths by playing! Pop balloons, match cards and race animals — pick your class and a game to start. Shabash, little stars!</p>
+</div>
+
+<div class="cards">
+  <!-- BALLOON POP -->
+  <div class="card b1">
+    <div class="art">
+      <span class="balloonmini" style="background:#f43f5e">7</span>
+      <span class="balloonmini" style="background:#3b82f6;animation-delay:.4s">3</span>
+      <span class="balloonmini" style="background:#10b981;animation-delay:.8s">9</span>
+    </div>
+    <h2>Balloon Pop Maths</h2>
+    <p>A question floats in — pop the balloon with the correct answer! 10 questions, points and stars.</p>
+    <a class="play" href="balloon-pop.html">Play &#9654;</a>
+    <div class="bands">
+      <a href="balloon-pop.html?band=pg-kg">Playgroup–KG</a>
+      <a href="balloon-pop.html?band=1-2">Classes 1–2</a>
+      <a href="balloon-pop.html?band=3-4">Classes 3–4</a>
+      <a href="balloon-pop.html?band=5-6">Classes 5–6</a>
+      <a href="balloon-pop.html?band=7-8">Classes 7–8</a>
+    </div>
+  </div>
+  <!-- DRAG & DROP -->
+  <div class="card b2">
+    <div class="art">
+      <span class="matchchip">7</span>
+      <span style="font-size:26px;color:#db2777;font-weight:900">&#8594;</span>
+      <span class="matchchip">Seven</span>
+      <span class="pie" style="margin-left:8px"></span>
+    </div>
+    <h2>Drag &amp; Drop Matching</h2>
+    <p>Drag each card to its matching friend — numbers to words, shapes to names, sums to answers!</p>
+    <a class="play" href="drag-match.html">Play &#9654;</a>
+    <div class="bands">
+      <a href="drag-match.html?band=pg-kg">Playgroup–KG</a>
+      <a href="drag-match.html?band=1-2">Classes 1–2</a>
+      <a href="drag-match.html?band=3-4">Classes 3–4</a>
+      <a href="drag-match.html?band=5-6">Classes 5–6</a>
+      <a href="drag-match.html?band=7-8">Classes 7–8</a>
+    </div>
+  </div>
+  <!-- ANIMAL RACE -->
+  <div class="card b3">
+    <div class="art">
+      <svg viewBox="0 0 120 90" style="width:130px"><path d="M18 68 a36 26 0 0 1 72 0 z" fill="#22c55e" stroke="#15803d" stroke-width="2.5"/><path d="M30 68 a24 17 0 0 1 48 0 z" fill="#86efac"/><circle cx="98" cy="58" r="11" fill="#a3e635" stroke="#65a30d" stroke-width="2.5"/><circle cx="101" cy="56" r="2.2" fill="#1e293b"/></svg>
+      <span style="font-size:38px">&#127937;</span>
+    </div>
+    <h2>Animal Race Quiz</h2>
+    <p>Pick your animal and race to the flag! Every right answer makes your animal run faster.</p>
+    <a class="play" href="animal-race.html">Play &#9654;</a>
+    <div class="bands">
+      <a href="animal-race.html?band=pg-kg">Playgroup–KG</a>
+      <a href="animal-race.html?band=1-2">Classes 1–2</a>
+      <a href="animal-race.html?band=3-4">Classes 3–4</a>
+      <a href="animal-race.html?band=5-6">Classes 5–6</a>
+      <a href="animal-race.html?band=7-8">Classes 7–8</a>
+    </div>
+  </div>
+</div>
+
+<div class="note">
+  <b>Teachers &amp; parents:</b> every game can open already set to a class and topic — for example
+  <span style="font-family:monospace">balloon-pop.html?band=3-4&amp;topic=multiplication</span> —
+  so each Primary topic page can link straight into its own game. Full details are in the README that travels with these files.
+</div>
+</body>
+</html>

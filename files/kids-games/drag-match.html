@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Drag &amp; Drop Matching — MathsGuru Kids Games</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:none}
+  body{margin:0;font-family:'Baloo 2','Comic Sans MS','Chalkboard SE','Segoe UI',sans-serif;background:linear-gradient(180deg,#fbcfe8 0%,#fce7f3 50%,#fef9c3 100%);min-height:100vh;color:#1e293b}
+  header{display:flex;align-items:center;gap:10px;padding:10px 14px;flex-wrap:wrap}
+  .back{background:#fff;color:#be185d;text-decoration:none;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 3px 0 #f9a8d4;font-size:15px}
+  h1{font-size:24px;margin:0;color:#9d174d;text-shadow:0 2px 0 #fff}
+  .chip{background:#db2777;color:#fff;font-weight:700;padding:6px 14px;border-radius:999px;font-size:14px;box-shadow:0 3px 0 #9d174d}
+  .chip.band{background:#7c3aed;box-shadow:0 3px 0 #4c1d95}
+  .wrap{max-width:880px;margin:0 auto;padding:6px 14px 34px}
+  .hud{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:8px 0 4px}
+  .hud .pill{background:#fff;border-radius:999px;padding:7px 16px;font-weight:800;font-size:16px;box-shadow:0 3px 0 rgba(0,0,0,.08)}
+  .pill.done{color:#15803d}.pill.try{color:#b45309}
+  .hint{text-align:center;font-size:17px;font-weight:700;color:#9d174d;min-height:26px;margin:6px 0 10px}
+  .board{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+  .coltitle{text-align:center;font-weight:900;font-size:18px;color:#6d28d9;margin-bottom:8px}
+  .coltitle.r{color:#be185d}
+  .card{background:#fff;border:3px solid #c4b5fd;border-radius:18px;padding:12px 8px;margin-bottom:12px;text-align:center;font-size:23px;font-weight:900;color:#312e81;cursor:grab;box-shadow:0 5px 0 rgba(109,40,217,.2);user-select:none;-webkit-user-select:none;min-height:64px;display:flex;align-items:center;justify-content:center}
+  .card:active{cursor:grabbing}
+  .card.sel{border-color:#f59e0b;background:#fffbeb;transform:scale(1.03)}
+  .card.gone{visibility:hidden}
+  .card svg.shape{width:56px;height:56px}
+  .card .dots{color:#db2777;letter-spacing:3px;font-size:19px;line-height:1.4;word-break:break-all}
+  .card .pie{width:52px;height:52px;border-radius:50%;border:3px solid #9d174d}
+  .target{background:#fff;border:3px dashed #f472b6;border-radius:18px;padding:10px 8px;margin-bottom:12px;text-align:center;font-size:22px;font-weight:900;color:#9d174d;min-height:118px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px}
+  .target svg.clock{width:62px;height:62px}
+  .target .pie{width:52px;height:52px;border-radius:50%;border:3px solid #9d174d}
+  .target .slot{border:2px dashed #cbd5e1;border-radius:12px;min-height:44px;width:92%;display:flex;align-items:center;justify-content:center;font-size:20px;color:#64748b;background:#f8fafc;padding:4px}
+  .target.done{border:3px solid #22c55e;background:#f0fdf4;animation:cheer .5s ease}
+  .target.done .slot{border-color:#22c55e;background:#dcfce7;color:#14532d}
+  @keyframes cheer{0%{transform:scale(1)}40%{transform:scale(1.06) rotate(-1deg)}100%{transform:scale(1)}}
+  .wobble{animation:wob .45s ease}
+  @keyframes wob{0%,100%{transform:rotate(0)}25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}
+  .screen{background:#fff;border-radius:26px;box-shadow:0 8px 0 rgba(219,39,119,.18);padding:24px 18px;text-align:center;max-width:640px;margin:16px auto}
+  .screen h2{color:#9d174d;margin:4px 0 8px;font-size:28px}
+  .screen p{font-size:17px;color:#475569}
+  .bandrow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+  .bandbtn,.topicbtn{border:3px solid #f9a8d4;background:#fdf2f8;color:#9d174d;font-weight:800;font-size:16px;padding:10px 14px;border-radius:16px;cursor:pointer;font-family:inherit}
+  .bandbtn.sel,.topicbtn.sel{background:#db2777;color:#fff;border-color:#db2777}
+  .bigbtn{background:linear-gradient(180deg,#f59e0b,#f97316);color:#fff;border:none;font-size:22px;font-weight:900;padding:14px 38px;border-radius:999px;cursor:pointer;box-shadow:0 6px 0 #c2410c;font-family:inherit;margin-top:10px}
+  .bigbtn:active{transform:translateY(4px);box-shadow:0 2px 0 #c2410c}
+  .bigstars{font-size:52px;color:#eab308;letter-spacing:8px}
+  .hidden{display:none!important}
+  .confetti{position:fixed;top:-12px;width:10px;height:16px;z-index:60;animation:fall linear forwards;border-radius:2px}
+  @keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+  .dragghost{position:fixed;z-index:55;pointer-events:none;opacity:.95;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" id="backLink" href="games-index.html">&#8592; All Games</a>
+  <h1>&#129513; Drag &amp; Drop Matching</h1>
+  <span class="chip band" id="bandChip"></span>
+  <span class="chip" id="topicChip"></span>
+</header>
+<div class="wrap">
+  <!-- START SCREEN -->
+  <div class="screen" id="startScreen">
+    <h2>Drag each card to its matching friend!</h2>
+    <p>You can <b>drag</b> a card with your finger or mouse — or <b>tap</b> a card, then tap its match.</p>
+    <p style="font-weight:800;color:#7c3aed;margin-bottom:2px">Your Class</p>
+    <div class="bandrow" id="bandRow"></div>
+    <p style="font-weight:800;color:#db2777;margin-bottom:2px">Topic</p>
+    <div class="bandrow" id="topicRow"></div>
+    <button class="bigbtn" id="startBtn">Start Matching &#9654;</button>
+  </div>
+  <!-- GAME SCREEN -->
+  <div id="gameScreen" class="hidden">
+    <div class="hud">
+      <span class="pill done">Matched: <span id="doneVal">0</span> / <span id="totalVal">5</span></span>
+      <span class="pill try">Tries: <span id="tryVal">0</span></span>
+    </div>
+    <div class="hint" id="hint">Drag a card from the left onto its match on the right!</div>
+    <div class="board">
+      <div><div class="coltitle">Cards</div><div id="cardsCol"></div></div>
+      <div><div class="coltitle r">Matches</div><div id="targetsCol"></div></div>
+    </div>
+  </div>
+  <!-- END SCREEN -->
+  <div class="screen hidden" id="endScreen">
+    <div class="bigstars" id="endStars"></div>
+    <h2 id="endTitle">Shabash!</h2>
+    <p id="endText"></p>
+    <button class="bigbtn" id="againBtn">Play Again &#9654;</button>
+    <button class="bigbtn" id="changeBtn" style="background:linear-gradient(180deg,#f472b6,#db2777);box-shadow:0 6px 0 #9d174d">Change Class / Topic</button>
+  </div>
+</div>
+
+<script>
+/* ================= helpers ================= */
+function R(a,b){return Math.floor(Math.random()*(b-a+1))+a;}
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function fmt(n){return String(Math.round(n*100)/100);}
+function gcd(a,b){return b?gcd(b,a%b):a;}
+function frac(n,d){var g=gcd(Math.abs(n),Math.abs(d))||1;return (n/g)+'/'+(d/g);}
+function dots(n){var s='';for(var i=0;i<n;i++)s+='\u25CF';return '<span class="dots">'+s+'</span>';}
+var ONES=['Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen'];
+var TENS=['','','Twenty','Thirty','Forty','Fifty','Sixty','Seventy','Eighty','Ninety'];
+function numWord(n){if(n<20)return ONES[n];if(n<100)return TENS[Math.floor(n/10)]+(n%10?' '+ONES[n%10]:'');if(n<1000)return ONES[Math.floor(n/100)]+' Hundred'+(n%100?' '+numWord(n%100):'');var th=Math.floor(n/1000);return numWord(th)+' Thousand'+(n%1000?' '+numWord(n%1000):'');}
+function timeStr(h,m){var hh=((h+11)%12)+1;return hh+':'+(m<10?'0':'')+m;}
+function clockSVG(h,m){var ha=(h%12)*30+m*0.5,ma=m*6;return '<svg viewBox="0 0 100 100" class="clock"><circle cx="50" cy="50" r="46" fill="#ffffff" stroke="#7c3aed" stroke-width="5"/><line x1="50" y1="50" x2="50" y2="27" stroke="#1e293b" stroke-width="5" stroke-linecap="round" transform="rotate('+ha+' 50 50)"/><line x1="50" y1="50" x2="50" y2="16" stroke="#db2777" stroke-width="3" stroke-linecap="round" transform="rotate('+ma+' 50 50)"/><circle cx="50" cy="50" r="4" fill="#1e293b"/></svg>';}
+var SHAPE_COLORS=['#f43f5e','#f59e0b','#10b981','#3b82f6','#8b5cf6','#ec4899'];
+function shapeSVG(name,color){color=color||pick(SHAPE_COLORS);var inner='';
+  switch(name){
+    case 'Circle': inner='<circle cx="50" cy="50" r="38" fill="'+color+'"/>';break;
+    case 'Square': inner='<rect x="14" y="14" width="72" height="72" rx="8" fill="'+color+'"/>';break;
+    case 'Rectangle': inner='<rect x="6" y="26" width="88" height="48" rx="8" fill="'+color+'"/>';break;
+    case 'Triangle': inner='<polygon points="50,10 92,86 8,86" fill="'+color+'"/>';break;
+    case 'Oval': inner='<ellipse cx="50" cy="50" rx="42" ry="28" fill="'+color+'"/>';break;
+    case 'Diamond': inner='<polygon points="50,6 90,50 50,94 10,50" fill="'+color+'"/>';break;
+    case 'Star': inner='<polygon points="50,4 62,37 97,37 69,58 79,92 50,71 21,92 31,58 3,37 38,37" fill="'+color+'"/>';break;
+    case 'Pentagon': inner='<polygon points="50,6 95,39 78,90 22,90 5,39" fill="'+color+'"/>';break;
+    case 'Hexagon': inner='<polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="'+color+'"/>';break;
+    case 'Heart': inner='<path d="M50 86 C20 62 8 44 8 29 C8 14 20 6 32 6 C41 6 48 11 50 18 C52 11 59 6 68 6 C80 6 92 14 92 29 C92 44 80 62 50 86Z" fill="'+color+'"/>';break;
+  }
+  return '<svg viewBox="0 0 100 100" class="shape">'+inner+'</svg>';}
+var SHAPE_NAMES=['Circle','Square','Triangle','Rectangle','Oval','Diamond','Star','Pentagon','Hexagon','Heart'];
+var SHAPE_SIDES={Triangle:3,Square:4,Rectangle:4,Pentagon:5,Hexagon:6,Diamond:4};
+function pieHTML(n,d){var pct=Math.round(n/d*100);return '<span class="pie" style="background:conic-gradient(#f59e0b 0 '+pct+'%, #e2e8f0 '+pct+'% 100%)"></span>';}
+
+/* ================= PAIRS ENGINE =================
+   Each generator returns exactly 5 pairs: [{left:HTML, right:HTML}] with unique lefts and rights. */
+function distinctNums(count,min,max){var s={};while(Object.keys(s).length<count)s[R(min,max)]=1;return Object.keys(s).map(Number);}
+function arithPairs(band,op){
+  var pairs=[],seen={},guard=0;
+  while(pairs.length<5&&guard++<200){
+    var x,y,expr,ans;
+    if(op==='add'){x=band==='pg-kg'?R(1,6):band==='1-2'?R(3,40):band==='3-4'?R(15,200):R(60,600);y=band==='pg-kg'?R(1,6):band==='1-2'?R(3,30):band==='3-4'?R(15,150):R(60,500);expr=x+' + '+y;ans=x+y;}
+    else if(op==='sub'){x=band==='pg-kg'?R(4,10):band==='1-2'?R(10,50):band==='3-4'?R(40,300):R(200,900);y=R(1,x-1);expr=x+' \u2212 '+y;ans=x-y;}
+    else if(op==='mul'){if(band==='pg-kg'||band==='1-2'){x=pick([2,3,5,10]);y=R(2,9);}else if(band==='3-4'){x=R(2,12);y=R(2,9);}else{x=R(3,15);y=R(3,12);}expr=x+' \u00D7 '+y;ans=x*y;}
+    else{d=pick(band==='pg-kg'||band==='1-2'?[2,5,10]:[3,4,6,7,8,9,11,12]);var q=band==='pg-kg'?R(1,5):R(2,12);x=d*q;expr=x+' \u00F7 '+d;ans=q;}
+    if(seen[ans])continue;seen[ans]=1;pairs.push({left:expr,right:String(ans)});
+  }
+  return pairs;
+}
+var PAIRGEN={
+counting:function(b){
+  if(b==='pg-kg'||b==='1-2'){var max=b==='pg-kg'?10:20;return distinctNums(5,2,max).map(function(n){return{left:String(n),right:dots(n)};});}
+  if(b==='3-4'){var pairs=[],seen={},guard=0,steps=[2,3,4,5,6,7,8,9,10];while(pairs.length<5&&guard++<300){var st=pick(steps),s=R(1,20),ans=s+3*st;if(seen[ans])continue;seen[ans]=1;pairs.push({left:s+', '+(s+st)+', '+(s+2*st)+', ?',right:String(ans)});}return pairs;}
+  var bases=distinctNums(5,2,9);return bases.map(function(n){return{left:'Next square after '+n*n,right:String((n+1)*(n+1))};});},
+shapes:function(b){
+  var names=shuffle(SHAPE_NAMES).slice(0,5);
+  if(b==='pg-kg'||b==='1-2')return names.map(function(nm){return{left:shapeSVG(nm),right:nm};});
+  var polys=shuffle(Object.keys(SHAPE_SIDES)).slice(0,5);
+  return polys.map(function(nm){return{left:shapeSVG(nm),right:nm+' \u2014 '+SHAPE_SIDES[nm]+' sides'};});},
+'number-words':function(b){
+  var max={'pg-kg':10,'1-2':99,'3-4':999,'5-6':9999,'7-8':99999}[b];
+  return distinctNums(5,b==='pg-kg'?1:11,max).map(function(n){return{left:String(n),right:numWord(n)};});},
+addition:function(b){return arithPairs(b,'add');},
+subtraction:function(b){return arithPairs(b,'sub');},
+multiplication:function(b){return arithPairs(b,'mul');},
+division:function(b){return arithPairs(b,'div');},
+fractions:function(b){
+  var set=[[1,2],[1,4],[3,4],[1,3],[2,3],[1,5],[2,5],[3,5],[4,5],[1,6],[5,6],[1,8]];
+  var chosen=shuffle(set).slice(0,5);
+  if(b==='5-6'||b==='7-8'){var exact=[[1,2,'0.5'],[1,4,'0.25'],[3,4,'0.75'],[1,5,'0.2'],[2,5,'0.4'],[3,5,'0.6'],[4,5,'0.8'],[1,8,'0.125'],[3,8,'0.375'],[5,8,'0.625'],[7,8,'0.875'],[1,10,'0.1']];return shuffle(exact).slice(0,5).map(function(f){return{left:frac(f[0]*2,f[1]*2),right:f[2]};});}
+  return chosen.map(function(f){return{left:frac(f[0],f[1]),right:pieHTML(f[0],f[1])};});},
+decimals:function(b){
+  var set=[['0.5','1/2'],['0.25','1/4'],['0.75','3/4'],['0.2','1/5'],['0.4','2/5'],['0.1','1/10'],['0.125','1/8'],['0.6','3/5']];
+  return shuffle(set).slice(0,5).map(function(p){return{left:p[0],right:p[1]};});},
+percentages:function(b){
+  var set=[['50%','1/2'],['25%','1/4'],['75%','3/4'],['20%','1/5'],['10%','1/10'],['40%','2/5'],['60%','3/5'],['100%','1']];
+  return shuffle(set).slice(0,5).map(function(p){return{left:p[0],right:p[1]};});},
+time:function(b){
+  var pairs=[],seen={},guard=0;
+  while(pairs.length<5&&guard++<100){
+    var h=R(1,12),m=b==='pg-kg'?0:pick([0,15,30,45]);var key=h+':'+m;if(seen[key])continue;seen[key]=1;
+    pairs.push({left:clockSVG(h,m),right:timeStr(h,m)});
+  }
+  return pairs;},
+money:function(b){
+  var pairs=[],seen={},guard=0;var coins=b==='pg-kg'?[1,2,5]:b==='1-2'?[5,10,20,50]:[10,20,50,100,500];
+  while(pairs.length<5&&guard++<200){
+    var a=pick(coins),c=pick(coins),tot=a+c;if(seen[tot])continue;seen[tot]=1;
+    pairs.push({left:'Rs '+a+' + Rs '+c,right:'Rs '+tot});
+  }
+  return pairs;},
+measurement:function(b){
+  var set=[['100 cm','1 m'],['1000 g','1 kg'],['1000 mL','1 L'],['60 minutes','1 hour'],['7 days','1 week'],['12 months','1 year'],['1000 m','1 km'],['60 seconds','1 minute']];
+  return shuffle(set).slice(0,5).map(function(p){return{left:p[0],right:p[1]};});},
+integers:function(b){
+  var pairs=[],seen={},guard=0;
+  while(pairs.length<5&&guard++<200){
+    var a=R(-9,9),c=R(2,12),ans,expr;
+    if(Math.random()<0.5){ans=a+c;expr=a+' + '+c;}else{ans=a-c;expr=a+' \u2212 '+c;}
+    expr=expr.replace('-','\u2212');
+    if(seen[ans])continue;seen[ans]=1;pairs.push({left:expr,right:String(ans)});
+  }
+  return pairs;},
+'algebra-basics':function(b){
+  var pairs=[],seen={},guard=0;
+  while(pairs.length<5&&guard++<200){
+    var x,left;
+    if(b==='pg-kg'||b==='1-2'){var a=R(2,9);x=R(2,9);left=a+' + ? = '+(a+x);}
+    else if(b==='3-4'){var a2=R(3,15);x=R(3,15);left='x + '+a2+' = '+(a2+x);}
+    else{var f=R(2,9);x=R(2,12);left=f+'x = '+(f*x);}
+    if(seen[x])continue;seen[x]=1;pairs.push({left:left,right:'x = '+x});
+  }
+  return pairs;}
+};
+var TOPIC_LABEL={counting:'Counting',shapes:'Shapes','number-words':'Number Words',addition:'Addition',subtraction:'Subtraction',multiplication:'Multiplication',division:'Division',fractions:'Fractions',decimals:'Decimals',percentages:'Percentages',time:'Time',money:'Money',measurement:'Measurement',integers:'Integers','algebra-basics':'Algebra Basics',mixed:'Mixed Topics'};
+var BAND_LABEL={'pg-kg':'Playgroup\u2013KG','1-2':'Classes 1\u20132','3-4':'Classes 3\u20134','5-6':'Classes 5\u20136','7-8':'Classes 7\u20138'};
+var BAND_TOPICS={'pg-kg':['counting','shapes','number-words','addition','subtraction','money','time','fractions'],
+'1-2':['counting','shapes','number-words','addition','subtraction','multiplication','division','money','time','fractions'],
+'3-4':['addition','subtraction','multiplication','division','fractions','decimals','percentages','time','money','measurement','number-words','algebra-basics'],
+'5-6':['addition','subtraction','multiplication','division','fractions','decimals','percentages','time','money','measurement','integers','algebra-basics'],
+'7-8':['addition','subtraction','multiplication','division','fractions','decimals','percentages','time','money','measurement','integers','algebra-basics']};
+function resolvePairTopic(band,topic){
+  if(topic&&topic!=='mixed'){
+    if(band==='pg-kg'){
+      if(topic==='decimals'||topic==='percentages')return 'fractions';
+      if(topic==='integers')return 'addition';
+      if(topic==='measurement')return 'shapes';
+    }
+    if(band==='1-2'){
+      if(topic==='decimals')return 'money';
+      if(topic==='percentages')return 'fractions';
+      if(topic==='integers')return 'addition';
+    }
+    if(band==='3-4'&&topic==='integers')return 'subtraction';
+    return topic;
+  }
+  return pick(BAND_TOPICS[band]||BAND_TOPICS['3-4']);
+}
+function genPairs(band,topic){var t=resolvePairTopic(band,topic);var f=PAIRGEN[t]||PAIRGEN.addition;var p=f(band);p.topic=t;return p;}
+/* ================= END PAIRS ENGINE ================= */
+
+/* ---------- sound ---------- */
+var AC=null;
+function beep(freq,dur,type,vol,when){try{if(!AC)AC=new (window.AudioContext||window.webkitAudioContext)();var o=AC.createOscillator(),g=AC.createGain();o.type=type||'sine';o.frequency.value=freq;g.gain.setValueAtTime(vol||0.15,AC.currentTime+(when||0));g.gain.exponentialRampToValueAtTime(0.001,AC.currentTime+(when||0)+dur);o.connect(g);g.connect(AC.destination);o.start(AC.currentTime+(when||0));o.stop(AC.currentTime+(when||0)+dur);}catch(e){}}
+function sndGood(){beep(660,0.12,'sine',0.16);beep(880,0.18,'sine',0.16,0.1);}
+function sndBad(){beep(160,0.2,'sawtooth',0.08);}
+function sndWin(){[523,659,784,1046].forEach(function(f,i){beep(f,0.22,'triangle',0.18,i*0.13);});}
+function confetti(){var colors=['#f43f5e','#f59e0b','#10b981','#3b82f6','#8b5cf6','#ec4899'];for(var i=0;i<40;i++){var d=document.createElement('div');d.className='confetti';d.style.left=Math.random()*100+'vw';d.style.background=pick(colors);d.style.animationDuration=(1.2+Math.random()*1.4)+'s';document.body.appendChild(d);setTimeout(function(el){return function(){el.remove();};}(d),3000);}}
+
+/* ---------- game ---------- */
+var QS=(typeof location!=='undefined')?new URLSearchParams(location.search):new URLSearchParams('');
+var state={band:QS.get('band')||'3-4',topic:QS.get('topic')||'mixed',matched:0,total:5,wrong:0,selCard:null,pairs:[]};
+if(!BAND_LABEL[state.band])state.band='3-4';
+if(!TOPIC_LABEL[state.topic])state.topic='mixed';
+function $(id){return document.getElementById(id);}
+function setChips(){
+  $('bandChip').textContent=BAND_LABEL[state.band];
+  $('topicChip').textContent='Topic: '+(state.topic==='mixed'?'Mixed Topics':TOPIC_LABEL[state.topic]);
+}
+function buildPickers(){
+  var br=$('bandRow');br.innerHTML='';
+  Object.keys(BAND_LABEL).forEach(function(b){var btn=document.createElement('button');btn.className='bandbtn'+(b===state.band?' sel':'');btn.textContent=BAND_LABEL[b];btn.onclick=function(){state.band=b;buildPickers();};br.appendChild(btn);});
+  var tr=$('topicRow');tr.innerHTML='';
+  var keys=['mixed'].concat(Object.keys(TOPIC_LABEL).filter(function(k){return k!=='mixed';}));
+  keys.forEach(function(t){var btn=document.createElement('button');btn.className='topicbtn'+(t===state.topic?' sel':'');btn.textContent=TOPIC_LABEL[t];btn.onclick=function(){state.topic=t;buildPickers();setChips();};tr.appendChild(btn);});
+}
+function startGame(){
+  state.matched=0;state.wrong=0;state.selCard=null;
+  state.pairs=genPairs(state.band,state.topic);
+  state.total=state.pairs.length;
+  $('startScreen').classList.add('hidden');$('endScreen').classList.add('hidden');$('gameScreen').classList.remove('hidden');
+  setChips();$('doneVal').textContent='0';$('totalVal').textContent=state.total;$('tryVal').textContent='0';
+  $('hint').textContent='Drag a card from the left onto its match on the right!';
+  var cc=$('cardsCol');cc.innerHTML='';
+  var tc=$('targetsCol');tc.innerHTML='';
+  var leftOrder=shuffle(state.pairs.map(function(p,i){return i;}));
+  var rightOrder=shuffle(state.pairs.map(function(p,i){return i;}));
+  leftOrder.forEach(function(i){
+    var card=document.createElement('div');card.className='card';card.dataset.key=i;card.innerHTML=state.pairs[i].left;
+    attachDrag(card);cc.appendChild(card);
+  });
+  rightOrder.forEach(function(i){
+    var t=document.createElement('div');t.className='target';t.dataset.key=i;
+    t.innerHTML='<div>'+state.pairs[i].right+'</div><div class="slot">Drop here</div>';
+    t.addEventListener('click',function(){if(state.selCard)attemptMatch(state.selCard,t);});
+    tc.appendChild(t);
+  });
+}
+function selectCard(card){
+  if(state.selCard)state.selCard.classList.remove('sel');
+  state.selCard=card;card.classList.add('sel');
+  $('hint').textContent='Now tap the matching box on the right!';
+}
+function attemptMatch(card,target){
+  if(target.classList.contains('done')||card.classList.contains('gone'))return;
+  if(card.dataset.key===target.dataset.key){
+    target.classList.add('done');
+    target.querySelector('.slot').innerHTML=card.innerHTML;
+    card.classList.add('gone');card.classList.remove('sel');
+    if(state.selCard===card)state.selCard=null;
+    state.matched++;$('doneVal').textContent=state.matched;
+    sndGood();
+    $('hint').textContent=pick(['Shabash! Correct match!','Great job!','Super matching!','Zabardast!']);
+    if(state.matched>=state.total)setTimeout(endGame,650);
+  }else{
+    state.wrong++;$('tryVal').textContent=state.wrong;
+    sndBad();
+    target.classList.remove('wobble');void target.offsetWidth;target.classList.add('wobble');
+    card.classList.remove('wobble');void card.offsetWidth;card.classList.add('wobble');
+    $('hint').textContent='Not that one — try again!';
+  }
+}
+/* pointer drag (mouse + touch) */
+function attachDrag(card){
+  var startX=0,startY=0,dragging=false,ghost=null,offX=0,offY=0;
+  card.addEventListener('pointerdown',function(e){
+    if(card.classList.contains('gone'))return;
+    startX=e.clientX;startY=e.clientY;dragging=false;
+    var rect=card.getBoundingClientRect();offX=e.clientX-rect.left;offY=e.clientY-rect.top;
+    function move(ev){
+      if(!dragging&&Math.hypot(ev.clientX-startX,ev.clientY-startY)>7){
+        dragging=true;
+        ghost=card.cloneNode(true);ghost.classList.add('dragghost');ghost.classList.remove('sel');
+        ghost.style.width=rect.width+'px';ghost.style.left=rect.left+'px';ghost.style.top=rect.top+'px';
+        document.body.appendChild(ghost);
+      }
+      if(dragging&&ghost){ghost.style.left=(ev.clientX-offX)+'px';ghost.style.top=(ev.clientY-offY)+'px';}
+    }
+    function up(ev){
+      document.removeEventListener('pointermove',move);document.removeEventListener('pointerup',up);
+      if(dragging&&ghost){
+        ghost.remove();ghost=null;
+        var el=document.elementFromPoint(ev.clientX,ev.clientY);
+        var target=el?el.closest('.target'):null;
+        if(target)attemptMatch(card,target);
+      }else{
+        selectCard(card);
+      }
+    }
+    document.addEventListener('pointermove',move);
+    document.addEventListener('pointerup',up);
+  });
+}
+function starStr(n){var s='';for(var i=0;i<3;i++)s+=i<n?'\u2605':'\u2606';return s;}
+function endGame(){
+  $('gameScreen').classList.add('hidden');$('endScreen').classList.remove('hidden');
+  var stars=state.wrong===0?3:(state.wrong<=3?2:1);
+  $('endStars').textContent=starStr(stars);
+  $('endTitle').textContent=stars===3?'Shabash! Perfect Matching!':(stars===2?'Well done! All matched!':'Good job! You matched them all!');
+  $('endText').textContent='You matched all '+state.total+' pairs with only '+state.wrong+' wrong tries. Keep it up!';
+  sndWin();confetti();
+}
+function init(){
+  var back=QS.get('back');if(back)$('backLink').href=back;
+  buildPickers();setChips();
+  $('startBtn').onclick=startGame;
+  $('againBtn').onclick=startGame;
+  $('changeBtn').onclick=function(){$('endScreen').classList.add('hidden');$('startScreen').classList.remove('hidden');buildPickers();};
+  if(QS.get('band')||QS.get('topic')){startGame();}
+}
+if(typeof document!=='undefined'&&document.getElementById&&document.getElementById('startBtn'))init();
+</script>
+</body>
+</html>
