@@ -885,3 +885,11 @@ a.oxf-card { text-decoration: none; color: inherit; }
   .mg-course-card.mg-book { display: block; }
   .mg-course-card.mg-book .mg-start { margin-top: 12px; }
 }
+
+/* 2026-12-14: Oxford chapter cards carry a "🎮 Play MCQ Game" pill next to
+   the Open pill (Sunny: chapter-wise MCQ games). The two pills stack in an
+   actions column on the right of the card body; the game pill uses the
+   amber CTA gradient of the Violet & Amber theme. */
+.oxf-actions { flex: none; display: flex; flex-direction: column; gap: 8px; align-items: stretch; }
+.open-pill.game-pill { background: linear-gradient(135deg, #fbbf24, #f59e0b); color: #3a2503; justify-content: center; box-shadow: 0 3px 8px -2px rgba(245, 158, 11, .55); }
+.open-pill.game-pill:hover { background: linear-gradient(135deg, #f59e0b, #d97706); }
