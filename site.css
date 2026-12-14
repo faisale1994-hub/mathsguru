@@ -874,3 +874,14 @@ body.gate-cover #frontTeaser { display: block; }
 .mg-course-card.mg-soon:hover .mg-soon-pill { background: #ffffff; color: var(--c-deep); }
 .mg-menu-account .user-chip { flex: 1 1 100%; justify-content: space-between; }
 .mg-menu-account .user-chip button { white-space: nowrap; flex: 0 0 auto; }
+
+/* 2026-12-14 (Sunny): each Oxford book gets its own page (oxford-d1.html,
+   oxford-d2.html) and a book-cover icon (assets/oxford/book-dN.svg), shown
+   on the home course list and on the oxford.html book-choice hub. */
+.mg-book-art { display: block; width: 100%; height: auto; aspect-ratio: 8 / 3; object-fit: cover; border-radius: 12px; margin-bottom: 10px; background: #efe7fd; }
+a.oxf-card { text-decoration: none; color: inherit; }
+.oxf-soon-pill { flex: none; font-weight: 700; font-size: .88rem; padding: 7px 18px; border-radius: 999px; min-height: 2.25rem; display: inline-flex; align-items: center; border: 2px dashed #c9b8f5; color: #6d28d9; background: #ffffff; font-family: inherit; }
+@media (max-width: 640px) {
+  .mg-course-card.mg-book { display: block; }
+  .mg-course-card.mg-book .mg-start { margin-top: 12px; }
+}
