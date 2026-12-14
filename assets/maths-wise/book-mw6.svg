@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Maths Wise Book 6 cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9d174d"/><stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <circle cx="712" cy="26" r="120" fill="#fff" opacity="0.08"/>
+  <circle cx="60" cy="300" r="130" fill="#fff" opacity="0.06"/>
+  <circle cx="468" cy="238" r="54" fill="#fbbf24" opacity="0.16"/>
+  <g>
+    <rect x="34" y="26" width="356" height="248" rx="20" fill="#ffffff" opacity="0.12"/>
+    <rect x="34" y="26" width="356" height="248" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="60" y="26" width="3" height="248" fill="#ffffff" opacity="0.25"/>
+    <text x="88" y="118" font-size="44" font-weight="900" fill="#ffffff" font-family="Verdana, Geneva, sans-serif">MATHS</text>
+    <text x="88" y="168" font-size="44" font-weight="900" fill="#ffffff" font-family="Verdana, Geneva, sans-serif">WISE</text>
+    <text x="88" y="216" font-size="30" font-weight="700" fill="#fbbf24" font-family="Verdana, Geneva, sans-serif">BOOK 6</text>
+  </g>
+  <g transform="translate(498,30)"><path d="M15 105 H265 M15 105 l12 -8 v16 Z M265 105 l-12 -8 v16 Z" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M55 92 v26 M95 92 v26 M135 92 v26 M175 92 v26 M215 92 v26" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="55" y="78" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Verdana, sans-serif">−6</text><text x="95" y="78" font-size="22" font-weight="700" fill="#fbbf24" text-anchor="middle" font-family="Verdana, sans-serif">−3</text><text x="135" y="78" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Verdana, sans-serif">0</text><text x="175" y="78" font-size="22" font-weight="700" fill="#fbbf24" text-anchor="middle" font-family="Verdana, sans-serif">+3</text><text x="215" y="78" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Verdana, sans-serif">+6</text><text x="140" y="168" font-size="30" font-weight="700" fill="#fbbf24" text-anchor="middle" font-family="Verdana, sans-serif">−5 + 8 = 3</text><text x="140" y="218" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Verdana, sans-serif">integers</text></g>
+</svg>
