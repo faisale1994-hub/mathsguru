@@ -832,3 +832,20 @@ body.gate-cover #frontTeaser { display: block; }
 .mg-play { display: inline-block; background: linear-gradient(180deg, #fbbf24, #f59e0b); color: #451a03; font-weight: 800; padding: 8px 15px; border-radius: 999px; border: 1.5px solid #d97706; box-shadow: 0 2px 0 #b45309; text-decoration: none; white-space: nowrap; transition: transform .15s ease, filter .15s ease, box-shadow .15s ease; }
 .mg-play:hover { filter: brightness(1.05); transform: translateY(-2px); box-shadow: 0 4px 0 #b45309; }
 .mg-play-soon { background: #f1f0f5; border-color: #e3e0ec; color: #8a8496; box-shadow: none; }
+
+/* ---------- Oxford Syllabus (NSM D1) — added 2026-12-14 ----------
+   Chapter cards for oxford.html: each chapter has its own banner
+   display picture (assets/oxford/art/chNN.svg) and a small topic icon.
+   The solutions open in the PDF reader in VIEW-ONLY mode (the
+   data-view-only handling in app.js): no download or share buttons. */
+.oxf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 18px; margin-top: 24px; }
+.oxf-card { background: #ffffff; border: 1.5px solid #e7defa; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 20px -10px rgba(43, 33, 64, .18); display: flex; flex-direction: column; transition: transform .18s ease, box-shadow .18s ease; }
+.oxf-card:hover { transform: translateY(-3px); box-shadow: 0 16px 28px -12px rgba(43, 33, 64, .26); }
+.oxf-banner { display: block; width: 100%; height: auto; aspect-ratio: 8 / 3; object-fit: cover; background: #efe7fd; }
+.oxf-body { display: flex; align-items: center; gap: 12px; padding: 14px 16px 16px; }
+.oxf-ico { flex: none; width: 46px; height: 46px; border-radius: 14px; background: #f1eafb; color: #6d28d9; display: grid; place-items: center; }
+.oxf-ico svg { width: 26px; height: 26px; }
+.oxf-text { flex: 1; min-width: 0; }
+.oxf-text h3 { font-size: 1.02rem; font-weight: 800; color: var(--ink); margin: 0; line-height: 1.3; }
+.oxf-text p { margin: 3px 0 0; font-size: .86rem; color: var(--ink-soft); }
+.oxf-text p b { color: #b45309; }

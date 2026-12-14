@@ -5937,14 +5937,30 @@
           }
         });
       }
-      function showAssetPdfPanel(title, url, filename) {
+      function showAssetPdfPanel(title, url, filename, viewOnly) {
         var panel = ensurePdfPanel();
         panel.querySelector("#pdfPanelTitle").textContent = title;
         var dl = panel.querySelector("#pdfPanelDownload");
-        dl.href = url; dl.setAttribute("download", filename); dl.style.display = "";
         var dlTop = panel.querySelector("#pdfPanelDownloadTop");
-        dlTop.href = url; dlTop.setAttribute("download", filename); dlTop.style.display = "";
-        pdfCurrent = { kind: "url", url: url, filename: filename };
+        var shareBtn = panel.querySelector("#pdfPanelShare");
+        if (viewOnly) {
+          /* View-only files (the Oxford NSM D1 solutions — Sunny's
+             no-download rule, 2026-12-14): the reader shows the pages
+             only. Both Download buttons and the Share / Save button are
+             hidden, their hrefs are removed, and no download source is
+             wired up (pdfCurrent stays null), so the ad-gated download
+             flow can never start for these files. Any other PDF opened
+             later restores the buttons in the else branch below. */
+          dl.style.display = "none"; dl.removeAttribute("href"); dl.removeAttribute("download");
+          dlTop.style.display = "none"; dlTop.removeAttribute("href"); dlTop.removeAttribute("download");
+          if (shareBtn) shareBtn.style.display = "none";
+          pdfCurrent = null;
+        } else {
+          dl.href = url; dl.setAttribute("download", filename); dl.style.display = "";
+          dlTop.href = url; dlTop.setAttribute("download", filename); dlTop.style.display = "";
+          if (shareBtn) shareBtn.style.display = navigator.share ? "" : "none";
+          pdfCurrent = { kind: "url", url: url, filename: filename };
+        }
         panel.querySelector("#pdfPanelDlStatus").textContent = "";
         var pre = panel.querySelector("#pdfPanelText");
         pre.style.display = "none"; pre.textContent = "";
@@ -5957,6 +5973,7 @@
         var token = ++pdfRenderToken;
         viewer.innerHTML = '<p class="pdf-viewer-status">Loading the PDF… a big book can take a few seconds.</p>';
         var failMsg = '<p class="pdf-viewer-status">This file could not be loaded. Please check your internet connection and try again, or tap <b>Download PDF</b> below to save the file and open it in your phone\'s PDF app.</p>';
+        if (viewOnly) failMsg = '<p class="pdf-viewer-status">This file could not be loaded. Please check your internet connection and try again.</p>';
         loadPdfJs(function (ok) {
           if (token !== pdfRenderToken || !panel.classList.contains("open")) return;
           if (!ok || !window.pdfjsLib) { viewer.innerHTML = failMsg; return; }
@@ -6327,7 +6344,7 @@
         if (!b) return;
         var url = b.getAttribute("data-view-pdf");
         var title = b.getAttribute("data-view-title") || "MathsGuru PDF";
-        showAssetPdfPanel(title, url, url.split("/").pop());
+        showAssetPdfPanel(title, url, url.split("/").pop(), b.hasAttribute("data-view-only"));
       });
 
       document.addEventListener("click", function (ev) {
