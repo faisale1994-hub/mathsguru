@@ -388,6 +388,52 @@
             </article>
           </div>
         </section>
+<section class="block" id="account" aria-labelledby="account-heading">
+          <div class="sec-head">
+            <h2 id="account-heading">Create your MathsGuru account</h2>
+            <p>Sign up free to keep your maths practice in one place. Already have an account? Log in below.</p>
+          </div>
+          <div class="auth-card">
+            <div class="auth-logo" aria-hidden="true"><span class="auth-logo-mark">∑</span><span class="auth-logo-text">MathsGuru</span></div>
+            <div class="auth-tabs" role="tablist" aria-label="Account">
+              <button type="button" role="tab" id="tabSignup" aria-selected="true">Sign Up</button>
+              <button type="button" role="tab" id="tabLogin" aria-selected="false">Sign In</button>
+            </div>
+
+            <form class="auth-form" id="signupForm" novalidate>
+              <h3 class="auth-screen-title">SIGN UP</h3>
+              <label>Name
+                <input type="text" id="suName" autocomplete="name" placeholder="e.g. Ali Khan" />
+              </label>
+              <label>Email / Username
+                <input type="email" id="suEmail" autocomplete="email" placeholder="you@example.com" />
+              </label>
+              <label>Password
+                <input type="password" id="suPassword" autocomplete="new-password" placeholder="At least 6 characters" />
+              </label>
+              <div class="auth-msg" id="signupMsg" aria-live="polite"></div>
+              <button class="btn primary auth-submit" type="submit">Sign Up</button>
+              <p class="auth-switch">Already have an account? <a href="#account" id="toLoginLink">Sign In</a></p>
+            </form>
+
+            <form class="auth-form" id="loginForm" hidden novalidate>
+              <h3 class="auth-screen-title">SIGN IN</h3>
+              <label>Username
+                <input type="email" id="liEmail" autocomplete="email" placeholder="you@example.com" />
+              </label>
+              <label>Password
+                <input type="password" id="liPassword" autocomplete="current-password" placeholder="Your password" />
+              </label>
+              <div class="remember-row">
+                <label class="remember"><input type="checkbox" id="rememberMe" /> Remember Me</label>
+                <a href="#account" id="forgotLink">Forgot Password?</a>
+              </div>
+              <div class="auth-msg" id="loginMsg" aria-live="polite"></div>
+              <button class="btn primary auth-submit" type="submit">Sign In</button>
+              <p class="auth-switch">Don&rsquo;t have an account? <a href="#account" id="toSignupLink">Sign Up</a></p>
+            </form>
+          </div>
+        </section>
         <section class="block" id="faq" aria-labelledby="faq-heading">
           <div class="sec-head">
             <h2 id="faq-heading">❓ Frequently asked FSc maths questions</h2>
