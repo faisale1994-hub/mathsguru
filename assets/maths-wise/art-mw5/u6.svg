@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Unit 6 · Measurements: Distance, Time, and Temperature illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <circle cx="712" cy="26" r="120" fill="#fff" opacity="0.08"/>
+  <circle cx="60" cy="300" r="130" fill="#fff" opacity="0.06"/>
+  <circle cx="468" cy="238" r="54" fill="#fbbf24" opacity="0.16"/>
+  <circle cx="36" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="36" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="36" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="36" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="262" r="3.2" fill="#fff" opacity="0.35"/>
+  <text x="38" y="262" font-size="128" font-weight="900" fill="#fff" opacity="0.22" font-family="Verdana, Geneva, sans-serif">06</text>
+  <g><rect x="38" y="34" width="176" height="34" rx="17" fill="#fff" opacity="0.20"/><text x="126" y="57" font-size="16" font-weight="700" letter-spacing="2" fill="#fff" text-anchor="middle" font-family="Verdana, Geneva, sans-serif">MATHS WISE 5</text></g>
+  <g transform="translate(498,30)"><rect x="15" y="66" width="250" height="46" rx="6" fill="#fff" opacity="0.92"/><path d="M35 66 v20 M55 66 v13 M75 66 v20 M95 66 v13 M115 66 v20 M135 66 v13 M155 66 v20 M175 66 v13 M195 66 v20 M215 66 v13 M235 66 v20" stroke="#4c1d95" stroke-width="4"/><text x="90" y="168" font-size="40" font-weight="700" fill="#fbbf24" opacity="1" text-anchor="middle" font-family="Verdana, sans-serif">°C</text><text x="185" y="168" font-size="40" font-weight="700" fill="#fff" opacity="1" text-anchor="middle" font-family="Verdana, sans-serif">°F</text><text x="140" y="218" font-size="22" font-weight="700" fill="#fff" opacity="1" text-anchor="middle" font-family="Verdana, sans-serif">distance · time · heat</text></g>
+</svg>
