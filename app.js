@@ -4653,7 +4653,8 @@
         },
         "10th-ch01-complex-numbers": {
           "Exercise 1.1": [["Lecture Part 1", "https://youtu.be/dNxt1QMbCeQ"], ["Lecture Part 2", "https://youtu.be/AJO0Kct36aQ"]],
-          "Exercise 1.2": [["Lecture Part 1", "https://youtu.be/1eythE9K9WE"], ["Lecture Part 2", "https://youtu.be/zYeAGOHLMwg"], ["Lecture Part 3", "https://youtu.be/e5sWv3NjRfU"]]
+          "Exercise 1.2": [["Lecture Part 1", "https://youtu.be/1eythE9K9WE"], ["Lecture Part 2", "https://youtu.be/zYeAGOHLMwg"], ["Lecture Part 3", "https://youtu.be/e5sWv3NjRfU"]],
+          "Exercise 1.3": [["Lecture Part 1", "https://youtu.be/73uwbDQkNGg"], ["Lecture Part 2", "https://youtu.be/h06LYb81aNQ"]]
         }
       };
       (function renderFileBooks() {
