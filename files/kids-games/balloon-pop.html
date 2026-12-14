@@ -326,7 +326,7 @@ function endGame(){
   sndWin();confetti();
 }
 function init(){
-  var back=QS.get('back');if(back)$('backLink').href=back;
+  var back=QS.get('back');if(back)$('backLink').href=(/^(?:\/|https?:)/.test(back)?back:'/'+back);
   buildPickers();setChips();
   $('startBtn').onclick=startGame;
   $('againBtn').onclick=startGame;

@@ -352,7 +352,7 @@ function endGame(){
   $('endText').textContent='Your '+ANIMALS[state.animal].name+' reached '+Math.min(state.you,100)+'% and the '+ANIMALS[state.rivalKey].name+' reached '+Math.min(state.rival,100)+'%. You answered '+state.asked+' questions and scored '+state.score+' points!';
 }
 function init(){
-  var back=QS.get('back');if(back)$('backLink').href=back;
+  var back=QS.get('back');if(back)$('backLink').href=(/^(?:\/|https?:)/.test(back)?back:'/'+back);
   buildPickers();setChips();
   $('startBtn').onclick=startGame;
   $('againBtn').onclick=startGame;
