@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Chapter 14 · Perimeter and Area illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <circle cx="712" cy="26" r="120" fill="#fff" opacity="0.08"/>
+  <circle cx="60" cy="300" r="130" fill="#fff" opacity="0.06"/>
+  <circle cx="468" cy="238" r="54" fill="#fbbf24" opacity="0.16"/>
+  <circle cx="36" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="36" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="36" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="36" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="262" r="3.2" fill="#fff" opacity="0.35"/>
+  <text x="38" y="262" font-size="128" font-weight="900" fill="#fff" opacity="0.22" font-family="Verdana, Geneva, sans-serif">14</text>
+  <g><rect x="38" y="34" width="196" height="34" rx="17" fill="#fff" opacity="0.20"/><text x="136" y="57" font-size="16" font-weight="700" letter-spacing="2" fill="#fff" text-anchor="middle" font-family="Verdana, Geneva, sans-serif">NEW COUNTDOWN 7</text></g>
+  <g transform="translate(498,30)"><rect x="45" y="60" width="180" height="110" rx="4" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M45 40 H225 M45 32 v16 M225 32 v16" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 60 v110 M17 60 h16 M17 170 h16" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="135" y="50" font-size="22" font-weight="700" fill="#fff" opacity="1" text-anchor="middle" font-family="Verdana, sans-serif">14 m</text><text x="135" y="125" font-size="26" font-weight="700" fill="#fbbf24" opacity="1" text-anchor="middle" font-family="Verdana, sans-serif">AREA</text></g>
+</svg>
