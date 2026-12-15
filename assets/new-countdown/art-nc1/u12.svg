@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Unit 12 · Position illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <circle cx="712" cy="26" r="120" fill="#fff" opacity="0.08"/>
+  <circle cx="60" cy="300" r="130" fill="#fff" opacity="0.06"/>
+  <circle cx="468" cy="238" r="54" fill="#fbbf24" opacity="0.16"/>
+  <circle cx="36" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="196" r="3.2" fill="#fff" opacity="0.35"/><circle cx="36" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="218" r="3.2" fill="#fff" opacity="0.35"/><circle cx="36" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="240" r="3.2" fill="#fff" opacity="0.35"/><circle cx="36" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="58" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="80" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="102" cy="262" r="3.2" fill="#fff" opacity="0.35"/><circle cx="124" cy="262" r="3.2" fill="#fff" opacity="0.35"/>
+  <text x="38" y="262" font-size="128" font-weight="900" fill="#fff" opacity="0.22" font-family="Verdana, Geneva, sans-serif">12</text>
+  <g><rect x="38" y="34" width="196" height="34" rx="17" fill="#fff" opacity="0.20"/><text x="136" y="57" font-size="16" font-weight="700" letter-spacing="2" fill="#fff" text-anchor="middle" font-family="Verdana, Geneva, sans-serif">NEW COUNTDOWN 1</text></g>
+  <g transform="translate(498,30)"><path d="M25 200 C70 160, 95 225, 135 185 C170 150, 195 200, 225 175" stroke="#fbbf24" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="2 12"/><path d="M160 28 C125 28, 105 55, 105 82 C105 118, 160 165, 160 165 C160 165, 215 118, 215 82 C215 55, 195 28, 160 28 Z" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="160" cy="82" r="20" fill="#fbbf24"/><circle cx="35" cy="205" r="7" fill="#fff" opacity="1"/><text x="70" y="238" font-size="22" font-weight="700" fill="#fff" opacity="1" text-anchor="middle" font-family="Verdana, sans-serif">where?</text></g>
+</svg>
