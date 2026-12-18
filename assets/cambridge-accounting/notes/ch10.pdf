@@ -1,0 +1,184 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5023 >>
+stream
+0.24 0.10 0.55 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 10 - Accounting Rules) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE 0452 / O Level 7707 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.15 0.06 0.38 rg 50 750.0 Td (Chapter 10: Accounting Rules) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Accounting) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0452\) and O Level Accounting \(7707\) syllabus. Read online - view only.) Tj ET
+0.24 0.10 0.55 rg 40 684.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 686.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 664.0 Td (-  Accounting rules, called concepts, are guidelines that make statements consistent, reliable and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 649.5 Td (   comparable.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 633.0 Td (-  You must name each concept, explain it, and apply it to a scenario.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 616.5 Td (-  Two applications are tested heavily: capital versus revenue items, and inventory valuation.) Tj ET
+0.24 0.10 0.55 rg 40 592.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 594.0 Td (The main accounting concepts) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 572.0 Td (-  Business entity: the business is separate from its owner. Personal spending is not a business expense;) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 557.5 Td (   money taken out is drawings.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 541.0 Td (-  Money measurement: only items measurable in money are recorded. Skilled staff and a good) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 526.5 Td (   reputation cannot be, so they are not recorded.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 510.0 Td (-  Historical cost: assets are recorded at original cost. Later market value changes are ignored, keeping) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 495.5 Td (   figures objective.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 479.0 Td (-  Going concern: the business is assumed to keep operating, so assets are valued for continued use,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 464.5 Td (   not immediate sale.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 448.0 Td (-  Accruals \(matching\): revenue and expenses are matched to the period in which they are earned or) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 433.5 Td (   incurred, not when cash changes hands.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 417.0 Td (-  Consistency: the same methods are used each period, so results compare fairly.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 400.5 Td (-  Prudence: profits and assets must not be overstated, nor losses and liabilities understated. Expected) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 386.0 Td (   losses are provided for at once; profits only when earned.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 369.5 Td (-  Materiality: items too small to affect decisions may be treated simply. A cheap bin lasting years may be) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 355.0 Td (   expensed rather than treated as a non-current asset.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 338.5 Td (-  Realisation: revenue is recognised when earned, when goods are supplied or work is done, not when) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 324.0 Td (   an order arrives.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 307.5 Td (-  Duality: every transaction has two aspects, a debit and an equal credit. This is the basis of double) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 293.0 Td (   entry.) Tj ET
+0.24 0.10 0.55 rg 40 268.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 270.5 Td (Capital and revenue expenditure) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 248.5 Td (-  Capital expenditure is spending on non-current assets, or improving one so it earns more or lasts) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 234.0 Td (   longer. It benefits several periods.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 217.5 Td (-  Examples: buying premises, machinery or a vehicle; delivery and installation of a new machine; a) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 203.0 Td (   building extension; legal fees on buying property.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 186.5 Td (-  Capital expenditure is shown as a non-current asset in the statement of financial position, not as an) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 172.0 Td (   income statement expense, apart from depreciation.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 155.5 Td (-  Revenue expenditure is day-to-day running spending, or spending that maintains an asset in its) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 141.0 Td (   existing condition. It benefits only the current period.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 124.5 Td (-  Examples: wages, rent, insurance, repairs, repainting and fuel.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 108.0 Td (-  Test: does the spending create or improve a long-term asset, or merely keep the business running?) Tj ET
+0.24 0.10 0.55 rg 40 83.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 85.5 Td (Capital and revenue receipts) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 10 - Page 1 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 4904 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (-  A capital receipt is money from a non-trading source: selling a non-current asset, receiving a loan, or) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 787.5 Td (   capital introduced by the owner.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 771.0 Td (-  Capital receipts are not revenue and must not be included in sales or other income; a loan is a liability,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 756.5 Td (   and capital introduced is added to capital.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 740.0 Td (-  A revenue receipt comes from normal trading: sales, rent received, commission received and discount) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 725.5 Td (   received. These form income in the income statement.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 709.0 Td (-  Misclassifying a receipt distorts profit: adding an old vehicle's sale price to sales overstates gross) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 694.5 Td (   profit.) Tj ET
+0.24 0.10 0.55 rg 40 670.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 672.0 Td (Inventory valuation) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 650.0 Td (-  Inventory is valued at the LOWER of cost and net realisable value, item by item. This applies the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 635.5 Td (   prudence concept.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 619.0 Td (-  Cost is the purchase price plus costs of bringing goods to their present condition and location, such as) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 604.5 Td (   carriage inwards.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 588.0 Td (-  Net realisable value, NRV, is the expected selling price minus costs needed to complete and sell the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 573.5 Td (   goods, such as repairs.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 557.0 Td (-  If NRV is below cost, because goods are damaged or out of fashion, inventory is written down to NRV) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 542.5 Td (   and the loss recognised now.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 526.0 Td (-  If NRV is above cost, inventory stays at cost; the expected profit is not recorded before sale.) Tj ET
+0.24 0.10 0.55 rg 40 501.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 503.5 Td (Formats you must know) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 481.5 Td (Classification summary:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 462.0 Td (Item                     Capital or Revenue?) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 449.4 Td (Buying a machine         Capital expenditure) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 436.8 Td (Installing the machine   Capital expenditure) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 424.2 Td (Repairing the machine    Revenue expenditure) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 411.6 Td (Owner introduces cash    Capital receipt) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 399.0 Td (Loan from the bank       Capital receipt) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 386.4 Td (Selling goods            Revenue receipt) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 373.8 Td (Selling the old machine  Capital receipt) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 361.2 Td (Rent and wages           Revenue expenditure) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 343.6 Td (Inventory valuation rule:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 324.1 Td (Value each item at the LOWER of:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 311.5 Td (  Cost, and) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 298.9 Td (  Net realisable value = expected selling) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 286.3 Td (  price - costs to complete and sell) Tj ET
+0.24 0.10 0.55 rg 40 260.7 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 262.7 Td (Worked example 1: Classifying expenditure) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 240.7 Td (A garage buys a vehicle lift for $8,000, pays $500 to install it, $300 to repair it, $1,200 for fuel and $900) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 226.2 Td (to repaint the workshop. Classify each item and total each class.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 206.7 Td (-  Step 1: The lift, $8,000, creates a non-current asset: capital expenditure.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 190.2 Td (-  Step 2: Installation, $500, gets the asset ready for use: capital expenditure.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 173.7 Td (-  Step 3: Capital expenditure total = $8,000 + $500 = $8,500.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 157.2 Td (-  Step 4: The repair, $300, only restores the lift: revenue expenditure.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 140.7 Td (-  Step 5: Fuel $1,200 and repainting $900 are running and maintenance costs: revenue expenditure.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 124.2 Td (-  Step 6: Revenue expenditure total = $300 + $1,200 + $900 = $2,400.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 107.7 Td (-  Step 7: Only $2,400 is charged in the income statement; $8,500 is a non-current asset.) Tj ET
+0.24 0.10 0.55 rg 40 83.2 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 85.2 Td (Worked example 2: Lower of cost and NRV) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 10 - Page 2 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 2641 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (A trader holds 100 units each of three lines. Line A: cost $40, selling price $55. Line B: cost $30,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 787.5 Td (damaged, selling price $26 after repair costs of $4. Line C: cost $18, selling price $25, selling costs $2.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 773.0 Td (Value the inventory.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 753.5 Td (-  Step 1: Line A NRV = $55. Lower of $40 and $55 is $40. Value = 100 x $40 = $4,000.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 737.0 Td (-  Step 2: Line B NRV = $26 - $4 = $22. Lower of $30 and $22 is $22. Value = 100 x $22 = $2,200.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 720.5 Td (-  Step 3: Line C NRV = $25 - $2 = $23. Lower of $18 and $23 is $18. Value = 100 x $18 = $1,800.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 704.0 Td (-  Step 4: Total inventory value = $4,000 + $2,200 + $1,800 = $8,000.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 687.5 Td (-  Step 5: Line B loses $8 per unit, $800 in total, recognised now under prudence.) Tj ET
+0.24 0.10 0.55 rg 40 663.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 665.0 Td (Common mistakes) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 643.0 Td (-  Recording the owner's personal expenses in the books. Business entity forbids this; they are drawings.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 626.5 Td (-  Valuing inventory at selling price when it exceeds cost. Inventory is never valued above cost.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 610.0 Td (-  Treating repairs as capital expenditure. Repairs maintain an asset, so they are revenue expenditure.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 593.5 Td (-  Including a loan or the sale of an old asset in revenue. These are capital receipts, not income.) Tj ET
+0.24 0.10 0.55 rg 40 569.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 571.0 Td (Exam tips) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 549.0 Td (-  For scenario questions, name the concept, then explain it using the facts given. A name alone rarely) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 534.5 Td (   earns full marks.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 518.0 Td (-  The most tested concepts are prudence, accruals, business entity, consistency and going concern.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 501.5 Td (-  For inventory questions, calculate NRV first, then compare with cost, item by item.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 485.0 Td (-  For classification, apply the benefit test: benefit beyond this year means capital; within the year means) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 470.5 Td (   revenue.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 10 - Page 3 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000000341 00000 n 
+0000000487 00000 n 
+0000005562 00000 n 
+0000005708 00000 n 
+0000010664 00000 n 
+0000010812 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+13506
+%%EOF

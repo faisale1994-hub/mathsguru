@@ -1,0 +1,180 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5089 >>
+stream
+0.24 0.10 0.55 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 16 - Control Accounts) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE 0452 / O Level 7707 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.15 0.06 0.38 rg 50 750.0 Td (Chapter 16: Control Accounts) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Accounting) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0452\) and O Level Accounting \(7707\) syllabus. Read online - view only.) Tj ET
+0.24 0.10 0.55 rg 40 684.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 686.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 664.0 Td (-  A control account is a summary account for a whole ledger, such as all trade receivables or all trade) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 649.5 Td (   payables.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 633.0 Td (-  The sales ledger control account summarises every customer's account in the sales ledger.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 616.5 Td (-  The purchases ledger control account summarises every supplier's account in the purchases ledger.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 600.0 Td (-  The balance on a control account should equal the total of the balances in that ledger.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 583.5 Td (-  If the two totals disagree, an error has been made somewhere and must be found.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 567.0 Td (-  Control accounts help to locate errors, check the arithmetic of a ledger and reduce fraud, because one) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 552.5 Td (   person can prepare them independently of the person keeping the ledger.) Tj ET
+0.24 0.10 0.55 rg 40 528.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 530.0 Td (Where the totals come from) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 508.0 Td (-  Credit sales come from the total of the sales journal \(sales day book\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 491.5 Td (-  Credit purchases come from the total of the purchases journal \(purchases day book\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 475.0 Td (-  Returns inwards come from the total of the returns inwards journal.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 458.5 Td (-  Returns outwards come from the total of the returns outwards journal.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 442.0 Td (-  Receipts from customers and payments to suppliers come from the cash book.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 425.5 Td (-  Discounts allowed come from the discount column of the cash book or the discounts allowed account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 409.0 Td (-  Discounts received come from the cash book or the discounts received account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 392.5 Td (-  Irrecoverable debts written off are taken from the journal or the irrecoverable debts account.) Tj ET
+0.24 0.10 0.55 rg 40 368.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 370.0 Td (Sales ledger control account) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 348.0 Td (The sales ledger control account is debited with amounts that increase what customers owe and credited) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 333.5 Td (with amounts that reduce what customers owe.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 314.0 Td (Items on the debit side are the opening debit balance, credit sales, interest charged on overdue accounts,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 299.5 Td (and any cheques dishonoured by customers' banks.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 280.0 Td (Items on the credit side are receipts from customers, discounts allowed, returns inwards, irrecoverable) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 265.5 Td (debts written off, contra entries \(set-off against the purchases ledger\) and the closing debit balance.) Tj ET
+0.24 0.10 0.55 rg 40 238.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 240.0 Td (Purchases ledger control account) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 218.0 Td (The purchases ledger control account is credited with amounts that increase what the business owes and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 203.5 Td (debited with amounts that reduce what it owes.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 184.0 Td (Items on the credit side are the opening credit balance, credit purchases and interest charged by suppliers) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 169.5 Td (on overdue accounts.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 150.0 Td (Items on the debit side are payments to suppliers, discounts received, returns outwards, contra entries) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 135.5 Td (\(set-off against the sales ledger\) and the closing credit balance.) Tj ET
+0.24 0.10 0.55 rg 40 108.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 110.0 Td (Items that do NOT appear) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 88.0 Td (-  Cash sales and cash purchases - no personal account is involved.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 71.5 Td (-  Discounts allowed on cash sales and discounts received on cash purchases, because these never) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 16 - Page 1 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 4930 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (   enter the ledgers.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 785.5 Td (-  Provision for doubtful debts - it is an estimate, not an amount owed by any customer, so it stays out of) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 771.0 Td (   the sales ledger control account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 754.5 Td (-  Bills of exchange - at this level bills receivable and bills payable are not entered in the control) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 740.0 Td (   accounts.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 723.5 Td (-  A contra entry appears in BOTH control accounts: debit purchases ledger control and credit sales) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 709.0 Td (   ledger control, because the same person is both customer and supplier and the two balances are set) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 694.5 Td (   off against each other.) Tj ET
+0.24 0.10 0.55 rg 40 670.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 672.0 Td (Formats you must know) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 650.0 Td (Sales Ledger Control Account) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 637.4 Td (Dr                                        Cr) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 624.8 Td (Balance b/d            X    Bank \(receipts\)        X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 612.2 Td (Sales \(credit\)         X    Discount allowed       X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 599.6 Td (Interest on overdue    X    Returns inwards        X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 587.0 Td (Bank \(dishonoured\)     X    Irrecoverable debts    X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 574.4 Td (                            Contra entry           X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 561.8 Td (                            Balance c/d            X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 544.2 Td (Purchases Ledger Control Account) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 531.6 Td (Dr                                        Cr) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 519.0 Td (Bank \(payments\)        X    Balance b/d            X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 506.4 Td (Discount received      X    Purchases \(credit\)     X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 493.8 Td (Returns outwards       X    Interest on overdue    X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 481.2 Td (Contra entry           X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 468.6 Td (Balance c/d            X) Tj ET
+0.24 0.10 0.55 rg 40 443.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 445.0 Td (Worked example 1: Finding credit sales) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 423.0 Td (A trader has these figures for the year: trade receivables at start $12,400; receipts from customers) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 408.5 Td ($38,500; discounts allowed $1,100; returns inwards $900; irrecoverable debts written off $600; interest) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 394.0 Td (charged on overdue accounts $200; contra entries $800; trade receivables at end $9,800. Find the credit) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 379.5 Td (sales for the year.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 360.0 Td (Step 1: total the credit side without sales. $38,500 + $1,100 + $900 + $600 + $800 + $9,800 = $51,700.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 340.5 Td (Step 2: the debit side must also total $51,700. The known debit items are opening balance $12,400 and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 326.0 Td (interest $200, totalling $12,600.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 306.5 Td (Step 3: credit sales are the balancing figure: $51,700 - $12,600 = $39,100.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 287.0 Td (Check: debit side = $12,400 + $39,100 + $200 = $51,700, which equals the credit side. Credit sales were) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 272.5 Td ($39,100.) Tj ET
+0.24 0.10 0.55 rg 40 245.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 247.0 Td (Worked example 2: Finding credit purchases) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 225.0 Td (A trader has these figures: trade payables at start $8,600; payments to suppliers $27,400; discounts) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 210.5 Td (received $750; returns outwards $650; contra entries $800; trade payables at end $7,300. Find the credit) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 196.0 Td (purchases for the year.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 176.5 Td (Step 1: total the debit side without purchases. $27,400 + $750 + $650 + $800 + $7,300 = $36,900.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 157.0 Td (Step 2: the credit side must also total $36,900. The only known credit item is the opening balance of) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 142.5 Td ($8,600.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 123.0 Td (Step 3: credit purchases are the balancing figure: $36,900 - $8,600 = $28,300.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 103.5 Td (Check: credit side = $8,600 + $28,300 = $36,900, which equals the debit side. Credit purchases were) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 89.0 Td ($28,300.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 16 - Page 2 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 2239 >>
+stream
+0.24 0.10 0.55 rg 40 800.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 802.0 Td (Common mistakes) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 780.0 Td (-  Including cash sales or cash purchases in a control account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 763.5 Td (-  Putting receipts from customers on the debit side instead of the credit side.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 747.0 Td (-  Putting payments to suppliers on the credit side instead of the debit side.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 730.5 Td (-  Entering the provision for doubtful debts in the sales ledger control account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 714.0 Td (-  Forgetting the contra entry, or entering it in only one control account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 697.5 Td (-  Using returns inwards in the purchases ledger control account or returns outwards in the sales ledger) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 683.0 Td (   control account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 666.5 Td (-  Treating discounts allowed as a debit item; discounts allowed reduce what customers owe, so they are) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 652.0 Td (   a credit item.) Tj ET
+0.24 0.10 0.55 rg 40 627.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 629.5 Td (Exam tips) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 607.5 Td (-  Learn which side each item belongs on by asking: does this item increase or decrease the total owed?) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 591.0 Td (-  If a figure is missing, it is almost always credit sales or credit purchases, found as the balancing figure.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 574.5 Td (-  Show the account in full with both balances; a balancing figure with no account layout loses marks.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 558.0 Td (-  Read the question carefully for interest on overdue accounts and dishonoured cheques, which are) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 543.5 Td (   easy to miss.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 527.0 Td (-  Never invent a cash sale or cash purchase figure for a control account, even if the question gives one) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 512.5 Td (   as a distractor.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 16 - Page 3 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000000341 00000 n 
+0000000487 00000 n 
+0000005628 00000 n 
+0000005774 00000 n 
+0000010756 00000 n 
+0000010904 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+13196
+%%EOF
