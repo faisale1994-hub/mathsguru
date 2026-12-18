@@ -1,0 +1,173 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4925 >>
+stream
+0.24 0.10 0.55 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 17 - Incomplete Records) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE 0452 / O Level 7707 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.15 0.06 0.38 rg 50 750.0 Td (Chapter 17: Incomplete Records) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Accounting) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0452\) and O Level Accounting \(7707\) syllabus. Read online - view only.) Tj ET
+0.24 0.10 0.55 rg 40 684.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 686.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 664.0 Td (-  Incomplete records, also called single entry, means a trader has not kept a full double entry system.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 647.5 Td (-  Some records may be missing entirely, and others may be only lists of receipts, payments,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 633.0 Td (   receivables and payables.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 616.5 Td (-  The accountant must rebuild the missing figures using statements of affairs, control accounts and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 602.0 Td (   mark-up or margin calculations.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 585.5 Td (-  The aim is still the same: calculate the profit for the year and prepare a statement of financial position.) Tj ET
+0.24 0.10 0.55 rg 40 561.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 563.0 Td (The statement of affairs) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 541.0 Td (A statement of affairs is a list of assets and liabilities at one date, very much like a statement of financial) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 526.5 Td (position, but prepared from incomplete information.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 507.0 Td (The difference between the assets and the liabilities is the capital at that date.) Tj ET
+0.24 0.10 0.55 rg 40 479.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 481.5 Td (Formats you must know) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 459.5 Td (Statement of Affairs at 1 January) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 446.9 Td (Assets: Premises, Equipment, Inventory,) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 434.3 Td (        Trade receivables, Bank, Cash     X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 421.7 Td (Less Liabilities: Trade payables, Loan    X) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 409.1 Td (Capital at that date                      X) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 391.5 Td (-  Prepare a statement of affairs at the start of the year to find the opening capital.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 375.0 Td (-  Prepare a second statement of affairs at the end of the year to find the closing capital.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 358.5 Td (-  Values must be the values at that date, for example inventory counted or valued at that date, not the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 344.0 Td (   cost price from an old list.) Tj ET
+0.24 0.10 0.55 rg 40 319.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 321.5 Td (Profit from capital movements) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 299.5 Td (Once the opening and closing capitals are known, profit is found by adjusting for money the owner put in) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 285.0 Td (or took out.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 265.5 Td (Profit = Closing capital - Opening capital) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 252.9 Td (         + Drawings - Capital introduced) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 235.3 Td (-  Drawings are added back because they reduced capital but are not a business expense.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 218.8 Td (-  Capital introduced is subtracted because it increased capital but is not profit.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 202.3 Td (-  If the result is negative, the business has made a loss, not a profit.) Tj ET
+0.24 0.10 0.55 rg 40 177.8 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 179.8 Td (Using control accounts to find sales and purchases) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 157.8 Td (-  If the total credit sales are missing, prepare a sales ledger control account using opening and closing) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 143.3 Td (   receivables, receipts from customers, discounts allowed, returns inwards and irrecoverable debts.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 126.8 Td (-  Total sales = credit sales + cash sales. Never forget the cash sales given in the cash summary.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 110.3 Td (-  If the total credit purchases are missing, prepare a purchases ledger control account using opening) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 95.8 Td (   and closing payables, payments to suppliers, discounts received and returns outwards.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 79.3 Td (-  Total purchases = credit purchases + cash purchases.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 17 - Page 1 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5261 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (-  These totals are then used in the income statement, or in a mark-up or margin calculation.) Tj ET
+0.24 0.10 0.55 rg 40 777.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 779.5 Td (Mark-up and margin) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 757.5 Td (Mark-up and margin both compare profit with another figure, but the base is different.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 738.0 Td (-  Mark-up expresses profit as a percentage or fraction of COST. Mark-up = Profit / Cost x 100.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 721.5 Td (-  Margin expresses profit as a percentage or fraction of SALES \(revenue\). Margin = Profit / Sales x 100.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 705.0 Td (-  If the mark-up is 1/4 \(25 percent on cost\), the margin is 1/5 \(20 percent of sales\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 688.5 Td (-  To convert: if mark-up is a/b, margin is a/\(a + b\). If margin is a/b, mark-up is a/\(b - a\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.0 Td (-  Example: mark-up 1/3 on cost means that for every $3 of cost there is $1 of profit and $4 of sales, so) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 657.5 Td (   the margin is 1/4 of sales.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 641.0 Td (-  Example: margin 1/5 of sales means profit is $1 in every $5 of sales, cost is $4, so the mark-up is 1/4) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 626.5 Td (   on cost.) Tj ET
+0.24 0.10 0.55 rg 40 602.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 604.0 Td (Finding missing figures) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 582.0 Td (-  Cash stolen or cash unaccounted for is found by preparing a cash account: opening cash, plus all) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 567.5 Td (   receipts, less all payments, gives the expected closing cash. The difference between the expected) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 553.0 Td (   cash and the cash actually counted is the amount missing or stolen.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 536.5 Td (-  Drawings can also be a missing figure. If total payments are known and every other payment is listed,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 522.0 Td (   the balancing figure in the cash or bank summary may be drawings.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 505.5 Td (-  Inventory destroyed by fire can be found using a margin calculation: work out the cost of goods that) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 491.0 Td (   should be in stock and compare it with the inventory actually counted.) Tj ET
+0.24 0.10 0.55 rg 40 466.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 468.5 Td (Worked example 1: Profit from a statement of affairs) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 446.5 Td (At 1 January a trader's assets were: premises $15,000, inventory $5,400, trade receivables $2,900, bank) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 432.0 Td ($1,200, total $24,500. His trade payables were $2,000 and his loan was $4,000, total $6,000. Opening) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 417.5 Td (capital = $24,500 - $6,000 = $18,500.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 398.0 Td (At 31 December his assets were: premises $15,000, inventory $6,200, trade receivables $3,400, bank) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 383.5 Td ($1,800, total $26,400. His trade payables were $2,100 and the loan had been repaid in full. Closing) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 369.0 Td (capital = $26,400 - $2,100 = $24,300.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 349.5 Td (During the year he took drawings of $4,200 and introduced extra capital of $1,500.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 330.0 Td (Profit = $24,300 - $18,500 + $4,200 - $1,500 = $8,500.) Tj ET
+0.24 0.10 0.55 rg 40 302.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 304.5 Td (Worked example 2: Finding cash stolen) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 282.5 Td (A shopkeeper's cash records show: opening cash $350; receipts from trade receivables $18,400; cash) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 268.0 Td (sales banked in the cash box $6,200; cash purchases $3,100; wages paid in cash $8,400; rent paid in) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 253.5 Td (cash $2,400; drawings in cash $3,000. At the year end the cash actually counted was $7,450. Find the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 239.0 Td (cash stolen.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 219.5 Td (Step 1: total receipts. $350 + $18,400 + $6,200 = $24,950.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 200.0 Td (Step 2: total payments. $3,100 + $8,400 + $2,400 + $3,000 = $16,900.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 180.5 Td (Step 3: expected closing cash = $24,950 - $16,900 = $8,050.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 161.0 Td (Step 4: cash stolen = expected cash - cash counted = $8,050 - $7,450 = $600.) Tj ET
+0.24 0.10 0.55 rg 40 133.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 135.5 Td (Common mistakes) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 113.5 Td (-  Forgetting to add back drawings or to subtract capital introduced in the profit calculation.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 97.0 Td (-  Confusing mark-up \(on cost\) with margin \(on sales\) and using the wrong base.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 80.5 Td (-  Finding credit sales from the control account and calling them total sales, forgetting cash sales.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 17 - Page 2 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1615 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (-  Using the opening inventory value in the closing statement of affairs.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 785.5 Td (-  Leaving the loan out of one statement of affairs, which gives a false capital figure.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 769.0 Td (-  Presenting a negative profit as a positive number instead of calling it a loss.) Tj ET
+0.24 0.10 0.55 rg 40 744.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 746.5 Td (Exam tips) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 724.5 Td (-  Set out the statement of affairs in full; the capital figure earns marks only if the assets and liabilities are) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 710.0 Td (   listed.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 693.5 Td (-  Learn the two conversions: mark-up a/b becomes margin a/\(a + b\), and margin a/b becomes mark-up) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 679.0 Td (   a/\(b - a\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 662.5 Td (-  Label every balancing figure clearly, for example "credit sales \(balancing figure\)".) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 646.0 Td (-  If a question asks for cash stolen, show the expected cash first, then compare it with the cash) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 631.5 Td (   counted.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 615.0 Td (-  Check your profit figure makes sense: if closing capital is lower than opening capital and there were no) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 600.5 Td (   drawings, the business has probably made a loss.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 17 - Page 3 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000000341 00000 n 
+0000000487 00000 n 
+0000005464 00000 n 
+0000005610 00000 n 
+0000010923 00000 n 
+0000011071 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+12739
+%%EOF

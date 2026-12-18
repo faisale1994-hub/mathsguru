@@ -1,0 +1,151 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5233 >>
+stream
+0.24 0.10 0.55 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 22 - Analysis and Interpretation) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE 0452 / O Level 7707 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.15 0.06 0.38 rg 50 750.0 Td (Chapter 22: Analysis and Interpretation) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Accounting) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0452\) and O Level Accounting \(7707\) syllabus. Read online - view only.) Tj ET
+0.24 0.10 0.55 rg 40 684.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 686.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 664.0 Td (-  Ratios turn pairs of figures from the financial statements into measures that can be judged and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 649.5 Td (   compared.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 633.0 Td (-  Ratio analysis judges profitability, liquidity \(whether short-term debts can be paid\) and efficiency) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 618.5 Td (   \(how well inventory and receivables are managed\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 602.0 Td (-  A ratio is only useful when compared: with earlier years, a similar business, or a target. Always) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 587.5 Td (   comment on the result; interpretation earns marks too.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 571.0 Td (-  Capital employed is total equity plus non-current liabilities. It also equals total assets less current) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 556.5 Td (   liabilities.) Tj ET
+0.24 0.10 0.55 rg 40 532.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 534.0 Td (Profitability ratios) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 512.0 Td (-  Gross margin = gross profit / revenue x 100: how much of each dollar of sales is left after cost of sales.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 497.5 Td (   A falling margin may mean higher purchase costs or lower prices.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 481.0 Td (-  Profit margin = profit for the year / revenue x 100: how much of each dollar of sales becomes profit) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 466.5 Td (   after all expenses. Comparing it with gross margin shows expense control.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 450.0 Td (-  Return on capital employed \(ROCE\) = profit before interest / capital employed x 100. Profit before) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 435.5 Td (   interest is used so the return is measured before deducting the cost of long-term loans in capital) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 421.0 Td (   employed.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 404.5 Td (-  Compare ROCE with the loan interest rate. If ROCE is lower, borrowing is not being used profitably.) Tj ET
+0.24 0.10 0.55 rg 40 380.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 382.0 Td (Liquidity ratios) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 360.0 Td (-  Current ratio = current assets / current liabilities. About 2 to 1 is a rough guide, but the right level) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 345.5 Td (   depends on the type of business.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 329.0 Td (-  Quick ratio \(acid test\) = \(current assets - inventory\) / current liabilities. Inventory is removed because) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 314.5 Td (   it may take time to sell.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 298.0 Td (-  A quick ratio of about 1 to 1 suggests current liabilities can be paid without selling more inventory. A) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 283.5 Td (   very high ratio is not always good: it may mean idle cash or too much inventory.) Tj ET
+0.24 0.10 0.55 rg 40 259.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 261.0 Td (Efficiency ratios) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 239.0 Td (-  Inventory turnover \(times\) = cost of sales / average inventory, where average inventory is \(opening +) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 224.5 Td (   closing\) / 2. Higher usually means inventory sells faster.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 208.0 Td (-  Inventory turnover \(days\) = average inventory / cost of sales x 365: how long inventory is held before) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 193.5 Td (   sale.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 177.0 Td (-  Receivables collection period = trade receivables / credit revenue x 365: days customers take to pay.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 162.5 Td (   Longer than the credit terms offered means slow collection and risk of irrecoverable debts.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 146.0 Td (-  Payables payment period = trade payables / credit purchases x 365: days taken to pay suppliers.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 131.5 Td (   Paying too slowly may damage goodwill.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 115.0 Td (-  If credit figures are not given, use the totals instead, and state this.) Tj ET
+0.24 0.10 0.55 rg 40 90.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 92.5 Td (Worked example 1: A full set of ratios) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 70.5 Td (A business has: revenue $400,000, cost of sales $240,000, profit for the year $40,000, profit before) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 22 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 6094 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (interest $56,000, capital employed $280,000, inventory opening $30,000, closing $50,000, receivables) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 787.5 Td ($40,000, bank $10,000, payables $40,000, other current liabilities $10,000, credit purchases $292,000.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 773.0 Td (All sales are on credit. Step 1 - Gross profit: 400,000 - 240,000 = $160,000. Gross margin = 160,000 /) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 758.5 Td (400,000 x 100 = 40%. Step 2 - Profit margin = 40,000 / 400,000 x 100 = 10%. Step 3 - ROCE = 56,000 /) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 744.0 Td (280,000 x 100 = 20%. Step 4 - Current assets: 50,000 + 40,000 + 10,000 = $100,000. Current liabilities:) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 729.5 Td (40,000 + 10,000 = $50,000. Current ratio = 2 to 1. Quick ratio = \(100,000 - 50,000\) / 50,000 = 1 to 1.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 715.0 Td (Step 5 - Average inventory = \(30,000 + 50,000\) / 2 = $40,000. Inventory turnover = 240,000 / 40,000 = 6) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 700.5 Td (times, or 40,000 / 240,000 x 365 = 61 days \(rounded\). Step 6 - Receivables collection period = 40,000 /) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 686.0 Td (400,000 x 365 = 36.5 days, about 37 days. Step 7 - Payables payment period = 40,000 / 292,000 x 365) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 671.5 Td (= 50 days. Interpretation: profitability is healthy \(40% gross margin, 10% profit margin, 20% ROCE\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 657.0 Td (Liquidity is satisfactory: current ratio 2 to 1 and quick ratio 1 to 1, so debts can be paid without selling) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 642.5 Td (inventory. But inventory is held for 61 days, tying up cash. Collection takes 37 days while suppliers are) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 628.0 Td (paid in 50 days, helping cash flow but risking supplier goodwill.) Tj ET
+0.24 0.10 0.55 rg 40 600.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 602.5 Td (Worked example 2: Comparing two years) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 580.5 Td (A shop reports for 2024: revenue $200,000, gross profit $70,000, profit $16,000, current assets $45,000,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 566.0 Td (current liabilities $25,000, inventory $22,500. For 2025: revenue $250,000, gross profit $100,000, profit) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 551.5 Td ($25,000, current assets $60,000, current liabilities $30,000, inventory $24,000. Step 1 - Gross margin:) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 537.0 Td (2024: 70,000 / 200,000 x 100 = 35%. 2025: 100,000 / 250,000 x 100 = 40%. Step 2 - Profit margin: 2024:) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 522.5 Td (16,000 / 200,000 x 100 = 8%. 2025: 25,000 / 250,000 x 100 = 10%. Step 3 - Current ratio: 2024: 45,000 /) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 508.0 Td (25,000 = 1.8 to 1. 2025: 60,000 / 30,000 = 2 to 1. Step 4 - Quick ratio: 2024: \(45,000 - 22,500\) / 25,000) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 493.5 Td (= 0.9 to 1. 2025: \(60,000 - 24,000\) / 30,000 = 1.2 to 1. Interpretation: performance improved in 2025.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 479.0 Td (Gross margin rose from 35% to 40% \(better buying or higher prices\) and profit margin from 8% to 10%, so) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 464.5 Td (expenses were controlled too. Liquidity improved: current ratio 2 to 1 and quick ratio above 1 to 1, so) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 450.0 Td (short-term debts can be paid more safely.) Tj ET
+0.24 0.10 0.55 rg 40 422.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 424.5 Td (Who is interested and limitations) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 402.5 Td (-  Owners and shareholders judge the return on their investment and whether to keep or sell shares.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 386.0 Td (-  Lenders, such as banks, focus on profitability, ROCE and liquidity before lending.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 369.5 Td (-  Suppliers check liquidity and the payables payment period before offering credit.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 353.0 Td (-  Managers use ratios to spot problems such as slow-moving inventory or slow-paying customers.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 336.5 Td (-  Limitations: ratios use past figures and may not predict the future; they ignore non-financial matters) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 322.0 Td (   such as staff skill; different policies make comparisons less reliable; one ratio or one year can mislead;) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 307.5 Td (   inflation can distort figures.) Tj ET
+0.24 0.10 0.55 rg 40 283.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 285.0 Td (Common mistakes) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 263.0 Td (-  Using the wrong profit figure: ROCE needs profit before interest; profit margin uses profit for the year.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 246.5 Td (-  Forgetting to deduct inventory in the quick ratio, or using closing instead of average inventory for) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 232.0 Td (   inventory turnover.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 215.5 Td (-  Giving a percentage when the answer should be a ratio to 1, or the other way round.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 199.0 Td (-  Calculating ratios without commenting on them.) Tj ET
+0.24 0.10 0.55 rg 40 174.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 176.5 Td (Exam tips) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 154.5 Td (-  Write the formula, substitute the figures, then give the answer with its unit: percent, times, days, or to) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 140.0 Td (   1.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 123.5 Td (-  When comparing, refer to both sets of figures and say which is better and why. Link ratios: better gross) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 109.0 Td (   margin but worse profit margin points to rising expenses.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 92.5 Td (-  Suggest a reason and an improvement for any weak ratio, such as a settlement discount to speed up) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 78.0 Td (   collection.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 22 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005765 00000 n 
+0000005911 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+12057
+%%EOF
