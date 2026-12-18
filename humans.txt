@@ -1,0 +1,16 @@
+/* TEAM */
+Founder, Teacher & Developer: Muhammad Faisal Ejaz
+Site: MathsGuru — mathsgurupk.com
+Location: Multan, Punjab, Pakistan
+Contact: contact@mathsgurupk.com
+
+/* THANKS */
+To every student learning maths with us — this site is built for you.
+
+/* SITE */
+Last update: 2026-12-19
+Standards: HTML5, CSS3, JavaScript
+Hosting: GitHub Pages
+Purpose: Free maths notes, solved exercises, MCQs, lectures and games
+         for Classes 9-12, Statistics, Primary classes and
+         Cambridge IGCSE & O Level Accounting.
