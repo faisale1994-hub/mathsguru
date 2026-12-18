@@ -1,0 +1,203 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5059 >>
+stream
+0.24 0.10 0.55 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 8 - Financial Statements - Part A) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE 0452 / O Level 7707 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.15 0.06 0.38 rg 50 750.0 Td (Chapter 8: Financial Statements - Part A) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Accounting) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0452\) and O Level Accounting \(7707\) syllabus. Read online - view only.) Tj ET
+0.24 0.10 0.55 rg 40 684.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 686.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 664.0 Td (-  Financial statements are the final summary of a business's accounting records for a period, usually) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 649.5 Td (   one year.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 633.0 Td (-  For a sole trader there are two main statements: the income statement, which measures profit for the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 618.5 Td (   period, and the statement of financial position, which lists what the business owns and owes at the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 604.0 Td (   end of the period.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 587.5 Td (-  The income statement has two parts: the trading section, which calculates gross profit, and the profit) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 573.0 Td (   and loss section, which calculates profit for the year.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 556.5 Td (-  The figures come from the trial balance. Closing inventory is found by a physical count and is used in) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 542.0 Td (   both statements.) Tj ET
+0.24 0.10 0.55 rg 40 517.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 519.5 Td (The trading section) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 497.5 Td (-  The trading section compares revenue from sales with the cost of the goods sold.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 481.0 Td (-  Sales means revenue from selling goods. Returns inwards, goods returned by customers, are) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 466.5 Td (   deducted from sales to give net sales.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 450.0 Td (-  Cost of sales is worked out as: opening inventory, plus purchases, plus carriage inwards, minus) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 435.5 Td (   returns outwards, minus closing inventory.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 419.0 Td (-  Purchases are the goods bought for resale. Returns outwards, goods returned to suppliers, are) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 404.5 Td (   deducted from purchases.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 388.0 Td (-  Carriage inwards is the delivery cost of bringing goods INTO the business. It is part of the cost of the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 373.5 Td (   goods, so it is added in the trading section.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 357.0 Td (-  Gross profit = net sales - cost of sales. If cost of sales is greater than net sales, the result is a gross) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 342.5 Td (   loss.) Tj ET
+0.24 0.10 0.55 rg 40 318.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 320.0 Td (The profit and loss section) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 298.0 Td (-  The profit and loss section starts with gross profit and adds any other income, such as rent received,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 283.5 Td (   commission received or discount received.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 267.0 Td (-  All the expenses of running the business are then deducted: wages, rent and rates, insurance,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 252.5 Td (   carriage outwards, discount allowed, general expenses, and similar items.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 236.0 Td (-  Carriage outwards, the cost of delivering goods TO customers, is an expense of selling and appears in) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 221.5 Td (   the profit and loss section, never in the trading section.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 205.0 Td (-  The result is the profit for the year. If expenses exceed the total income, the result is a loss for the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 190.5 Td (   year.) Tj ET
+0.24 0.10 0.55 rg 40 166.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 168.0 Td (The statement of financial position) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 146.0 Td (-  The statement of financial position is a list of assets, liabilities and capital at a single date, the last day) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 131.5 Td (   of the accounting period.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 115.0 Td (-  Non-current assets are items owned for more than one year and used in the business, such as) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 100.5 Td (   premises, machinery and vehicles, shown at book value.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 84.0 Td (-  Current assets turn into cash within one year: inventory, trade receivables, bank and cash.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 8 - Page 1 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5081 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (-  Current liabilities are owed within one year: trade payables and a bank overdraft.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 785.5 Td (-  Non-current liabilities are not due for more than one year, such as a long-term loan.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 769.0 Td (-  Capital is the owner's stake: opening capital, plus profit for the year, plus any extra capital introduced,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 754.5 Td (   minus drawings.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 738.0 Td (-  The statement balances: total assets = capital + total liabilities, following the accounting equation.) Tj ET
+0.24 0.10 0.55 rg 40 713.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 715.5 Td (Formats you must know) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 693.5 Td (Income statement layout:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 674.0 Td (Income Statement for the year ended 31 Dec 2027) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 661.4 Td (Revenue \(sales\)                        48,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 648.8 Td (Less returns inwards                   \(1,200\)) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 636.2 Td (                                       --------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 623.6 Td (Net sales                              46,800) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 611.0 Td (Cost of sales:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 598.4 Td (  Opening inventory                     4,500) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 585.8 Td (  Purchases                            29,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 573.2 Td (  Carriage inwards                        600) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 560.6 Td (  Less returns outwards                \(900\)) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 548.0 Td (  Less closing inventory               \(5,200\)) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 535.4 Td (                                       --------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 522.8 Td (Cost of sales                          28,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 510.2 Td (Gross profit                           18,800) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 497.6 Td (Add other income: rent received         1,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 485.0 Td (                                       --------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 472.4 Td (                                       19,800) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 459.8 Td (Less expenses:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 447.2 Td (  Wages                                 7,400) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 434.6 Td (  Rent and rates                        3,600) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 422.0 Td (  Carriage outwards                       500) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 409.4 Td (  General expenses                      1,300) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 396.8 Td (                                       --------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 384.2 Td (Total expenses                         12,800) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 371.6 Td (Profit for the year                     7,000) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 354.0 Td (Statement of financial position layout:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 334.5 Td (Statement of Financial Position at 31 Dec 2027) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 321.9 Td (Non-current assets: premises           40,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 309.3 Td (Current assets: inventory               5,200) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 296.7 Td (  Trade receivables                     3,100) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 284.1 Td (  Bank                                  1,450) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 271.5 Td (                                       --------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 258.9 Td (Total assets                           49,750) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 246.3 Td (Capital: opening                       38,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 233.7 Td (  Add profit for the year               7,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 221.1 Td (  Less drawings                        \(2,750\)) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 208.5 Td (                                       --------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 195.9 Td (Capital at end                         42,250) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 183.3 Td (Non-current liabilities: loan           5,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 170.7 Td (Current liabilities: trade payables     2,500) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 158.1 Td (                                       --------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 145.5 Td (Capital plus total liabilities         49,750) Tj ET
+0.24 0.10 0.55 rg 40 119.9 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 121.9 Td (Worked example 1: Cost of sales and gross profit) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 99.9 Td (A trader has sales of $72,000, returns inwards of $2,000, opening inventory $6,000, purchases $41,000,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 85.4 Td (carriage inwards $1,000, returns outwards $1,500 and closing inventory $7,500. Calculate gross profit.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 8 - Page 2 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 4084 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (-  Step 1: Net sales = $72,000 - $2,000 = $70,000.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 785.5 Td (-  Step 2: Net purchases = $41,000 - $1,500 = $39,500.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 769.0 Td (-  Step 3: Goods available = opening inventory + net purchases + carriage inwards = $6,000 + $39,500 +) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 754.5 Td (   $1,000 = $46,500.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 738.0 Td (-  Step 4: Cost of sales = $46,500 - closing inventory $7,500 = $39,000.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 721.5 Td (-  Step 5: Gross profit = $70,000 - $39,000 = $31,000.) Tj ET
+0.24 0.10 0.55 rg 40 697.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 699.0 Td (Worked example 2: Profit for the year and closing capital) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 677.0 Td (Using the gross profit of $31,000 from Worked example 1: the trader also received rent income of $1,200.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 662.5 Td (Expenses were wages $11,000, rent $4,800, carriage outwards $900, insurance $700 and general) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 648.0 Td (expenses $1,600. Opening capital was $52,000 and drawings were $6,000. Calculate the profit for the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 633.5 Td (year and the closing capital.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 614.0 Td (-  Step 1: Gross profit + other income = $31,000 + $1,200 = $32,200.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 597.5 Td (-  Step 2: Add the expenses: $11,000 + $4,800 = $15,800; $15,800 + $900 = $16,700; $16,700 + $700 =) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 583.0 Td (   $17,400; $17,400 + $1,600 = $19,000.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 566.5 Td (-  Step 3: Profit for the year = $32,200 - $19,000 = $13,200.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 550.0 Td (-  Step 4: Closing capital = opening capital + profit - drawings = $52,000 + $13,200 - $6,000 = $59,200.) Tj ET
+0.24 0.10 0.55 rg 40 525.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 527.5 Td (Common mistakes) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 505.5 Td (-  Putting carriage outwards in the trading section. Carriage inwards goes in the trading section; carriage) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 491.0 Td (   outwards is a profit and loss expense.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 474.5 Td (-  Forgetting to deduct returns inwards from sales or returns outwards from purchases.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 458.0 Td (-  Adding closing inventory instead of deducting it in cost of sales. Closing inventory is deducted in the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 443.5 Td (   trading section and then shown as a current asset.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 427.0 Td (-  Showing drawings as an expense in the income statement. Drawings are not an expense; they are) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 412.5 Td (   deducted from capital in the statement of financial position.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 396.0 Td (-  Putting the bank overdraft with the assets. An overdraft is a current liability; a positive bank balance is) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 381.5 Td (   a current asset.) Tj ET
+0.24 0.10 0.55 rg 40 357.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 359.0 Td (Exam tips) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 337.0 Td (-  Set out the income statement in the standard layout with clear subtotals. Examiners award method) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 322.5 Td (   marks for correct structure even if one figure is wrong.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 306.0 Td (-  Learn the cost of sales formula word for word and practise it until it is automatic.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 289.5 Td (-  Always check which returns is which: inwards reduces sales, outwards reduces purchases.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 273.0 Td (-  In the statement of financial position, classify every item before you start adding: non-current asset,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 258.5 Td (   current asset, current liability, non-current liability or capital.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 8 - Page 3 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000000341 00000 n 
+0000000487 00000 n 
+0000005598 00000 n 
+0000005744 00000 n 
+0000010877 00000 n 
+0000011025 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+15162
+%%EOF

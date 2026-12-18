@@ -1,0 +1,178 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4837 >>
+stream
+0.24 0.10 0.55 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 3 - The Trial Balance) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE 0452 / O Level 7707 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.15 0.06 0.38 rg 50 750.0 Td (Chapter 3: The Trial Balance) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Accounting) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0452\) and O Level Accounting \(7707\) syllabus. Read online - view only.) Tj ET
+0.24 0.10 0.55 rg 40 684.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 686.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 664.0 Td (-  A trial balance is a list of the balances in all the ledger accounts at a particular date, with debit) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 649.5 Td (   balances in one column and credit balances in the other.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 633.0 Td (-  Its main purpose is to check the arithmetical accuracy of the double entry records. If every debit has an) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 618.5 Td (   equal credit, the two columns total the same.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 602.0 Td (-  A trial balance is not part of the double entry system and it is not a financial statement. It is a checking) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 587.5 Td (   list prepared from the ledger.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 571.0 Td (-  Agreement does not prove there are no errors. Several types of error leave the totals in agreement.) Tj ET
+0.24 0.10 0.55 rg 40 546.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 548.5 Td (Debit and credit balances) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 526.5 Td (Debit balances include:) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 507.0 Td (-  Assets such as premises, machinery, inventory, trade receivables, bank \(positive balance\) and cash.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 490.5 Td (-  Expenses such as wages, rent, insurance and carriage inwards.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 474.0 Td (-  Purchases, returns inwards and drawings.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 457.5 Td (Credit balances include:) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 438.0 Td (-  Liabilities such as trade payables, bank loans and a bank overdraft.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 421.5 Td (-  Capital.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 405.0 Td (-  Income such as sales, returns outwards, commission received and discount received.) Tj ET
+0.24 0.10 0.55 rg 40 380.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 382.5 Td (Errors NOT revealed by a trial balance) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 360.5 Td (These six errors keep total debits equal to total credits, so the trial balance still agrees even though the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 346.0 Td (books are wrong.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 326.5 Td (-  Error of omission: a transaction is completely left out. Both the debit and the credit are missing.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 310.0 Td (-  Error of commission: posted to the wrong account of the same type, for example S. Ahmed instead of) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 295.5 Td (   S. Ahmad.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 279.0 Td (-  Error of principle: entered in the wrong class of account, for example machinery debited to purchases.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 262.5 Td (-  Error of original entry: the wrong amount is recorded and posted to both accounts, for example $540) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 248.0 Td (   as $450.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 231.5 Td (-  Compensating errors: two or more errors cancel each other out, so the totals still agree.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 215.0 Td (-  Complete reversal: correct accounts and amount, but debit and credit are swapped.) Tj ET
+0.24 0.10 0.55 rg 40 190.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 192.5 Td (Errors that DO affect the trial balance) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 170.5 Td (Any error that breaks the equality of debits and credits makes the trial balance disagree.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 151.0 Td (-  A transaction is posted to only one account, so one side is missing. This is a partial omission.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 134.5 Td (-  An amount is posted to the wrong side of an account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 118.0 Td (-  A balance is copied into the trial balance at the wrong amount, in the wrong column, or left out.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 101.5 Td (When it disagrees, check additions, inclusion and column, and each ledger balance. A difference divisible) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 87.0 Td (by 9 often points to transposed digits, such as $540 written as $450.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 3 - Page 1 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5394 >>
+stream
+0.24 0.10 0.55 rg 40 800.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 802.0 Td (The suspense account: an introduction) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 780.0 Td (If the difference cannot be found quickly and the financial statements must be prepared, the difference is) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 765.5 Td (placed in a suspense account to make the trial balance agree temporarily.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 746.0 Td (-  If the credit column is smaller, suspense is entered in the credit column and has a credit balance.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 729.5 Td (-  If the debit column is smaller, suspense is entered in the debit column and has a debit balance.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 713.0 Td (Suspense is a temporary holding account, not a real asset or expense. As errors are found, corrections) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 698.5 Td (clear its balance; when all are corrected it closes at nil.) Tj ET
+0.24 0.10 0.55 rg 40 671.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 673.0 Td (Formats you must know) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 651.0 Td (A trial balance is headed with the name of the business and the date, with one line for each account.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 631.5 Td (Trial balance as at 31 December 2027) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 618.9 Td (                              Dr          Cr) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 606.3 Td (Cash                         $400) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 593.7 Td (Bank                       $1,600) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 581.1 Td (Purchases                  $8,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 568.5 Td (Sales                                   $12,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 555.9 Td (Wages                      $3,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 543.3 Td (Machinery                  $9,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 530.7 Td (Capital                                 $9,000) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 518.1 Td (Drawings                     $500) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 505.5 Td (Trade payables                          $1,500) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 492.9 Td (                           -------      -------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 480.3 Td (Total                      $22,500      $22,500) Tj ET
+0.24 0.10 0.55 rg 40 454.7 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 456.7 Td (Worked example 1: Preparing a trial balance) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 434.7 Td (Balances: Capital $10,000, Cash $800, Bank $2,400, Purchases $11,200, Sales $13,000, Returns) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 420.2 Td (inwards $500, Returns outwards $300, Wages $4,100, Rent $1,800, Machinery $7,000, Trade) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 405.7 Td (receivables $2,900, Trade payables $3,600, Drawings $1,200, Bank loan $5,000. Find the trial balance) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 391.2 Td (totals.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 371.7 Td (-  Step 1: Debit balances: Cash $800 + Bank $2,400 = $3,200. Add Purchases: $3,200 + $11,200 =) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 357.2 Td (   $14,400. Add Returns inwards: $14,400 + $500 = $14,900. Add Wages: $14,900 + $4,100 = $19,000.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 342.7 Td (   Add Rent: $19,000 + $1,800 = $20,800. Add Machinery: $20,800 + $7,000 = $27,800. Add Trade) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 328.2 Td (   receivables: $27,800 + $2,900 = $30,700. Add Drawings: $30,700 + $1,200 = $31,900.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 311.7 Td (-  Step 2: Credit balances: Capital $10,000 + Sales $13,000 = $23,000. Add Returns outwards: $23,000) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 297.2 Td (   + $300 = $23,300. Add Trade payables: $23,300 + $3,600 = $26,900. Add Bank loan: $26,900 +) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 282.7 Td (   $5,000 = $31,900.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 266.2 Td (-  Step 3: Compare. Debit total $31,900 equals credit total $31,900, so the trial balance agrees.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 249.7 Td (Answer: Each column totals $31,900.) Tj ET
+0.24 0.10 0.55 rg 40 222.2 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 224.2 Td (Worked example 2: Opening a suspense account) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 202.2 Td (A trial balance has a debit total of $48,250 and a credit total of $47,950. It is later found that rent of $300) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 187.7 Td (paid in cash was debited to the rent account, but the credit entry in the cash account was missed out.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 173.2 Td (Explain the suspense account and the correction.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 153.7 Td (-  Step 1: Difference = $48,250 - $47,950 = $300.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 137.2 Td (-  Step 2: The credit column is short by $300, so suspense is entered in the credit column with $300.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 122.7 Td (   Both columns now total $48,250, and suspense has a credit balance of $300.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 106.2 Td (-  Step 3: The missing credit to the cash account is exactly $300, which matches the difference.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 89.7 Td (-  Step 4: Correction: Debit Suspense account $300, Credit Cash account $300. This completes the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 75.2 Td (   missing half of the transaction.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 3 - Page 2 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1918 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (-  Step 5: Suspense had a credit balance of $300 and has now been debited with $300, so its balance is) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 787.5 Td (   nil and the account is closed.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 771.0 Td (Answer: Suspense is opened with a credit balance of $300, and the correction clears it completely.) Tj ET
+0.24 0.10 0.55 rg 40 743.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 745.5 Td (Common mistakes) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 723.5 Td (-  Claiming that an agreeing trial balance proves there are no errors. It only proves debits equal credits.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 707.0 Td (-  Placing returns outwards in the debit column. Returns outwards are credit; returns inwards are debit.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 690.5 Td (-  Placing an overdrawn bank balance in the debit column. An overdraft is a credit balance.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 674.0 Td (-  Confusing commission with principle. Commission is the wrong account of the same type; principle is) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 659.5 Td (   the wrong class of account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 643.0 Td (-  Opening suspense on the wrong side. Suspense goes in the column that is short.) Tj ET
+0.24 0.10 0.55 rg 40 618.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 620.5 Td (Exam tips) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 598.5 Td (-  Learn the six errors not revealed, with one short example for each. Questions often describe an error) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 584.0 Td (   and ask for its name.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 567.5 Td (-  Classify each balance as debit or credit before you add anything. Most lost marks are classification) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 553.0 Td (   errors.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 3 - Page 3 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000000341 00000 n 
+0000000487 00000 n 
+0000005376 00000 n 
+0000005522 00000 n 
+0000010968 00000 n 
+0000011116 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+13087
+%%EOF

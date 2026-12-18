@@ -1,0 +1,179 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 5223 >>
+stream
+0.24 0.10 0.55 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 4 - Double Entry Book-keeping - Part B) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE 0452 / O Level 7707 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.15 0.06 0.38 rg 50 750.0 Td (Chapter 4: Double Entry Book-keeping - Part B) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Accounting) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0452\) and O Level Accounting \(7707\) syllabus. Read online - view only.) Tj ET
+0.24 0.10 0.55 rg 40 684.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 686.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 664.0 Td (-  Part B completes the system: accounts are balanced off, balances are brought down to the next) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 649.5 Td (   period, and some balances are transferred to the income statement at the end of the year.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 633.0 Td (-  Balancing an account means finding the difference between its two sides so the account can be closed) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 618.5 Td (   for the period and reopened with that balance.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 602.0 Td (-  Asset, liability and capital accounts are balanced off and carried forward. They appear in the next trial) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 587.5 Td (   balance.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 571.0 Td (-  Income and expense accounts are not carried forward. Their balances are transferred to the income) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 556.5 Td (   statement and the accounts start the new year at zero.) Tj ET
+0.24 0.10 0.55 rg 40 532.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 534.0 Td (Balancing off accounts) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 512.0 Td (-  Step 2: Find the difference between the two totals. This difference is the balance.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 495.5 Td (-  Step 3: Enter the balance on the smaller side as "Balance c/d", where c/d means carried down. The) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 481.0 Td (   two sides now total the same.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 464.5 Td (-  Step 5: Bring the balance down below the totals on the opposite side as "Balance b/d", where b/d) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 450.0 Td (   means brought down. This is the opening balance for the next period.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 433.5 Td (If the debit side is larger, the account has a debit balance: Balance c/d goes on the credit side, and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 419.0 Td (Balance b/d appears on the debit side. If the credit side is larger, the account has a credit balance and the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 404.5 Td (entries are reversed.) Tj ET
+0.24 0.10 0.55 rg 40 377.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 379.0 Td (Transferring balances to the income statement) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 357.0 Td (At the year end, income and expense accounts are closed to the income statement.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 337.5 Td (-  Expense accounts have debit balances, for example wages and purchases. To close them: credit the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 323.0 Td (   expense account and debit the income statement.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 306.5 Td (-  Income accounts have credit balances, for example sales and discount received. To close them: debit) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 292.0 Td (   the income account and credit the income statement.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 275.5 Td (-  Asset, liability and capital accounts are never transferred to the income statement. Drawings are) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 261.0 Td (   transferred to the capital account instead: credit Drawings, debit Capital.) Tj ET
+0.24 0.10 0.55 rg 40 236.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 238.5 Td (Divisions of the ledger) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 216.5 Td (The ledger has three main divisions.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 197.0 Td (-  The sales ledger contains the personal accounts of credit customers, the trade receivables.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 180.5 Td (-  The purchases ledger contains the personal accounts of credit suppliers, the trade payables.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 164.0 Td (-  The general ledger contains all remaining accounts: assets, liabilities, capital, expenses and income.) Tj ET
+0.24 0.10 0.55 rg 40 139.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 141.5 Td (Discounts allowed and discounts received) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 119.5 Td (Cash discount is a reduction for payment within a stated period. Trade discount is deducted on the invoice) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 105.0 Td (and never recorded. Discount allowed is discount given to customers who pay promptly. It is an expense.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 85.5 Td (-  A customer pays $480 to settle a $500 account in full. Entries: Debit Bank $480, Debit Discount) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 71.0 Td (   allowed $20, Credit Customer $500.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 4 - Page 1 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5139 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (Discount received is discount obtained from suppliers when the business pays promptly. It is income.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 782.5 Td (-  The business pays $760 to settle an $800 account in full. Entries: Debit Supplier $800, Credit Bank) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 768.0 Td (   $760, Credit Discount received $40.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 751.5 Td (The personal account is cleared in full; discount is the amount owed minus the cash paid. Both discounts) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 737.0 Td (are transferred to the income statement at the year end.) Tj ET
+0.24 0.10 0.55 rg 40 709.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 711.5 Td (Capital and drawings accounts in the ledger) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 689.5 Td (The capital account records the owner's investment.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 670.0 Td (-  Capital introduced in cash or by cheque: credit Capital, debit Cash or Bank.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 653.5 Td (-  Profit for the year: credit Capital. Loss for the year: debit Capital.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 637.0 Td (-  Total drawings for the year: debit Capital, credit Drawings, which closes the drawings account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 620.5 Td (Capital normally has a credit balance brought down. Drawings collects cash, cheques for personal use) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 606.0 Td (and goods at cost; it has a debit balance until closed to capital.) Tj ET
+0.24 0.10 0.55 rg 40 578.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 580.5 Td (Formats you must know) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 558.5 Td (Balancing off an account with a debit balance:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 539.0 Td (                    Cash account) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 526.4 Td (Dr                                                Cr) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 513.8 Td (2027                                   2027) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 501.2 Td (Mar 1  Capital            $4,000       Mar 4  Rent        $350) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 488.6 Td (Mar 3  Sales                $640       Mar 31 Balance c/d $4,380) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 476.0 Td (Mar 5  Commission            $90) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 463.4 Td (                           ------                     ------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 450.8 Td (                           $4,730                     $4,730) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 438.2 Td (Apr 1  Balance b/d        $4,380) Tj ET
+0.24 0.10 0.55 rg 40 412.6 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 414.6 Td (Worked example 1: Balancing a supplier account) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 392.6 Td (Supplier Bren's account shows: 1 May Balance b/d $640 credit, 8 May Purchases $520, 15 May Bank) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 378.1 Td (payment $700, 22 May Returns outwards $60, 29 May Purchases $410. Balance off the account at 31) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 363.6 Td (May.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 344.1 Td (-  Step 1: Credit side: $640 + $520 + $410 = $1,570.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 327.6 Td (-  Step 2: Debit side: $700 + $60 = $760.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 311.1 Td (-  Step 3: Balance = $1,570 - $760 = $810 credit. The business still owes Bren $810.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 294.6 Td (-  Step 4: Enter Balance c/d $810 on the debit side so both sides total $1,570, and rule off.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 278.1 Td (-  Step 5: Bring down Balance b/d $810 on the credit side on 1 June.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 261.6 Td (Answer: Bren's account reopens on 1 June with a credit balance b/d of $810.) Tj ET
+0.24 0.10 0.55 rg 40 234.1 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 236.1 Td (Worked example 2: Discount allowed and closing accounts) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 214.1 Td (Customer Farid owed $500. He pays $475 by cheque within the discount period in full settlement. The) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 199.6 Td (discount allowed account already has a debit balance of $100. Year-end balances also include Wages) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 185.1 Td ($6,200 debit, Sales $28,000 credit and Rent received $900 credit. Show the discount entry and how each) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 170.6 Td (balance is closed.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 151.1 Td (-  Step 1: Discount allowed to Farid = $500 - $475 = $25.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 134.6 Td (-  Step 2: Entries: Debit Bank $475, Debit Discount allowed $25, Credit Farid $500. Farid's account is) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 120.1 Td (   cleared to nil.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 103.6 Td (-  Step 3: Total discount allowed = $100 + $25 = $125 debit.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 87.1 Td (-  Step 4: Close Wages: Credit Wages $6,200, Debit Income statement $6,200.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 70.6 Td (-  Step 5: Close Discount allowed: Credit Discount allowed $125, Debit Income statement $125.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 4 - Page 2 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 2029 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (-  Step 6: Close Sales: Debit Sales $28,000, Credit Income statement $28,000.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 785.5 Td (-  Step 7: Close Rent received: Debit Rent received $900, Credit Income statement $900.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 769.0 Td (Answer: Farid's discount is $25. Wages and discount allowed go to the debit of the income statement;) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 754.5 Td (sales and rent received go to its credit.) Tj ET
+0.24 0.10 0.55 rg 40 727.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 729.0 Td (Common mistakes) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 707.0 Td (-  Bringing down a balance b/d on an expense or income account. These accounts are closed to the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.5 Td (   income statement and reopen at zero.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 676.0 Td (-  Transferring drawings to the income statement. Drawings go to the capital account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 659.5 Td (-  Putting customers in the purchases ledger or suppliers in the sales ledger. Customers are in the sales) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 645.0 Td (   ledger; suppliers are in the purchases ledger.) Tj ET
+0.24 0.10 0.55 rg 40 620.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 622.5 Td (Exam tips) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 600.5 Td (-  Practise the five balancing steps until they are automatic, and always state whether the final balance is) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 586.0 Td (   debit or credit.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 569.5 Td (-  When a payment settles an account "in full" for less than the amount owed, the difference is always) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 555.0 Td (   discount. Show that calculation first.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 538.5 Td (-  A debit balance is closed by crediting the account; a credit balance is closed by debiting the account.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 4 - Page 3 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000000341 00000 n 
+0000000487 00000 n 
+0000005762 00000 n 
+0000005908 00000 n 
+0000011099 00000 n 
+0000011247 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+13329
+%%EOF

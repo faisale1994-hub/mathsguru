@@ -1,0 +1,178 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4909 >>
+stream
+0.24 0.10 0.55 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 2 - Double Entry Book-keeping - Part A) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE 0452 / O Level 7707 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.15 0.06 0.38 rg 50 750.0 Td (Chapter 2: Double Entry Book-keeping - Part A) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Accounting) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0452\) and O Level Accounting \(7707\) syllabus. Read online - view only.) Tj ET
+0.24 0.10 0.55 rg 40 684.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 686.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 664.0 Td (-  Double entry means every transaction is recorded twice: one account is debited and another account is) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 649.5 Td (   credited with the same amount.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 633.0 Td (-  Because every debit has an equal credit, total debits always equal total credits. This is the basis for the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 618.5 Td (   trial balance in Chapter 3.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 602.0 Td (-  Debit the account that receives value. Credit the account that gives value.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 585.5 Td (-  An account is a separate record for one item, person or type of expense or income. All the accounts) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 571.0 Td (   together form the ledger.) Tj ET
+0.24 0.10 0.55 rg 40 546.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 548.5 Td (The rules of double entry) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 526.5 Td (For assets and expenses, an increase is a debit and a decrease is a credit. For liabilities, capital and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 512.0 Td (income, an increase is a credit and a decrease is a debit.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 492.5 Td (-  Cash received: debit Cash, because the cash asset increases.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 476.0 Td (-  Cash paid: credit Cash, because the cash asset decreases.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 459.5 Td (-  Expense paid, such as rent or wages: debit the expense account, credit Cash or Bank.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 443.0 Td (-  Income received, such as commission received: debit Cash or Bank, credit the income account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 426.5 Td (-  Asset bought: debit the asset account, credit Cash, Bank or the supplier.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 410.0 Td (-  Liability repaid: debit the supplier or liability account, credit Cash or Bank.) Tj ET
+0.24 0.10 0.55 rg 40 385.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 387.5 Td (Purchases, sales and returns) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 365.5 Td (Goods bought for resale are recorded in the purchases account, never in an asset account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 346.0 Td (-  Goods bought for cash: debit Purchases, credit Cash.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 329.5 Td (-  Goods bought on credit: debit Purchases, credit the supplier's personal account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 313.0 Td (-  Goods sold for cash: debit Cash, credit Sales.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 296.5 Td (-  Goods sold on credit: debit the customer's personal account, credit Sales.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 280.0 Td (Returns are kept in separate accounts so the totals can be seen clearly.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 260.5 Td (-  Returns inwards are goods returned by customers. Debit Returns inwards, credit the customer's) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 246.0 Td (   account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 229.5 Td (-  Returns outwards are goods returned to suppliers. Debit the supplier's account, credit Returns) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 215.0 Td (   outwards.) Tj ET
+0.24 0.10 0.55 rg 40 190.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 192.5 Td (Personal accounts: customers and suppliers) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 170.5 Td (A personal account is kept for every credit customer and every credit supplier. A customer receives goods) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 156.0 Td (on credit, so the customer is debited. Payment, returns or discount allowed credit the customer. A) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 141.5 Td (customer normally has a debit balance \(a trade receivable\). A supplier gives value on a credit sale, so the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 127.0 Td (supplier is credited. Payment, returns or discount received debit the supplier. A supplier normally has a) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 112.5 Td (credit balance \(a trade payable\).) Tj ET
+0.24 0.10 0.55 rg 40 85.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 87.0 Td (Expenses, income, drawings and loans) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 2 - Page 1 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5262 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (Each expense \(rent, wages, insurance\) and each other income \(commission received, rent received\) has) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 787.5 Td (its own account. Expenses are debited; income is credited. Drawings are recorded in a drawings account) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 773.0 Td (when they happen.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 753.5 Td (-  Owner takes cash for personal use: debit Drawings, credit Cash.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 737.0 Td (-  Owner takes goods for personal use: debit Drawings, credit Purchases, at cost price.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 720.5 Td (At the end of the year total drawings are transferred to the capital account. A loan is a liability. Received:) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 706.0 Td (debit Cash or Bank, credit Loan. Repaid: debit Loan, credit Cash or Bank. Interest is an expense: debit) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 691.5 Td (Loan interest, credit Cash or Bank.) Tj ET
+0.24 0.10 0.55 rg 40 664.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 666.0 Td (Formats you must know) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 644.0 Td (A ledger account has a debit side on the left and a credit side on the right. Each side shows the date, the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 629.5 Td (name of the other account involved, and the amount.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 610.0 Td (                    Cash account) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 597.4 Td (Dr                                                Cr) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 584.8 Td (2027                                   2027) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 572.2 Td (Jan 1  Capital              $1,000     Jan 5  Purchases   $300) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 559.6 Td (Jan 8  Sales                  $250     Jan 9  Rent        $150) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 542.0 Td (The debit side shows cash received \($1,000 from capital and $250 from sales\). The credit side shows) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 527.5 Td (cash paid out \($300 for purchases and $150 for rent\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 508.0 Td (                    Amara account) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 495.4 Td (Dr                                                Cr) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 482.8 Td (2027                                   2027) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 470.2 Td (Feb 3  Sales                  $420     Feb 20 Bank        $400) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 452.6 Td (Amara bought goods on credit for $420 \(debit\) and later paid $400 \(credit\), so Amara still owes $20.) Tj ET
+0.24 0.10 0.55 rg 40 425.1 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 427.1 Td (Worked example 1: A week of cash transactions) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 405.1 Td (Nadia starts a business on 1 March with $4,000 cash as capital. On 2 March she buys goods for cash) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 390.6 Td ($1,100. On 3 March she sells goods for cash $640. On 4 March she pays rent $350 in cash. On 5 March) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 376.1 Td (she receives commission $90 in cash. Write up the cash account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 356.6 Td (-  Step 1: Capital received. Debit Cash $4,000, credit Capital $4,000.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 340.1 Td (-  Step 2: Goods bought. Debit Purchases $1,100, credit Cash $1,100.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 323.6 Td (-  Step 3: Goods sold. Debit Cash $640, credit Sales $640.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 307.1 Td (-  Step 4: Rent paid. Debit Rent $350, credit Cash $350.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 290.6 Td (-  Step 5: Commission received. Debit Cash $90, credit Commission received $90.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 274.1 Td (-  Step 6: Total the cash account. Debit side: $4,000 + $640 + $90 = $4,730. Credit side: $1,100 + $350 =) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 259.6 Td (   $1,450. Balance: $4,730 - $1,450 = $3,280 debit.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 243.1 Td (Answer: Nadia has $3,280 cash left, a debit balance of $3,280 on the cash account.) Tj ET
+0.24 0.10 0.55 rg 40 215.6 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 217.6 Td (Worked example 2: Credit transactions with returns) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 195.6 Td (On 1 April Omar buys goods on credit from Petra for $950. On 6 April he returns faulty goods costing $130) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 181.1 Td (to Petra. On 10 April he sells goods on credit to Lena for $720. On 15 April Lena returns goods costing) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 166.6 Td ($85. Show the personal account balances.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 147.1 Td (-  Step 1: Purchase on credit. Debit Purchases $950, credit Petra $950. Petra has a credit balance of) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 132.6 Td (   $950.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 116.1 Td (-  Step 2: Returns outwards. Debit Petra $130, credit Returns outwards $130. Petra's balance: $950 -) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 101.6 Td (   $130 = $820 credit still owed.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 85.1 Td (-  Step 3: Sale on credit. Debit Lena $720, credit Sales $720. Lena has a debit balance of $720.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 2 - Page 2 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 2138 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (-  Step 4: Returns inwards. Debit Returns inwards $85, credit Lena $85. Lena's balance: $720 - $85 =) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 787.5 Td (   $635 debit still owed.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 771.0 Td (Answer: Omar owes Petra $820, and Lena owes Omar $635.) Tj ET
+0.24 0.10 0.55 rg 40 743.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 745.5 Td (Common mistakes) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 723.5 Td (-  Debiting purchases when a non-current asset such as machinery is bought. Purchases is only for) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 709.0 Td (   goods for resale.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.5 Td (-  Recording returns in the sales or purchases account instead of the separate returns accounts.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 676.0 Td (-  Using the cash account for a cheque payment. Cheques go through the bank account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 659.5 Td (-  Crediting the customer's account when goods are sold on credit. The customer receives goods, so the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 645.0 Td (   customer is debited.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 628.5 Td (-  Recording goods taken by the owner at selling price. Always use cost price.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 612.0 Td (-  Forgetting the second entry. Every transaction needs one debit and one equal credit.) Tj ET
+0.24 0.10 0.55 rg 40 587.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 589.5 Td (Exam tips) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 567.5 Td (-  Write the two account names first, then decide debit and credit, then add the amounts.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 551.0 Td (-  Learn the normal balances: assets, expenses, purchases, returns inwards and drawings are debit;) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 536.5 Td (   liabilities, capital, income, sales and returns outwards are credit.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 520.0 Td (-  If a person's name is given, a personal account is almost certainly one of the two accounts.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 2 - Page 3 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000000341 00000 n 
+0000000487 00000 n 
+0000005448 00000 n 
+0000005594 00000 n 
+0000010908 00000 n 
+0000011056 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+13247
+%%EOF

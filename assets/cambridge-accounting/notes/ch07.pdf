@@ -1,0 +1,186 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4949 >>
+stream
+0.24 0.10 0.55 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 7 - Books of Prime Entry) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE 0452 / O Level 7707 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.15 0.06 0.38 rg 50 750.0 Td (Chapter 7: Books of Prime Entry) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Accounting) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0452\) and O Level Accounting \(7707\) syllabus. Read online - view only.) Tj ET
+0.24 0.10 0.55 rg 40 684.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 686.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 664.0 Td (-  A book of prime entry, also called a day book, is where a transaction is recorded for the FIRST time,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 649.5 Td (   using a business document as the source.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 633.0 Td (-  Transactions are recorded in date order, one type per book. The main books are the purchases) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 618.5 Td (   journal, sales journal, purchases returns journal, sales returns journal, general journal and cash book.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 602.0 Td (-  Credit transactions are written in the journals first and posted to the ledger later. Cash and bank) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 587.5 Td (   transactions go straight into the cash book.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 571.0 Td (-  At the end of a period, usually a month, each journal total is posted to the ledger in one entry, while) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 556.5 Td (   each line is posted to the personal account of the customer or supplier.) Tj ET
+0.24 0.10 0.55 rg 40 532.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 534.0 Td (The purchases journal) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 512.0 Td (-  The purchases journal records goods bought on credit for resale. The source document is the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 497.5 Td (   purchase invoice received from the supplier.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 481.0 Td (-  Only credit purchases of goods for resale go in this book. Cash purchases go in the cash book, and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 466.5 Td (   assets bought on credit go in the general journal.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 450.0 Td (-  Each line shows the date, the supplier's name and the invoice amount after trade discount.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 433.5 Td (-  At month end the total is debited to the purchases account, and each supplier's account is credited) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 419.0 Td (   with his own amount.) Tj ET
+0.24 0.10 0.55 rg 40 394.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 396.5 Td (The sales journal) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 374.5 Td (-  The sales journal records goods sold on credit. The source document is the copy of the sales invoice) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 360.0 Td (   sent to the customer.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 343.5 Td (-  Cash sales are not entered here; they go in the cash book. Credit sales of old non-current assets go in) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 329.0 Td (   the general journal.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 312.5 Td (-  Each line shows the date, the customer's name and the invoice amount after trade discount.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 296.0 Td (-  At month end the total is credited to the sales account, and each customer's account is debited with) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 281.5 Td (   his own amount.) Tj ET
+0.24 0.10 0.55 rg 40 257.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 259.0 Td (The returns journals) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 237.0 Td (-  The purchases returns journal \(returns outwards\) records goods returned BY the business TO) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 222.5 Td (   suppliers. Source: the credit note received from the supplier.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 206.0 Td (-  The sales returns journal \(returns inwards\) records goods returned TO the business BY customers.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 191.5 Td (   Source: the copy of the credit note issued.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 175.0 Td (-  The purchases returns total is credited to the purchases returns account, and each supplier's account) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 160.5 Td (   is debited.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 144.0 Td (-  The sales returns total is debited to the sales returns account, and each customer's account is) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 129.5 Td (   credited.) Tj ET
+0.24 0.10 0.55 rg 40 105.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 107.0 Td (The general journal) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 85.0 Td (-  The general journal records transactions that fit no other book of prime entry.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 7 - Page 1 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 4865 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (-  Typical uses are: opening entries, buying or selling non-current assets on credit, correction of errors,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 787.5 Td (   and unusual items such as a bad debt written off.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 771.0 Td (-  Each entry shows the date, the accounts debited and credited, the amounts, and a short explanation) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 756.5 Td (   called a narrative. Total debits must equal total credits.) Tj ET
+0.24 0.10 0.55 rg 40 732.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 734.0 Td (The cash book) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 712.0 Td (-  The cash book is unusual: it is BOTH a book of prime entry AND a ledger account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 695.5 Td (-  It records all money received and paid, in cash and through the bank, and it replaces the cash account) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 681.0 Td (   and the bank account in the ledger.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 664.5 Td (-  A two-column cash book has cash and bank columns on each side. Receipts are entered on the debit) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 650.0 Td (   side, payments on the credit side.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 633.5 Td (-  A three-column cash book adds a discount column on each side: discount allowed with receipts from) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 619.0 Td (   customers, discount received with payments to suppliers. The discount columns are memorandum) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 604.5 Td (   columns; they are totalled and posted.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 588.0 Td (-  Because the cash book is a ledger account, its balances are used directly in the trial balance.) Tj ET
+0.24 0.10 0.55 rg 40 563.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 565.5 Td (Formats you must know) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 543.5 Td (A purchases journal for one week:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 524.0 Td (Purchases Journal) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 511.4 Td (Date        Supplier              Amount $) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 498.8 Td (2027) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 486.2 Td (Mar  3      Hill Trading               420) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 473.6 Td (Mar  5      Northgate Ltd              265) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 461.0 Td (Mar  9      Hill Trading               180) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 448.4 Td (                                       -----) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 435.8 Td (Total posted to purchases account      865) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 418.2 Td (A general journal entry:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 398.7 Td (General Journal) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 386.1 Td (Date        Account                    Dr $    Cr $) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 373.5 Td (2027) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 360.9 Td (Apr  1      Machinery account         2,400) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 348.3 Td (              Apex Motors                     2,400) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 335.7 Td (        Bought a delivery van on) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 323.1 Td (        credit from Apex Motors) Tj ET
+0.24 0.10 0.55 rg 40 297.5 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 299.5 Td (Worked example 1: Sales journal total and posting) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 277.5 Td (In June a shop issued these credit invoices: 4 June, R Patel $315; 11 June, S Chen $480; 19 June, R) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 263.0 Td (Patel $205; 26 June, T Osei $390. Calculate the total and state the ledger postings.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 243.5 Td (-  Step 1: Add the invoices: $315 + $480 = $795.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 227.0 Td (-  Step 2: Add the next invoice: $795 + $205 = $1,000.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 210.5 Td (-  Step 3: Add the last invoice: $1,000 + $390 = $1,390.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 194.0 Td (-  Step 4: Total of the sales journal for June = $1,390.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 177.5 Td (-  Step 5: Post the total: credit the sales account with $1,390.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 161.0 Td (-  Step 6: Debit the personal accounts: R Patel $315 + $205 = $520, S Chen $480, T Osei $390. Check:) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 146.5 Td (   $520 + $480 + $390 = $1,390, agreeing with the total.) Tj ET
+0.24 0.10 0.55 rg 40 122.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 124.0 Td (Worked example 2: Purchases returns journal) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 102.0 Td (During August the business returned goods to suppliers and received credit notes: 6 August, Hill Trading) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 87.5 Td ($45; 14 August, Northgate Ltd $30; 22 August, Hill Trading $25. Calculate the total and state the postings.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 7 - Page 2 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 2639 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (-  Step 1: Add the credit notes: $45 + $30 = $75.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 785.5 Td (-  Step 2: Add the last credit note: $75 + $25 = $100.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 769.0 Td (-  Step 3: Total of the purchases returns journal = $100.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 752.5 Td (-  Step 4: Credit the purchases returns account with the total, $100.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 736.0 Td (-  Step 5: Debit each supplier's account: Hill Trading $45 + $25 = $70, Northgate Ltd $30. Check: $70 +) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 721.5 Td (   $30 = $100, agreeing with the total.) Tj ET
+0.24 0.10 0.55 rg 40 697.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 699.0 Td (Common mistakes) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 677.0 Td (-  Entering cash purchases or cash sales in the journals. The journals are for credit transactions only;) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 662.5 Td (   cash items belong in the cash book.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 646.0 Td (-  Entering a non-current asset, such as a vehicle, in the purchases journal. That journal is only for) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 631.5 Td (   goods for resale; assets on credit go in the general journal.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 615.0 Td (-  Posting the journal total to every personal account. Personal accounts get their own lines; only the total) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 600.5 Td (   goes to the main account.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 584.0 Td (-  Mixing up returns inwards \(IN from customers\) and returns outwards \(OUT to suppliers\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 567.5 Td (-  Forgetting the narrative in a general journal entry.) Tj ET
+0.24 0.10 0.55 rg 40 543.0 3.5 13 re f
+BT /F2 12.5 Tf 0.15 0.06 0.38 rg 50 545.0 Td (Exam tips) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 523.0 Td (-  Read the question for the words cash, bank or credit. That word decides the book used.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 506.5 Td (-  When asked for a day-book total, add carefully and show the addition; an arithmetic slip loses the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 492.0 Td (   mark.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 475.5 Td (-  Learn the posting pattern: the journal total goes to one main account; the individual lines go to the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 461.0 Td (   personal accounts on the opposite side.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 444.5 Td (-  If a transaction fits nowhere else, the answer is almost always the general journal.) Tj ET
+BT /F1 8 Tf 0.45 0.42 0.55 rg 50 30 Td (MathsGuru - Cambridge Accounting Chapter 7 - Page 3 of 3 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000000341 00000 n 
+0000000487 00000 n 
+0000005488 00000 n 
+0000005634 00000 n 
+0000010551 00000 n 
+0000010699 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+13391
+%%EOF
