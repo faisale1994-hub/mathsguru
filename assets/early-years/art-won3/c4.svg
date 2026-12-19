@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Chapter 4 · Position Words illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <circle cx="712" cy="26" r="120" fill="#fff" opacity="0.08"/>
+  <circle cx="60" cy="300" r="130" fill="#fff" opacity="0.06"/>
+  <circle cx="468" cy="238" r="54" fill="#fbbf24" opacity="0.16"/>
+  <text x="64" y="150" font-size="120" font-weight="900" fill="#ffffff" opacity="0.28" font-family="Verdana, Geneva, sans-serif">4</text>
+  <text x="200" y="128" font-size="40" font-weight="900" fill="#ffffff" font-family="Verdana, Geneva, sans-serif">Position Words</text>
+  <text x="202" y="182" font-size="30" font-weight="700" fill="#fde68a" font-family="Verdana, Geneva, sans-serif">in / on / under</text>
+  <text x="202" y="228" font-size="22" font-weight="700" fill="#ffffff" opacity="0.85" font-family="Verdana, Geneva, sans-serif">World of Numbers · Kindergarten · Chapter 4</text>
+</svg>
