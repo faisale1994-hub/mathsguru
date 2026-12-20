@@ -1,0 +1,87 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4394 >>
+stream
+BT /F1 17 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 792.0 Tm (Chapter 37 - Sampling and Estimation) Tj ET
+0.490 0.180 0.070 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Sampling and estimation \(Statistics 2\): the sample mean's distribution, unbiased estimates) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (and confidence intervals.) Tj ET
+0.490 0.180 0.070 rg 48.0 699.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 703.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 665.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 649.0 Tm (A population has mean 50 and variance 100. Find the mean and variance of the sample mean) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 635.0 Tm (of a sample of size 25.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.0 Tm (E\(sample mean\) = mu = 50.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 607.5 Tm (Var = sigma^2/n = 100/25 = 4.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 594.0 Tm (Answer: mean 50, variance 4) Tj ET
+0.930 0.970 0.960 rg 48.0 578.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 580.5 Tm (A: mean 50, variance 4) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 554.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 538.5 Tm (A population has mean 80 and variance 144. Find the mean and variance of the sample mean) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 524.5 Tm (of a sample of size 36.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 510.5 Tm (E\(sample mean\) = mu = 80.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 497.0 Tm (Var = sigma^2/n = 144/36 = 4.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 483.5 Tm (Answer: mean 80, variance 4) Tj ET
+0.930 0.970 0.960 rg 48.0 467.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 470.0 Tm (A: mean 80, variance 4) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 444.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 428.0 Tm (A population has mean 30 and variance 64. Find the mean and variance of the sample mean of) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 414.0 Tm (a sample of size 16.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 400.0 Tm (E\(sample mean\) = mu = 30.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 386.5 Tm (Var = sigma^2/n = 64/16 = 4.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 373.0 Tm (Answer: mean 30, variance 4) Tj ET
+0.930 0.970 0.960 rg 48.0 357.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 359.5 Tm (A: mean 30, variance 4) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 333.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 317.5 Tm (A population has mean 100 and variance 225. Find the mean and variance of the sample mean) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 303.5 Tm (of a sample of size 25.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 289.5 Tm (E\(sample mean\) = mu = 100.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 276.0 Tm (Var = sigma^2/n = 225/25 = 9.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 262.5 Tm (Answer: mean 100, variance 9) Tj ET
+0.930 0.970 0.960 rg 48.0 246.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 249.0 Tm (A: mean 100, variance 9) Tj ET
+0.490 0.180 0.070 rg 48.0 220.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 224.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 193.0 Tm (- Var\(sample mean\) = sigma^2/n.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 179.5 Tm (- Unbiased variance estimate divides by n - 1.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 166.0 Tm (- 95% CI: mean +/- z x sigma/sqrt\(n\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 152.5 Tm (- CLT: sample means are near-normal for large n.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 132.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 116.0 Tm (Standard error uses sqrt\(n\), not n.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge AS & A Level Mathematics 9709 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004671 00000 n 
+0000004817 00000 n 
+0000004874 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4923
+%%EOF
