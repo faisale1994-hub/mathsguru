@@ -1,0 +1,106 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4673 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 20 - Surface Area, Volume and Compound Shapes) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 20: Surface Area, Volume and Compound Shapes) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C5.4, C5.5 - Extended adds E5.4, E5.5. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Surface area and volume of 3D solids: cuboids, prisms, cylinders, spheres, cones and pyramids, nets) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (and surface areas, and compound solids made by joining or removing parts.) Tj ET
+0.12 0.23 0.54 rg 40 630.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 632.5 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 610.5 Td (-  Volume of a prism = area of cross-section x length. This one rule covers cuboids, triangular prisms) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 596.0 Td (   and cylinders \(cross-section = circle\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 579.5 Td (-  Volume of a cylinder = pi r^2 h. Curved surface area = 2 pi r h. Total surface area adds the two circular) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 565.0 Td (   ends.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 548.5 Td (-  Volume of a sphere = \(4/3\) pi r^3. Surface area of a sphere = 4 pi r^2.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 532.0 Td (-  Volume of a cone = \(1/3\) pi r^2 h. Volume of a pyramid = \(1/3\) x base area x vertical height.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 515.5 Td (-  The 1/3 factor applies to cones and pyramids - solids that taper to a point.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 499.0 Td (-  Surface area of an open box or a tank without a lid: do not include the missing face.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 482.5 Td (-  For a hemisphere, volume = \(2/3\) pi r^3; total surface area = curved part 2 pi r^2 plus the flat circle pi) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 468.0 Td (   r^2.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 451.5 Td (-  Convert all lengths to the same unit before calculating, and state units^3 for volume, units^2 for area.) Tj ET
+0.12 0.23 0.54 rg 40 427.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 429.0 Td (Worked example 1 - Cylinder volume and surface area) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 407.0 Td (A cylinder has radius 3 cm and height 10 cm.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 394.4 Td (Volume = pi r^2 h = pi x 9 x 10 = 282.7 cm^3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 381.8 Td (Curved surface = 2 pi r h = 2 x pi x 3 x 10 = 188.5 cm^2.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 369.2 Td (Total surface area \(closed\) = 188.5 + 2 x pi x 9 = 245.0 cm^2.) Tj ET
+0.12 0.23 0.54 rg 40 343.6 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 345.6 Td (Worked example 2 - Cone volume) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 323.6 Td (A cone has base radius 6 cm and vertical height 8 cm.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 311.0 Td (Volume = 1/3 pi r^2 h = 1/3 x pi x 36 x 8) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 298.4 Td (       = 301.6 cm^3 \(1 d.p.\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 285.8 Td (Its slant height is sqrt\(6^2 + 8^2\) = 10 cm.) Tj ET
+0.12 0.23 0.54 rg 40 260.2 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 262.2 Td (Worked example 3 - Sphere) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 240.2 Td (A sphere has radius 5 cm. Find its volume and surface area.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 227.6 Td (Volume = \(4/3\) pi r^3 = \(4/3\) x pi x 125 = 523.6 cm^3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 215.0 Td (Surface area = 4 pi r^2 = 4 x pi x 25 = 314.2 cm^2.) Tj ET
+0.12 0.23 0.54 rg 40 189.4 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 191.4 Td (Worked example 4 - Triangular prism) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 169.4 Td (A prism has a triangular cross-section with base 8 cm and) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 156.8 Td (height 5 cm, and the prism is 12 cm long.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 144.2 Td (Cross-section area = 1/2 x 8 x 5 = 20 cm^2.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 131.6 Td (Volume = 20 x 12 = 240 cm^3.) Tj ET
+0.12 0.23 0.54 rg 40 106.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 108.0 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 86.0 Td (-  Diameter vs radius: halve the diameter before using any circle-based formula.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 20 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 644 >>
+stream
+BT /F1 10.5 Tf 0 0 0 rg 50 802.0 Td (-  Surface area questions: read whether the solid is open or closed, and whether it sits on the ground.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 785.5 Td (-  Cone/pyramid volumes need the VERTICAL height, not the slant height.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 769.0 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 754.5 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 20 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005205 00000 n 
+0000005351 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6046
+%%EOF

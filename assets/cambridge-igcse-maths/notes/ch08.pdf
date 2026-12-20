@@ -1,0 +1,111 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4740 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 8 - Algebraic Fractions and Indices II) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 8: Algebraic Fractions and Indices II) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C2.4 - Extended adds E2.3, E2.4. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Algebraic fractions \(adding, subtracting, multiplying, dividing and simplifying them\) and Indices II: the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (index laws applied to algebraic terms, including solving simple exponential equations \(Extended focus\).) Tj ET
+0.12 0.23 0.54 rg 40 630.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 632.5 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 610.5 Td (-  Simplify an algebraic fraction by factorising the numerator and denominator and cancelling common) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 596.0 Td (   factors.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 579.5 Td (-  Multiply fractions: multiply numerators and denominators, then simplify.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 563.0 Td (-  Divide by a fraction: multiply by its reciprocal.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 546.5 Td (-  Add or subtract: use a common denominator, exactly like number fractions.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 530.0 Td (-  Never cancel a term that is added or subtracted: \(x + 2\)/2 cannot be simplified by cancelling the 2s.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 513.5 Td (-  Index laws with algebra: x^m x x^n = x^\(m+n\); \(x^m\)^n = x^\(mn\); x^\(-n\) = 1/x^n.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 497.0 Td (-  Anything to the power 0 is 1: \(5x\)^0 = 1.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 480.5 Td (-  For equations like 2^x = 32, write both sides as powers of the same base: 32 = 2^5, so x = 5.) Tj ET
+0.12 0.23 0.54 rg 40 456.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 458.0 Td (Worked example 1 - Simplifying an algebraic fraction) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 436.0 Td (Simplify \(x^2 - 9\) / \(x^2 + 5x + 6\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 423.4 Td (Factorise: x^2 - 9 = \(x + 3\)\(x - 3\) \(difference of squares\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 410.8 Td (x^2 + 5x + 6 = \(x + 2\)\(x + 3\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 398.2 Td (Cancel the common factor \(x + 3\):) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 385.6 Td (Answer: \(x - 3\) / \(x + 2\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 373.0 Td (Check with x = 1: original = -8/12 = -2/3;) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 360.4 Td (simplified = \(1 - 3\)/\(1 + 2\) = -2/3. Agrees.) Tj ET
+0.12 0.23 0.54 rg 40 334.8 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 336.8 Td (Worked example 2 - Adding algebraic fractions) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 314.8 Td (Write as a single fraction: 3/x + 2/\(x + 1\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 302.2 Td (Common denominator x\(x + 1\):) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 289.6 Td (3\(x + 1\) + 2x        3x + 3 + 2x        5x + 3) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 277.0 Td (---------------  =  --------------  =  ---------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 264.4 Td (   x\(x + 1\)            x\(x + 1\)         x\(x + 1\)) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 251.8 Td (Answer: \(5x + 3\) / \(x\(x + 1\)\).) Tj ET
+0.12 0.23 0.54 rg 40 226.2 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 228.2 Td (Worked example 3 - Indices with algebra) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 206.2 Td (\(a\) \(2x^3\)^2 = 2^2 x x^\(3x2\) = 4x^6.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 193.6 Td (    Check: 4*x**6.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 181.0 Td (\(b\) 12x^5 / 3x^2 = 4x^\(5-2\) = 4x^3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 168.4 Td (\(c\) x^\(-2\) x x^5 = x^\(-2+5\) = x^3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 155.8 Td (\(d\) \(4x^2\)^\(1/2\) = 2x \(square root of each part\).) Tj ET
+0.12 0.23 0.54 rg 40 130.2 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 132.2 Td (Worked example 4 - Solving an exponential equation) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 110.2 Td (Solve 3^\(x\) = 81.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 97.6 Td (Write 81 as a power of 3: 81 = 3^4.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 85.0 Td (The bases are equal, so the powers are equal: x = 4.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 72.4 Td (Harder: 2^\(2x\) = 16 = 2^4 gives 2x = 4, so x = 2.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 8 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 864 >>
+stream
+0.12 0.23 0.54 rg 40 800.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 802.0 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 780.0 Td (-  You can only cancel FACTORS, never terms that are added: \(x + 6\)/3 stays as it is.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 763.5 Td (-  \(2x^3\)^2 means the whole bracket is squared: 4x^6, not 2x^6.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 747.0 Td (-  When adding fractions, multiply the numerator by the same factor you used on the denominator.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 730.5 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 716.0 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 8 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005272 00000 n 
+0000005418 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6333
+%%EOF

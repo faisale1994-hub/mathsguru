@@ -1,0 +1,122 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4859 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 15 - Geometrical Terms, Constructions and Scale Drawings) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 15: Geometrical Terms, Constructions and Scale Drawings) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C4.1, C4.2, C4.3 - Extended adds E4.1, E4.2, E4.3. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (The language of geometry \(points, lines, angles, triangles, quadrilaterals, polygons, circles\), geometrical) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (constructions with compasses and ruler, and scale drawings including bearings-based drawings.) Tj ET
+0.12 0.23 0.54 rg 40 630.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 632.5 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 610.5 Td (-  Know the names: acute \(< 90\), right \(90\), obtuse \(90-180\), reflex \(> 180\) angles; equilateral,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 596.0 Td (   isosceles, scalene and right-angled triangles.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 579.5 Td (-  Quadrilaterals: square, rectangle, parallelogram, rhombus, trapezium, kite - know their special) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 565.0 Td (   properties.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 548.5 Td (-  Parts of a circle: centre, radius, diameter, chord, arc, sector, segment, tangent.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 532.0 Td (-  Constructions: perpendicular bisector of a line, angle bisector, perpendicular from a point to a line,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 517.5 Td (   angles of 90, 60 and 45 degrees.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 501.0 Td (-  In a construction, leave all compass arcs visible - they are part of the working.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 484.5 Td (-  The locus ideas used in constructions: points equidistant from two points lie on the perpendicular) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 470.0 Td (   bisector; points equidistant from two lines lie on the angle bisector.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 453.5 Td (-  Scale drawing: convert every real length with the scale before drawing; measure angles with a) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 439.0 Td (   protractor.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 422.5 Td (-  Bearings in scale drawings are measured clockwise from north at the starting point.) Tj ET
+0.12 0.23 0.54 rg 40 398.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 400.0 Td (Worked example 1 - Perpendicular bisector construction) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 378.0 Td (To construct the perpendicular bisector of AB:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 365.4 Td (1. Compass point on A, open more than half of AB,) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 352.8 Td (   draw arcs above and below the line.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 340.2 Td (2. Without changing the compass, repeat from B.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 327.6 Td (3. Join the two points where the arcs cross.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 315.0 Td (The new line cuts AB at its midpoint at 90 degrees.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 302.4 Td (Every point on it is equidistant from A and from B.) Tj ET
+0.12 0.23 0.54 rg 40 276.8 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 278.8 Td (Worked example 2 - Angle bisector construction) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 256.8 Td (To bisect angle PQR:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 244.2 Td (1. Compass on Q, draw an arc cutting QP and QR.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 231.6 Td (2. From each cut point, draw arcs that meet inside) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 219.0 Td (   the angle.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 206.4 Td (3. Join Q to the meeting point of the arcs.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 193.8 Td (This line splits the angle into two equal angles.) Tj ET
+0.12 0.23 0.54 rg 40 168.2 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 170.2 Td (Worked example 3 - Scale drawing) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 148.2 Td (A garden is 18 m long and 12 m wide. Draw it with the) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 135.6 Td (scale 1 cm represents 3 m.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 123.0 Td (Length on paper = 18 / 3 = 6 cm.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 110.4 Td (Width on paper = 12 / 3 = 4 cm.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 97.8 Td (Draw a 6 cm by 4 cm rectangle and label the scale.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 85.2 Td (Its real area is 18 x 12 = 216 m^2 \(not 6 x 4\).) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 15 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1875 >>
+stream
+0.12 0.23 0.54 rg 40 800.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 802.0 Td (Worked example 4 - Using geometrical terms) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 780.0 Td (Name each shape from its description.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 767.4 Td (\(a\) A quadrilateral with one pair of parallel sides:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 754.8 Td (    a trapezium.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 742.2 Td (\(b\) A quadrilateral with all sides equal and opposite) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 729.6 Td (    sides parallel, but angles not 90 degrees: a rhombus.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 717.0 Td (\(c\) A triangle with two equal sides and two equal) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 704.4 Td (    angles: an isosceles triangle.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 691.8 Td (\(d\) The line from the centre of a circle to its edge:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 679.2 Td (    a radius; a line through the centre touching the) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 666.6 Td (    circle at both ends: a diameter = 2 x radius.) Tj ET
+0.12 0.23 0.54 rg 40 641.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 643.0 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 621.0 Td (-  Never rub out construction arcs - examiners award marks for them.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 604.5 Td (-  A rhombus has all sides equal; a parallelogram only needs opposite sides equal.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 588.0 Td (-  Diameter is twice the radius - a very common slip in circle questions.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 571.5 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 557.0 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 15 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005391 00000 n 
+0000005537 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+7464
+%%EOF

@@ -1,0 +1,129 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4954 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 26 - Scatter Diagrams, Cumulative Frequency and Histograms) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 26: Scatter Diagrams, Cumulative Frequency and) Tj ET
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 729.0 Td (Histograms) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 708.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 693.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 671.0 Td (Syllabus references: C9.5 - Extended adds E9.5, E9.6, E9.7. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 651.5 Td (Statistics part 2: scatter diagrams and correlation, cumulative frequency diagrams with median, quartiles) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 637.0 Td (and interquartile range, and histograms with unequal class widths \(Extended\) - plus choosing the right) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 622.5 Td (average.) Tj ET
+0.12 0.23 0.54 rg 40 595.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 597.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 575.0 Td (-  Scatter diagrams show the relationship between two quantities. Positive correlation: both increase) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 560.5 Td (   together. Negative: one increases as the other decreases.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 544.0 Td (-  Correlation describes strength and direction, but correlation does NOT prove that one quantity causes) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 529.5 Td (   the other.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 513.0 Td (-  A line of best fit passes through \(mean x, mean y\) with roughly equal numbers of points on each side;) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 498.5 Td (   use it to estimate values \(interpolation is safer than extrapolation\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 482.0 Td (-  Cumulative frequency is a running total. Plot it against the UPPER end of each class and join with a) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 467.5 Td (   smooth curve.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 451.0 Td (-  From the curve: median at cf = n/2, lower quartile at n/4, upper quartile at 3n/4. Interquartile range =) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 436.5 Td (   UQ - LQ.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 420.0 Td (-  Histograms \(Extended\): the AREA of each bar represents the frequency, so bar height = frequency) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 405.5 Td (   density = frequency / class width.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 389.0 Td (-  Box-and-whisker diagrams show lowest value, LQ, median, UQ and highest value - ideal for) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 374.5 Td (   comparing spread.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 358.0 Td (-  Choose the mean when data is even, the median when there are extreme values, the mode for) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 343.5 Td (   categorical/most-common questions.) Tj ET
+0.12 0.23 0.54 rg 40 319.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 321.0 Td (Worked example 1 - Reading a cumulative frequency curve) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 299.0 Td (The times taken by 80 students are shown on a cumulative) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 286.4 Td (frequency curve. Estimate the median and IQR.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 273.8 Td (Median: go to cf = 80 / 2 = 40 on the curve, across and) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 261.2 Td (down - say the curve gives 26 minutes.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 248.6 Td (Lower quartile: cf = 20, giving 19 minutes.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 236.0 Td (Upper quartile: cf = 60, giving 33 minutes.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 223.4 Td (IQR = 33 - 19 = 14 minutes.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 210.8 Td (\(Values are read from the curve, so small variations) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 198.2 Td (in reading are acceptable - the method is what matters.\)) Tj ET
+0.12 0.23 0.54 rg 40 172.6 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 174.6 Td (Worked example 2 - Frequency density \(Extended\)) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 152.6 Td (A histogram shows masses. The class 0-10 kg has frequency) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 140.0 Td (30 and the class 10-30 kg has frequency 40.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 127.4 Td (Frequency density for 0-10 = 30 / 10 = 3 per kg.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 114.8 Td (Frequency density for 10-30 = 40 / 20 = 2 per kg.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 102.2 Td (So the first bar is drawn TALLER \(3 units\) than the) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 89.6 Td (second \(2 units\), even though its frequency is smaller,) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 77.0 Td (because area, not height, represents frequency.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 26 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 2493 >>
+stream
+0.12 0.23 0.54 rg 40 800.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 802.0 Td (Worked example 3 - Scatter diagrams and correlation) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 780.0 Td (A scatter diagram plots ice-cream sales against daily) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 767.4 Td (temperature for 15 days. The points rise to the right,) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 754.8 Td (fairly close to a straight line.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 742.2 Td (This shows strong positive correlation: hotter days) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 729.6 Td (tend to have higher sales.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 717.0 Td (It does NOT prove temperature causes the sales - but) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 704.4 Td (here a causal link is plausible. Contrast: ice-cream) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 691.8 Td (sales also correlate with sunburn cases, but neither) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 679.2 Td (causes the other - both are caused by hot weather.) Tj ET
+0.12 0.23 0.54 rg 40 653.6 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 655.6 Td (Worked example 4 - Comparing two distributions) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 633.6 Td (Two classes take the same test. Class A: median 62,) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 621.0 Td (IQR 18. Class B: median 58, IQR 9.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 608.4 Td (Class A has the higher typical mark \(median 62 > 58\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 595.8 Td (Class B is more consistent \(IQR 9 < 18\) - its marks) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 583.2 Td (are less spread out.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 570.6 Td (A complete comparison needs both facts, in context.) Tj ET
+0.12 0.23 0.54 rg 40 545.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 547.0 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 525.0 Td (-  Plot cumulative frequency at the UPPER class boundary, never the midpoint.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 508.5 Td (-  On a histogram, check the vertical axis: if it says 'frequency density', heights are not frequencies.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 492.0 Td (-  Never claim causation from correlation alone in an exam answer.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 475.5 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 461.0 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 26 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005486 00000 n 
+0000005632 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+8177
+%%EOF

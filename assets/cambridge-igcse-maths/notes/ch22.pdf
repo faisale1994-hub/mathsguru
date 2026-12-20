@@ -1,0 +1,120 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4635 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 22 - Trigonometric Functions and Non-right-angled Triangles) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 22: Trigonometric Functions and Non-right-angled Triangles) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: E6.4, E6.5, E6.6 \(builds on C6.2\). Tier: Extended led.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Extended trigonometry: graphs of sin, cos and tan, trigonometric equations, the sine rule and cosine rule) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (for non-right-angled triangles, the area of a triangle using 1/2 ab sin C, and problems in three) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 643.5 Td (dimensions.) Tj ET
+0.12 0.23 0.54 rg 40 616.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 618.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 596.0 Td (-  y = sin x repeats every 360, ranges from -1 to 1. y = cos x is the same shape shifted: cos x = sin\(x +) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 581.5 Td (   90\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 565.0 Td (-  y = tan x repeats every 180 and has asymptotes at 90, 270, ... where it is undefined.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 548.5 Td (-  Trig equations usually have more than one solution in 0 to 360: sin x = 0.5 gives x = 30 and x = 150) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 534.0 Td (   \(sin is also positive in the second quadrant\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 517.5 Td (-  CAST diagram or graph symmetry finds all solutions: sin positive in quadrants 1-2, cos in 1-4, tan in) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 503.0 Td (   1-3.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 486.5 Td (-  Sine rule: a / sin A = b / sin B = c / sin C - use with a known side-angle pair.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 470.0 Td (-  Cosine rule: a^2 = b^2 + c^2 - 2bc cos A - use when you know two sides and the included angle, or all) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 455.5 Td (   three sides.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 439.0 Td (-  Area of a triangle = 1/2 ab sin C, where C is the INCLUDED angle between sides a and b.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 422.5 Td (-  In 3D problems, first find a length inside the solid using one right-angled triangle, then use it in a) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 408.0 Td (   second triangle.) Tj ET
+0.12 0.23 0.54 rg 40 383.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 385.5 Td (Worked example 1 - Sine rule) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 363.5 Td (In triangle ABC, A = 52 degrees, B = 71 degrees and) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 350.9 Td (a = BC = 10 cm. Find b = AC.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 338.3 Td (        a           b) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 325.7 Td (     -------  =  -------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 313.1 Td (     sin A       sin B) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 300.5 Td (        10          b) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 287.9 Td (     -------  =  -------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 275.3 Td (     sin 52      sin 71) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 262.7 Td (b = 10 x sin 71 / sin 52 = 12.00 cm.) Tj ET
+0.12 0.23 0.54 rg 40 237.1 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 239.1 Td (Worked example 2 - Cosine rule) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 217.1 Td (Two sides of a triangle are 7 cm and 9 cm with the angle) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 204.5 Td (between them 64 degrees. Find the third side.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 191.9 Td (a^2 = b^2 + c^2 - 2bc cos A) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 179.3 Td (    = 49 + 81 - 2\(7\)\(9\) cos 64) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 166.7 Td (    = 130 - 55.2 = 74.8.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 154.1 Td (a = sqrt\(74.8\) = 8.65 cm.) Tj ET
+0.12 0.23 0.54 rg 40 128.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 130.5 Td (Worked example 3 - Area of a triangle) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 108.5 Td (Find the area of a triangle with sides 8 cm and 11 cm) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 95.9 Td (and the included angle 47 degrees.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 83.3 Td (Area = 1/2 ab sin C = 1/2 x 8 x 11 x sin 47) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 70.7 Td (     = 32.2 cm^2 \(1 d.p.\).) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 22 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1630 >>
+stream
+0.12 0.23 0.54 rg 40 800.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 802.0 Td (Worked example 4 - Solving a trig equation) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 780.0 Td (Solve cos x = -0.4 for 0 <= x <= 360 degrees.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 767.4 Td (First value: x = cos^-1\(-0.4\) = 113.6 degrees.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 754.8 Td (Cos is negative in the 2nd and 3rd quadrants, so the) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 742.2 Td (second solution is 360 - 113.6 = 246.4 degrees.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 729.6 Td (Solutions: 113.6 and 246.4 degrees.) Tj ET
+0.12 0.23 0.54 rg 40 704.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 706.0 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 684.0 Td (-  The sine rule can give two possible triangles \(the ambiguous case\) when finding an angle - check) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 669.5 Td (   whether the obtuse solution also fits.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 653.0 Td (-  In the cosine rule, the angle must be the one BETWEEN the two known sides \(opposite the side you) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 638.5 Td (   want\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 622.0 Td (-  Area formula: the angle must be the included angle between the two sides you multiply.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 605.5 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 591.0 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 22 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005167 00000 n 
+0000005313 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6995
+%%EOF

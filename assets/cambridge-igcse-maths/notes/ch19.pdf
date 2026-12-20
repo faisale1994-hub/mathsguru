@@ -1,0 +1,110 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4657 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 19 - Perimeter, Area and Circles) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 19: Perimeter, Area and Circles) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C5.1, C5.2, C5.3 - Extended adds E5.1, E5.2, E5.3. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Mensuration with 2D shapes: units and unit conversions \(including areas and volumes\), perimeter and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (area of rectangles, triangles, parallelograms, trapeziums and compound shapes, and the circumference,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 643.5 Td (area, arcs and sectors of circles.) Tj ET
+0.12 0.23 0.54 rg 40 616.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 618.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 596.0 Td (-  Area of a triangle = 1/2 x base x perpendicular height.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 579.5 Td (-  Area of a parallelogram = base x perpendicular height. Area of a trapezium = 1/2 x \(sum of parallel) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 565.0 Td (   sides\) x distance between them.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 548.5 Td (-  Circumference of a circle = 2 pi r = pi d. Area = pi r^2.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 532.0 Td (-  Arc length = \(angle / 360\) x 2 pi r. Sector area = \(angle / 360\) x pi r^2.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 515.5 Td (-  Unit conversions: 1 m = 100 cm, so 1 m^2 = 100^2 = 10 000 cm^2 and 1 m^3 = 100^3 cm^3. Areas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 501.0 Td (   and volumes use the SQUARE/CUBE of the length conversion.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 484.5 Td (-  1 litre = 1000 cm^3. 1 hectare = 10 000 m^2.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 468.0 Td (-  For compound shapes, split them into rectangles/triangles \(or add/subtract a missing piece\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 451.5 Td (-  Give answers with units, and leave pi answers exact or use pi = 3.142 as instructed.) Tj ET
+0.12 0.23 0.54 rg 40 427.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 429.0 Td (Worked example 1 - Trapezium area) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 407.0 Td (A trapezium has parallel sides 12 cm and 5 cm, with 4 cm) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 394.4 Td (between them. Find its area.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 381.8 Td (Area = 1/2 x \(12 + 5\) x 4 = 1/2 x 17 x 4 = 34 cm^2.) Tj ET
+0.12 0.23 0.54 rg 40 356.2 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 358.2 Td (Worked example 2 - Circle calculations) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 336.2 Td (A circle has radius 7 cm. Find its circumference and area.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 323.6 Td (Circumference = 2 pi r = 2 x pi x 7 = 44.0 cm \(1 d.p.\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 311.0 Td (Area = pi r^2 = pi x 49 = 153.9 cm^2 \(1 d.p.\).) Tj ET
+0.12 0.23 0.54 rg 40 285.4 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 287.4 Td (Worked example 3 - Arc and sector) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 265.4 Td (A sector of a circle of radius 6 cm has angle 80 degrees.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 252.8 Td (Find the arc length and the sector area.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 240.2 Td (            80                 80) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 227.6 Td (Arc =  ----- x 2 pi \(6\)  =  ----- x 12 pi = 8.38 cm.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 215.0 Td (            360                360) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 202.4 Td (              80) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 189.8 Td (Area =  ----- x pi \(6^2\) = 25.13 cm^2.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 177.2 Td (              360) Tj ET
+0.12 0.23 0.54 rg 40 151.6 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 153.6 Td (Worked example 4 - Compound shape) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 131.6 Td (An L-shaped room is a 12 m by 8 m rectangle with a) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 119.0 Td (4 m by 3 m rectangle removed from one corner.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 106.4 Td (Method: area of the full rectangle minus the missing part.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 93.8 Td (Full: 12 x 8 = 96 m^2. Missing: 4 x 3 = 12 m^2.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 81.2 Td (Area = 96 - 12 = 84 m^2.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 19 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 855 >>
+stream
+0.12 0.23 0.54 rg 40 800.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 802.0 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 780.0 Td (-  Use the PERPENDICULAR height in triangle/parallelogram areas - not a slanted side.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 763.5 Td (-  Converting areas: 1 m^2 is 10 000 cm^2, not 100 cm^2.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 747.0 Td (-  Sector questions: the fraction is angle/360 of the full circle - use it for both arc and area.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 730.5 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 716.0 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 19 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005189 00000 n 
+0000005335 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6241
+%%EOF

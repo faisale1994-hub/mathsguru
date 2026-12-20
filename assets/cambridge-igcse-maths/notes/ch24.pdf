@@ -1,0 +1,114 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4770 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 24 - Probability) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 24: Probability) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C8.1, C8.2, C8.3 - Extended adds E8.4. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Probability: the probability scale, theoretical and experimental probability, relative and expected) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (frequency, combined events with tree diagrams and Venn diagrams, and \(Extended\) conditional) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 643.5 Td (probability.) Tj ET
+0.12 0.23 0.54 rg 40 616.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 618.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 596.0 Td (-  Probability = number of successful outcomes / total number of equally likely outcomes. Probabilities lie) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 581.5 Td (   between 0 \(impossible\) and 1 \(certain\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 565.0 Td (-  P\(event does not happen\) = 1 - P\(event happens\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 548.5 Td (-  Relative frequency = frequency of the outcome / number of trials. More trials give a better estimate of) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 534.0 Td (   the true probability.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 517.5 Td (-  Expected frequency = probability x number of trials.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 501.0 Td (-  For independent events: P\(A and B\) = P\(A\) x P\(B\) \(multiply along tree diagram branches\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 484.5 Td (-  P\(A or B\) = P\(A\) + P\(B\) for mutually exclusive events; add the relevant branches of a tree diagram.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 468.0 Td (-  Without replacement, the denominators change on the second draw - the events are not independent.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 451.5 Td (-  Conditional probability \(Extended\): P\(A given B\) = P\(A and B\) / P\(B\) - the sample space is restricted) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 437.0 Td (   to B.) Tj ET
+0.12 0.23 0.54 rg 40 412.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 414.5 Td (Worked example 1 - Basic probability) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 392.5 Td (A bag has 4 red, 3 blue and 5 green counters \(12 in total\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 379.9 Td (\(a\) P\(red\) = 4/12 = 1/3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 367.3 Td (\(b\) P\(not green\) = 1 - 5/12 = 7/12.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 354.7 Td (\(c\) In 60 draws \(with replacement\), the expected number) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 342.1 Td (    of blues = 60 x 3/12 = 15.) Tj ET
+0.12 0.23 0.54 rg 40 316.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 318.5 Td (Worked example 2 - Two independent events) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 296.5 Td (A fair coin is spun twice. Find the probability of two heads.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 283.9 Td (P\(head\) = 1/2 each time, and the spins are independent.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 271.3 Td (P\(two heads\) = 1/2 x 1/2 = 1/4.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 258.7 Td (P\(at least one head\) = 1 - P\(two tails\) = 1 - 1/4 = 3/4.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 246.1 Td (The '1 minus' method is quicker for 'at least one'.) Tj ET
+0.12 0.23 0.54 rg 40 220.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 222.5 Td (Worked example 3 - Without replacement - tree diagram) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 200.5 Td (A bag has 3 red and 2 blue counters. Two counters are) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 187.9 Td (taken out without replacement. Find P\(both red\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 175.3 Td (First draw: P\(red\) = 3/5.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 162.7 Td (Second draw: 2 red and 2 blue remain, so P\(red\) = 2/4.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 150.1 Td (P\(both red\) = 3/5 x 2/4 = 6/20 = 3/10.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 137.5 Td (Note how the denominator fell from 5 to 4.) Tj ET
+0.12 0.23 0.54 rg 40 111.9 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 113.9 Td (Worked example 4 - Conditional probability \(Extended\)) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 91.9 Td (In a class, 12 students study French, 8 study German and) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 79.3 Td (5 study both. A student who studies French is chosen at) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 24 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1196 >>
+stream
+BT /F3 9.3 Tf 0 0 0 rg 52 802.0 Td (random. Find the probability that they also study German.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 789.4 Td (Restrict the sample space to the 12 French students.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 776.8 Td (Of these, 5 study German.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 764.2 Td (P\(German | French\) = 5/12.) Tj ET
+0.12 0.23 0.54 rg 40 738.6 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 740.6 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 718.6 Td (-  Always simplify probabilities and keep them as fractions, decimals or percentages consistently.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 702.1 Td (-  'At least one' almost always means: 1 - P\(none\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 685.6 Td (-  Without replacement changes the second probability - draw the tree with the new totals.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 669.1 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 654.6 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 24 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005302 00000 n 
+0000005448 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6696
+%%EOF

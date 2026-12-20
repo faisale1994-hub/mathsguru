@@ -1,0 +1,124 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4816 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 1 - Types of Number and Sets) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 1: Types of Number and Sets) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C1.1, C1.2 - Extended adds E1.1, E1.2. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (This chapter covers the language of number - natural numbers, integers, primes, squares, cubes,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (factors, multiples, rational and irrational numbers and reciprocals - and the set notation and Venn) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 643.5 Td (diagrams used throughout the 0580 syllabus.) Tj ET
+0.12 0.23 0.54 rg 40 616.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 618.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 596.0 Td (-  Natural numbers are the counting numbers 1, 2, 3, ... Integers also include 0 and the negative whole) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 581.5 Td (   numbers.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 565.0 Td (-  A prime number has exactly two factors: 1 and itself. Note that 1 is NOT prime, and 2 is the only even) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 550.5 Td (   prime.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 534.0 Td (-  Square numbers: 1, 4, 9, 16, 25, ... Cube numbers: 1, 8, 27, 64, 125, ...) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 517.5 Td (-  The HCF of two numbers is the largest number that divides both. The LCM is the smallest number that) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 503.0 Td (   is a multiple of both.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 486.5 Td (-  A rational number can be written as a fraction of two integers. Irrational numbers \(like sqrt\(2\) and pi\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 472.0 Td (   cannot.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 455.5 Td (-  The reciprocal of a number is 1 divided by the number: the reciprocal of 3/4 is 4/3.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 439.0 Td (-  Set notation: n\(A\) is the number of elements in A; the universal set is written with the symbol shown in) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 424.5 Td (   your syllabus as E \(xi\). A' is the complement of A.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 408.0 Td (-  A U B is the union \(in A or B or both\); A n B is the intersection \(in both A and B\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 391.5 Td (-  On a Venn diagram with two sets, always work from the intersection outwards.) Tj ET
+0.12 0.23 0.54 rg 40 367.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 369.0 Td (Worked example 1 - HCF and LCM of 24 and 36) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 347.0 Td (Write each number as a product of prime factors.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 334.4 Td (24 = 2 x 2 x 2 x 3 = 2^3 x 3) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 321.8 Td (36 = 2 x 2 x 3 x 3 = 2^2 x 3^2) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 309.2 Td (HCF = product of the lowest powers of common primes) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 296.6 Td (    = 2^2 x 3 = 12) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 284.0 Td (LCM = product of the highest powers of all primes) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 271.4 Td (    = 2^3 x 3^2 = 72) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 258.8 Td (Answer: HCF = 12, LCM = 72) Tj ET
+0.12 0.23 0.54 rg 40 233.2 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 235.2 Td (Worked example 2 - Classifying numbers) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 213.2 Td (Decide whether each number is rational or irrational.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 200.6 Td (\(a\) 0.777... \(recurring\) - the digits repeat in a pattern,) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 188.0 Td (    so it is rational: it equals 7/9.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 175.4 Td (\(b\) sqrt\(16\) = 4 exactly, so it is rational \(an integer\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 162.8 Td (\(c\) sqrt\(7\) cannot be written as a fraction and its decimal) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 150.2 Td (    never ends or repeats, so it is irrational.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 137.6 Td (\(d\) pi is irrational, but 22/7 is only an approximation to pi.) Tj ET
+0.12 0.23 0.54 rg 40 112.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 114.0 Td (Worked example 3 - Using set notation) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 92.0 Td (E = {1, 2, 3, ..., 12}, A = {even numbers}, B = {multiples of 3}.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 79.4 Td (A = {2, 4, 6, 8, 10, 12} so n\(A\) = 6.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 1 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 2062 >>
+stream
+BT /F3 9.3 Tf 0 0 0 rg 52 802.0 Td (B = {3, 6, 9, 12} so n\(B\) = 4.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 789.4 Td (A n B = {6, 12} \(in both sets\) so n\(A n B\) = 2.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 776.8 Td (A U B = {2, 3, 4, 6, 8, 9, 10, 12} so n\(A U B\) = 8.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 764.2 Td (Check: n\(A U B\) = n\(A\) + n\(B\) - n\(A n B\) = 6 + 4 - 2 = 8.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 751.6 Td (A' = {1, 3, 5, 7, 9, 11} \(in E but not in A\).) Tj ET
+0.12 0.23 0.54 rg 40 726.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 728.0 Td (Worked example 4 - Reciprocals) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 706.0 Td (Find the reciprocal of each number.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 693.4 Td (\(a\) Reciprocal of 5 is 1/5 \(because 5 x 1/5 = 1\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 680.8 Td (\(b\) Reciprocal of 2/3 is 3/2 \(turn the fraction over\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 668.2 Td (\(c\) Reciprocal of 0.25: first write 0.25 = 1/4,) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 655.6 Td (    so the reciprocal is 4.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 643.0 Td (\(d\) Reciprocal of -2 is -1/2 \(the sign stays\).) Tj ET
+0.12 0.23 0.54 rg 40 617.4 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 619.4 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 597.4 Td (-  1 is not a prime number - it has only one factor.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 580.9 Td (-  Do not confuse HCF \(divide\) with LCM \(multiple\): the HCF is never bigger than both numbers, the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 566.4 Td (   LCM is never smaller.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 549.9 Td (-  n\(A U B\) is not n\(A\) + n\(B\) unless the sets do not overlap - subtract the intersection.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 533.4 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 518.9 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 1 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005348 00000 n 
+0000005494 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+7608
+%%EOF

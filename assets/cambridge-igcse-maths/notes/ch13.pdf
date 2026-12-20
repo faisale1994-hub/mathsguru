@@ -1,0 +1,111 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4759 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 13 - Functions and Differentiation) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 13: Functions and Differentiation) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: E2.13, E2.12. Tier: Extended only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Extended only: functions \(notation, domain, range, composite and inverse functions\) and differentiation) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (\(the derivative as a gradient function, stationary points, and using derivatives in practical problems\).) Tj ET
+0.12 0.23 0.54 rg 40 630.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 632.5 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 610.5 Td (-  f\(x\) means the function f applied to x. f\(3\) means substitute 3 into the rule.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 594.0 Td (-  The domain is the set of inputs; the range is the set of outputs.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 577.5 Td (-  Composite function fg\(x\) means f\(g\(x\)\): apply g FIRST, then f.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 561.0 Td (-  The inverse function f^-1 reverses the rule: to find it, swap x and y and rearrange.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 544.5 Td (-  f^-1 is not 1/f. The graph of f^-1 is the reflection of the graph of f in the line y = x.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 528.0 Td (-  Differentiation: if y = x^n then dy/dx = n x^\(n-1\). Constants differentiate to 0.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 511.5 Td (-  dy/dx is the gradient of the curve; at a stationary point dy/dx = 0.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 495.0 Td (-  A stationary point is a maximum if the gradient changes + to -, a minimum if it changes - to + \(or use) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 480.5 Td (   the sign of dy/dx either side\).) Tj ET
+0.12 0.23 0.54 rg 40 456.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 458.0 Td (Worked example 1 - Composite functions) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 436.0 Td (f\(x\) = 2x + 1 and g\(x\) = x^2. Find fg\(3\) and gf\(3\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 423.4 Td (fg\(3\): apply g first: g\(3\) = 9; then f: f\(9\) = 2\(9\) + 1 = 19.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 410.8 Td (gf\(3\): apply f first: f\(3\) = 7; then g: g\(7\) = 49.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 398.2 Td (fg\(3\) = 19 but gf\(3\) = 49 - order matters.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 385.6 Td (In general fg\(x\) = 2*x**2 + 1 and gf\(x\) = 4*x**2 + 4*x + 1.) Tj ET
+0.12 0.23 0.54 rg 40 360.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 362.0 Td (Worked example 2 - Inverse function) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 340.0 Td (Find the inverse of f\(x\) = 3x - 6.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 327.4 Td (Write y = 3x - 6. Swap x and y: x = 3y - 6.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 314.8 Td (Rearrange: x + 6 = 3y, so y = \(x + 6\) / 3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 302.2 Td (f^-1\(x\) = \(x + 6\) / 3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 289.6 Td (Check: f\(4\) = 6 and f^-1\(6\) = \(6 + 6\)/3 = 4. It reverses.) Tj ET
+0.12 0.23 0.54 rg 40 264.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 266.0 Td (Worked example 3 - Differentiating) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 244.0 Td (Differentiate y = 4x^3 - 5x + 7 term by term.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 231.4 Td (d/dx of 4x^3 is 3 x 4 x^2 = 12x^2.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 218.8 Td (d/dx of -5x is -5. d/dx of 7 \(constant\) is 0.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 206.2 Td (dy/dx = 12*x**2 - 5.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 193.6 Td (At x = 2 the gradient is 12\(4\) - 5 = 43.) Tj ET
+0.12 0.23 0.54 rg 40 168.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 170.0 Td (Worked example 4 - Stationary points) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 148.0 Td (Find the stationary point of y = x^2 - 6x + 5 and state) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 135.4 Td (whether it is a maximum or a minimum.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 122.8 Td (dy/dx = 2x - 6. Stationary when 2x - 6 = 0, so x = 3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 110.2 Td (y = 9 - 18 + 5 = -4. Stationary point \(3, -4\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 97.6 Td (For x < 3 the gradient is negative; for x > 3 positive.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 85.0 Td (Gradient goes - to +, so \(3, -4\) is a MINIMUM point.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 13 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 920 >>
+stream
+0.12 0.23 0.54 rg 40 800.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 802.0 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 780.0 Td (-  fg\(x\) applies g first - the function nearest x acts first.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 763.5 Td (-  The derivative of a constant is 0, and x differentiates to 1, not to x.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 747.0 Td (-  A stationary point is not always a max or min - check the gradient either side \(a point of inflexion is) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 732.5 Td (   possible\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 716.0 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 701.5 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 13 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005291 00000 n 
+0000005437 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6408
+%%EOF

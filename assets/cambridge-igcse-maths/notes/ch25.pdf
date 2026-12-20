@@ -1,0 +1,117 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4710 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 25 - Data, Averages and Statistical Charts) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 25: Data, Averages and Statistical Charts) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C9.1, C9.2, C9.3, C9.4 - Extended adds E9.1 to E9.4. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Statistics part 1: types of data, reading tables and charts \(pictograms, bar charts, pie charts, line graphs,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (stem-and-leaf\), and averages - mean, median, mode and range - including means from frequency) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 643.5 Td (tables.) Tj ET
+0.12 0.23 0.54 rg 40 616.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 618.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 596.0 Td (-  Discrete data can only take particular values \(number of children\); continuous data is measured) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 581.5 Td (   \(heights, times\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 565.0 Td (-  Mean = sum of values / number of values. It uses every value but can be distorted by one extreme) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 550.5 Td (   value.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 534.0 Td (-  Median = the middle value when the data is in order \(average the two middle values if there are two\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 517.5 Td (-  Mode = the most common value. Range = largest - smallest \(a measure of spread\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 501.0 Td (-  Mean from a frequency table = sum of \(value x frequency\) / total frequency.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 484.5 Td (-  Pie chart angles: each category gets \(frequency / total\) x 360 degrees.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 468.0 Td (-  From a grouped table, estimate the mean using the MIDPOINT of each class.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 451.5 Td (-  Comparing two sets of data: compare an average AND the spread \(range\) - one number alone is not) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 437.0 Td (   enough.) Tj ET
+0.12 0.23 0.54 rg 40 412.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 414.5 Td (Worked example 1 - Mean, median, mode and range) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 392.5 Td (For the data 4, 7, 5, 7, 9, 6, 7, 8:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 379.9 Td (Mean = \(4+7+5+7+9+6+7+8\) / 8 = 53 / 8 = 6.625.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 367.3 Td (In order: 4, 5, 6, 7, 7, 7, 8, 9.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 354.7 Td (Median = \(7 + 7\) / 2 = 7 \(average of the 4th and 5th values\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 342.1 Td (Mode = 7 \(it occurs three times\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 329.5 Td (Range = 9 - 4 = 5.) Tj ET
+0.12 0.23 0.54 rg 40 303.9 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 305.9 Td (Worked example 2 - Mean from a frequency table) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 283.9 Td (Goals scored in 20 matches: 0 goals x 4 matches,) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 271.3 Td (1 goal x 7 matches, 2 goals x 6 matches, 3 goals x 3 matches.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 258.7 Td (Sum of \(goals x matches\) = 0 + 7 + 12 + 9 = 28.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 246.1 Td (Mean = 28 / 20 = 1.4 goals per match.) Tj ET
+0.12 0.23 0.54 rg 40 220.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 222.5 Td (Worked example 3 - Pie chart angles) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 200.5 Td (60 students choose a sport: football 25, cricket 15,) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 187.9 Td (hockey 12, tennis 8. Find each pie chart angle.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 175.3 Td (Each student is worth 360 / 60 = 6 degrees.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 162.7 Td (Football: 25 x 6 = 150. Cricket: 15 x 6 = 90.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 150.1 Td (Hockey: 12 x 6 = 72. Tennis: 8 x 6 = 48.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 137.5 Td (Check: 150 + 90 + 72 + 48 = 360.) Tj ET
+0.12 0.23 0.54 rg 40 111.9 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 113.9 Td (Worked example 4 - Estimating the mean of grouped data) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 91.9 Td (Times \(minutes\) to finish a puzzle, 30 students:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 79.3 Td (0-10: 4 students, 10-20: 11, 20-30: 9, 30-40: 6.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 25 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1416 >>
+stream
+BT /F3 9.3 Tf 0 0 0 rg 52 802.0 Td (Use midpoints 5, 15, 25, 35.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 789.4 Td (Sum = 4x5 + 11x15 + 9x25 + 6x35 = 620.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 776.8 Td (Estimated mean = 620 / 30 = 20.7 minutes.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 764.2 Td (It is an estimate because we do not know the exact) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 751.6 Td (times inside each class.) Tj ET
+0.12 0.23 0.54 rg 40 726.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 728.0 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 706.0 Td (-  For the median of an even number of values, average the two middle ones - do not just pick one.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 689.5 Td (-  Modal class \(grouped data\) is not the same as the mode - say 'modal class' when the data is) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 675.0 Td (   grouped.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.5 Td (-  When comparing data sets, comment on average AND spread, and say what the numbers mean in) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 644.0 Td (   context.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 627.5 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 613.0 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 25 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005242 00000 n 
+0000005388 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6856
+%%EOF

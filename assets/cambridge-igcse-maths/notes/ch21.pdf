@@ -1,0 +1,114 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4877 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 21 - Pythagoras' Theorem and Right-angled Triangles) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 21: Pythagoras' Theorem and Right-angled Triangles) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C6.1, C6.2 - Extended adds E6.1, E6.2, E6.3. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Pythagoras' theorem and trigonometry in right-angled triangles: finding sides and angles with sin, cos and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (tan, angles of elevation and depression, bearings, and the exact trig values for 30, 45 and 60 degrees) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 643.5 Td (\(Extended\).) Tj ET
+0.12 0.23 0.54 rg 40 616.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 618.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 596.0 Td (-  Pythagoras: in a right-angled triangle, hypotenuse^2 = \(side 1\)^2 + \(side 2\)^2. The hypotenuse is) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 581.5 Td (   opposite the right angle and is the longest side.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 565.0 Td (-  Label the sides from the angle you are using: Opposite, Adjacent, Hypotenuse \(SOH CAH TOA\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 548.5 Td (-  sin = Opposite/Hypotenuse, cos = Adjacent/Hypotenuse, tan = Opposite/Adjacent.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 532.0 Td (-  To find an angle, use the inverse function \(sin^-1, cos^-1, tan^-1\) on the ratio.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 515.5 Td (-  Angle of elevation: looking UP from the horizontal. Angle of depression: looking DOWN from the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 501.0 Td (   horizontal. They are equal \(alternate angles\) when swapping observer and object.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 484.5 Td (-  Bearings are measured clockwise from north, and always written with three figures, e.g. 075 degrees.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 468.0 Td (-  Exact values \(Extended\): sin 30 = 1/2, cos 30 = sqrt\(3\)/2, tan 30 = 1/sqrt\(3\); sin 45 = cos 45 =) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 453.5 Td (   1/sqrt\(2\), tan 45 = 1; sin 60 = sqrt\(3\)/2, cos 60 = 1/2, tan 60 = sqrt\(3\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 437.0 Td (-  Check your calculator is in DEGREE mode.) Tj ET
+0.12 0.23 0.54 rg 40 412.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 414.5 Td (Worked example 1 - Pythagoras - finding the hypotenuse) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 392.5 Td (A right-angled triangle has shorter sides 9 cm and 12 cm.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 379.9 Td (Find the hypotenuse.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 367.3 Td (h^2 = 9^2 + 12^2 = 81 + 144 = 225.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 354.7 Td (h = sqrt\(225\) = 15 cm.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 342.1 Td (Finding a shorter side instead: subtract the squares.) Tj ET
+0.12 0.23 0.54 rg 40 316.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 318.5 Td (Worked example 2 - Finding a side with trigonometry) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 296.5 Td (A right-angled triangle has hypotenuse 15 cm and an angle) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 283.9 Td (of 35 degrees. Find the side opposite the 35 degree angle.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 271.3 Td (We know H and want O: use sin. sin 35 = O / 15.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 258.7 Td (O = 15 x sin 35 = 8.60 cm \(2 d.p.\).) Tj ET
+0.12 0.23 0.54 rg 40 233.1 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 235.1 Td (Worked example 3 - Finding an angle) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 213.1 Td (A ladder 6 m long leans on a wall, with its foot 2.5 m) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 200.5 Td (from the wall. Find the angle between the ladder and the) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 187.9 Td (ground.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 175.3 Td (The ladder is the hypotenuse; 2.5 m is adjacent to the angle.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 162.7 Td (cos\(angle\) = 2.5 / 6 = 0.4167.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 150.1 Td (angle = cos^-1\(0.4167\) = 65.4 degrees.) Tj ET
+0.12 0.23 0.54 rg 40 124.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 126.5 Td (Worked example 4 - Bearings) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 104.5 Td (B is on a bearing of 120 degrees from A, at a distance of) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 91.9 Td (10 km. Describe the position of B relative to A, and find) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 79.3 Td (the bearing of A from B.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 21 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1247 >>
+stream
+BT /F3 9.3 Tf 0 0 0 rg 52 802.0 Td (120 degrees clockwise from north means B is to the) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 789.4 Td (south-east of A \(between east, 090, and south, 180\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 776.8 Td (Back bearing = 120 + 180 = 300 degrees) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 764.2 Td (\(add 180; if the result passes 360, subtract 360 instead\).) Tj ET
+0.12 0.23 0.54 rg 40 738.6 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 740.6 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 718.6 Td (-  Choose SOH CAH TOA by the two sides involved - never use a side you neither know nor want.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 702.1 Td (-  For a shorter side with Pythagoras, SUBTRACT: a^2 = c^2 - b^2.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 685.6 Td (-  Bearings: three figures, clockwise from north - measure from the point the bearing is FROM.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 669.1 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 654.6 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 21 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005409 00000 n 
+0000005555 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6854
+%%EOF

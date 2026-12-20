@@ -1,0 +1,111 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4461 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 5 - Ratio, Proportion and Rates) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 5: Ratio, Proportion and Rates) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C1.11, C1.12 - Extended adds E1.11, E1.12. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Ratio and proportion: simplifying and sharing in a ratio, direct and inverse proportion, scale factors for) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (maps and models, and rates such as speed, density and pressure.) Tj ET
+0.12 0.23 0.54 rg 40 630.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 632.5 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 610.5 Td (-  Simplify a ratio by dividing both sides by the same number, like simplifying a fraction.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 594.0 Td (-  Ratios must be in the same units before you simplify: change 1.5 kg : 750 g to 1500 : 750 first.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 577.5 Td (-  To share in a ratio, add the parts, divide the total by the number of parts, then multiply.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 561.0 Td (-  Direct proportion: as one quantity doubles, so does the other. The graph is a straight line through the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 546.5 Td (   origin.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 530.0 Td (-  Inverse proportion: as one quantity doubles, the other halves \(e.g. more workers, less time\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 513.5 Td (-  Speed = distance / time. Density = mass / volume. Pressure = force / area.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 497.0 Td (-  A map scale 1 : 50 000 means 1 cm on the map is 50 000 cm = 500 m in real life.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 480.5 Td (-  For proportion questions, the unitary method \(find the value of 1 unit first\) always works.) Tj ET
+0.12 0.23 0.54 rg 40 456.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 458.0 Td (Worked example 1 - Sharing in a ratio) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 436.0 Td (Share $84 in the ratio 3 : 4.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 423.4 Td (Total parts = 3 + 4 = 7.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 410.8 Td (One part = 84 / 7 = $12.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 398.2 Td (First share = 3 x 12 = $36.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 385.6 Td (Second share = 4 x 12 = $48.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 373.0 Td (Check: 36 + 48 = 84.) Tj ET
+0.12 0.23 0.54 rg 40 347.4 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 349.4 Td (Worked example 2 - Map scale) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 327.4 Td (A map has scale 1 : 25 000. Two towns are 8 cm apart on the map.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 314.8 Td (Real distance = 8 x 25 000 = 200 000 cm.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 302.2 Td (Change to kilometres: 200 000 cm = 2 000 m = 2 km.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 289.6 Td (Answer: 2 km.) Tj ET
+0.12 0.23 0.54 rg 40 264.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 266.0 Td (Worked example 3 - Inverse proportion) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 244.0 Td (It takes 6 workers 10 days to build a wall. How long would) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 231.4 Td (8 workers take, working at the same rate?) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 218.8 Td (Total work = 6 x 10 = 60 worker-days.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 206.2 Td (Time for 8 workers = 60 / 8 = 7.5 days.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 193.6 Td (Answer: 7.5 days \(more workers, less time - inverse proportion\).) Tj ET
+0.12 0.23 0.54 rg 40 168.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 170.0 Td (Worked example 4 - Density) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 148.0 Td (A metal block has mass 540 g and volume 200 cm^3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 135.4 Td (Find its density.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 122.8 Td (             mass       540) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 110.2 Td (Density = --------- = ----- = 2.7 g/cm^3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 97.6 Td (             volume     200) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 5 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1020 >>
+stream
+0.12 0.23 0.54 rg 40 800.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 802.0 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 780.0 Td (-  Always convert to the same units before simplifying a ratio.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 763.5 Td (-  In inverse proportion do NOT use the direct-proportion unitary method the wrong way - use total work) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 749.0 Td (   \(workers x time stays constant\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 732.5 Td (-  Speed questions: check whether the answer needs km/h or m/s and convert \(x 1000 / 3600 = divide) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 718.0 Td (   by 3.6\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 701.5 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 687.0 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 5 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000004993 00000 n 
+0000005139 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6211
+%%EOF

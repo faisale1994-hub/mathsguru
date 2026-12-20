@@ -1,0 +1,116 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4485 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 9 - Equations: Linear, Quadratic and Simultaneous) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 9: Equations: Linear, Quadratic and Simultaneous) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C2.5 - Extended adds E2.5. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Solving equations: linear equations, equations with brackets and fractions, quadratic equations by) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (factorising and by the quadratic formula, and simultaneous equations by elimination and substitution.) Tj ET
+0.12 0.23 0.54 rg 40 630.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 632.5 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 610.5 Td (-  Linear equations: do the same to both sides; collect x terms on one side, numbers on the other.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 594.0 Td (-  Equations with fractions: multiply every term by the LCM of the denominators first.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 577.5 Td (-  Quadratic equations: make one side zero, then factorise. If x\(x - 3\) = 0 then x = 0 or x = 3.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 561.0 Td (-  The quadratic formula: for ax^2 + bx + c = 0,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 544.5 Td (-  -b +- sqrt\(b^2 - 4ac\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 528.0 Td (-  x = -------------------------) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 511.5 Td (-  2a) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 495.0 Td (-  Simultaneous equations by elimination: multiply to make one letter's coefficients equal, then add or) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 480.5 Td (   subtract.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 464.0 Td (-  By substitution: rearrange one equation to get a letter on its own and substitute into the other.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 447.5 Td (-  Always check solutions by substituting back into the original equations.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 431.0 Td (-  Forming equations from word problems: choose a letter for the unknown and translate the words) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 416.5 Td (   carefully.) Tj ET
+0.12 0.23 0.54 rg 40 392.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 394.0 Td (Worked example 1 - Linear equation with brackets) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 372.0 Td (Solve 4\(x - 2\) = 3\(x + 5\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 359.4 Td (Expand: 4x - 8 = 3x + 15.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 346.8 Td (Subtract 3x: x - 8 = 15.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 334.2 Td (Add 8: x = 23.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 321.6 Td (Check: 4\(21\) = 84 and 3\(28\) = 84. Correct.) Tj ET
+0.12 0.23 0.54 rg 40 296.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 298.0 Td (Worked example 2 - Quadratic by factorising) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 276.0 Td (Solve x^2 - 5x + 6 = 0.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 263.4 Td (Factorise: \(x - 2\)\(x - 3\) = 0.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 250.8 Td (Solutions: x = 2, x = 3) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 238.2 Td (Check x = 2: 4 - 10 + 6 = 0. Check x = 3: 9 - 15 + 6 = 0.) Tj ET
+0.12 0.23 0.54 rg 40 212.6 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 214.6 Td (Worked example 3 - Quadratic formula) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 192.6 Td (Solve 2x^2 + 3x - 4 = 0, giving answers to 2 decimal places.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 180.0 Td (a = 2, b = 3, c = -4.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 167.4 Td (b^2 - 4ac = 9 - 4\(2\)\(-4\) = 9 + 32 = 41.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 154.8 Td (       -3 +- sqrt\(41\)      -3 +- 6.40) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 142.2 Td (x  =   ---------------  =  ------------) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 129.6 Td (             4                   4) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 117.0 Td (x = 0.85 or x = -2.35.) Tj ET
+0.12 0.23 0.54 rg 40 91.4 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 93.4 Td (Worked example 4 - Simultaneous equations) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 71.4 Td (Solve  3x + 2y = 16  and  x - y = 2.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 9 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1321 >>
+stream
+BT /F3 9.3 Tf 0 0 0 rg 52 802.0 Td (From the second equation: x = y + 2.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 789.4 Td (Substitute: 3\(y + 2\) + 2y = 16, so 5y + 6 = 16, y = 2.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 776.8 Td (Then x = 2 + 2 = 4.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 764.2 Td (Answer: x = 4, y = 2.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 751.6 Td (Check: 3\(4\) + 2\(2\) = 16 and 4 - 2 = 2. Both correct.) Tj ET
+0.12 0.23 0.54 rg 40 726.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 728.0 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 706.0 Td (-  x^2 = 25 has TWO solutions, x = 5 and x = -5.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 689.5 Td (-  In the quadratic formula, b^2 - 4ac with c negative becomes a PLUS - the most common slip.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 673.0 Td (-  Never divide both sides by x when solving x^2 = 5x - you would lose the solution x = 0. Factorise) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.5 Td (   instead.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 642.0 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 627.5 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 9 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005017 00000 n 
+0000005163 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6536
+%%EOF

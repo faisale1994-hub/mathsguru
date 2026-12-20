@@ -1,0 +1,117 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4750 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 6 - Percentages, Money and Exponential Growth and Decay) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 6: Percentages, Money and Exponential Growth and Decay) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C1.13, C1.15, C1.16 - Extended adds E1.13, E1.15, E1.16, E1.17. Tier: Core +) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 677.5 Td (Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (Percentage change, reverse percentages, simple and compound interest, money calculations including) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 643.5 Td (bills, hire purchase and currency exchange, and \(Extended\) exponential growth and decay.) Tj ET
+0.12 0.23 0.54 rg 40 616.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 618.0 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 596.0 Td (-  Percentage change = \(change / ORIGINAL value\) x 100. Always divide by the starting value.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 579.5 Td (-  To increase by r%, multiply by \(1 + r/100\). To decrease by r%, multiply by \(1 - r/100\). These are the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 565.0 Td (   multiplier method.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 548.5 Td (-  Reverse percentage: if a price after a 20% increase is $96, the original is 96 / 1.2 = $80. Divide by the) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 534.0 Td (   multiplier - do not subtract 20% of 96.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 517.5 Td (-  Simple interest: I = P x R x T / 100 \(the interest is the same every year\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 501.0 Td (-  Compound interest: Amount = P\(1 + r/100\)^n - the interest itself earns interest, so the amount grows) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 486.5 Td (   faster.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 470.0 Td (-  Currency exchange: check the direction carefully. Pounds to dollars multiply by the rate; dollars to) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 455.5 Td (   pounds divide.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 439.0 Td (-  Hire purchase total = deposit + \(monthly payment x number of months\). Compare with the cash price to) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 424.5 Td (   find the extra cost.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 408.0 Td (-  Exponential growth/decay \(Extended\): value = starting value x \(multiplier\)^n, with multiplier > 1 for) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 393.5 Td (   growth and < 1 for decay.) Tj ET
+0.12 0.23 0.54 rg 40 369.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 371.0 Td (Worked example 1 - Percentage change) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 349.0 Td (A jacket costing $80 is reduced to $68. Find the percentage decrease.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 336.4 Td (Change = 80 - 68 = $12.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 323.8 Td (              change          12) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 311.2 Td (% decrease = -------- x 100 = ---- x 100 = 15%.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 298.6 Td (              original        80) Tj ET
+0.12 0.23 0.54 rg 40 273.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 275.0 Td (Worked example 2 - Reverse percentage) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 253.0 Td (After a 15% increase, a salary is $1,725. Find the original salary.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 240.4 Td (The new salary is 115% of the original, multiplier 1.15.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 227.8 Td (Original = 1725 / 1.15 = $1,500.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 215.2 Td (Check: 1,500 x 1.15 = 1725.) Tj ET
+0.12 0.23 0.54 rg 40 189.6 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 191.6 Td (Worked example 3 - Simple and compound interest) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 169.6 Td ($1200 is invested at 5% per year for 3 years.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 157.0 Td (Simple interest = PRT/100 = 1200 x 5 x 3 / 100 = $180.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 144.4 Td (Total with simple interest = $1380.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 131.8 Td (Compound amount = 1200 x \(1.05\)^3 = $1389.15.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 119.2 Td (Compound interest earned = 1389.15 - 1200 = $189.15.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 106.6 Td (Compound interest \(189.15\) is more than simple interest \(180\)) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 94.0 Td (because each year's interest earns interest too.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 6 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1610 >>
+stream
+0.12 0.23 0.54 rg 40 800.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 802.0 Td (Worked example 4 - Currency exchange) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 780.0 Td (The exchange rate is 1 pound = 1.25 dollars.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 767.4 Td (\(a\) Change 240 pounds to dollars: 240 x 1.25 = $300.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 754.8 Td (\(b\) Change 375 dollars to pounds: 375 / 1.25 = 300 pounds.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 742.2 Td (Multiply when going from pounds to dollars \(the number of) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 729.6 Td (dollars is bigger\); divide when coming back.) Tj ET
+0.12 0.23 0.54 rg 40 704.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 706.0 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 684.0 Td (-  Percentage change always uses the ORIGINAL value as the denominator.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 667.5 Td (-  A 20% increase followed by a 20% decrease does not return to the start \(multipliers 1.2 x 0.8 = 0.96\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 651.0 Td (-  In compound interest, n is the number of years \(or periods\) - and the formula gives the final) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 636.5 Td (   AMOUNT, so subtract P if the question asks for the interest.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 620.0 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 605.5 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 6 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005282 00000 n 
+0000005428 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+7090
+%%EOF

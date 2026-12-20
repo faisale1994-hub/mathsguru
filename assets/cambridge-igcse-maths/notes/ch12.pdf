@@ -1,0 +1,118 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4923 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 12 - Graphs of Functions and Sketching Curves) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 12: Graphs of Functions and Sketching Curves) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C2.10, C2.11 - Extended adds E2.10, E2.11. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Graphs of functions: drawing and recognising linear, quadratic, cubic and reciprocal graphs, solving) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (equations from graphs, estimating gradients of curves, and sketching curves from their key features.) Tj ET
+0.12 0.23 0.54 rg 40 630.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 632.5 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 610.5 Td (-  Quadratic y = ax^2 + bx + c: a parabola. Positive a opens upwards; negative a opens downwards.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 594.0 Td (-  To solve f\(x\) = 0 from a graph, read where the curve crosses the x-axis.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 577.5 Td (-  To solve f\(x\) = g\(x\), draw both graphs and read the x-values of the intersection points.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 561.0 Td (-  The gradient of a curve at a point is the gradient of the TANGENT at that point.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 544.5 Td (-  Cubic graphs y = x^3 have an S-shape through the origin; y = 1/x is a hyperbola with two separate) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 530.0 Td (   branches.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 513.5 Td (-  y = a^x \(a > 1\) grows steeply and crosses the y-axis at \(0, 1\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 497.0 Td (-  When sketching, mark: y-intercept, x-intercepts \(roots\), turning points, and the behaviour for large) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 482.5 Td (   |x|.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 466.0 Td (-  A table of values with x from -3 to 3 usually gives enough points for an accurate graph.) Tj ET
+0.12 0.23 0.54 rg 40 441.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 443.5 Td (Worked example 1 - Solving an equation from a graph) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 421.5 Td (The graph of y = x^2 - 4x + 3 crosses the x-axis at) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 408.9 Td (x = 1 and x = 3 \(read from the graph\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 396.3 Td (So the solutions of x^2 - 4x + 3 = 0 are x = 1 and x = 3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 383.7 Td (Check by factorising: \(x - 1\)\(x - 3\) = x^2 - 4x + 3.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 371.1 Td (Solutions: 1, 3) Tj ET
+0.12 0.23 0.54 rg 40 345.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 347.5 Td (Worked example 2 - Gradient of a curve) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 325.5 Td (Estimate the gradient of y = x^2 at the point \(2, 4\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 312.9 Td (Draw the tangent to the curve at \(2, 4\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 300.3 Td (The tangent passes through \(0, -4\) and \(3, 8\) \(for example\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 287.7 Td (                change in y      8 - \(-4\)      12) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 275.1 Td (Gradient = --------------- = ------------ = ---- = 4.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 262.5 Td (                change in x        3 - 0        3) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 249.9 Td (The exact value is 2x = 4 at x = 2 - see Chapter 13.) Tj ET
+0.12 0.23 0.54 rg 40 224.3 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 226.3 Td (Worked example 3 - Key features of a quadratic) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 204.3 Td (For y = x^2 - 6x + 5:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 191.7 Td (y-intercept: put x = 0, y = 5. Point \(0, 5\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 179.1 Td (x-intercepts: x^2 - 6x + 5 = 0 gives \(x - 1\)\(x - 5\) = 0,) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 166.5 Td (so x = 1 and x = 5. Points \(1, 0\) and \(5, 0\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 153.9 Td (Turning point: halfway between the roots, x = 3;) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 141.3 Td (y = 9 - 18 + 5 = -4. Minimum point \(3, -4\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 128.7 Td (The parabola opens upwards because x^2 has coefficient +1.) Tj ET
+0.12 0.23 0.54 rg 40 103.1 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 105.1 Td (Worked example 4 - Recognising graphs) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 83.1 Td (Match each equation to its shape:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 70.5 Td (\(a\) y = 2x - 1: a straight line, gradient 2, intercept -1.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 12 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1510 >>
+stream
+BT /F3 9.3 Tf 0 0 0 rg 52 802.0 Td (\(b\) y = x^2 + 1: a parabola with minimum at \(0, 1\),) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 789.4 Td (    never crossing the x-axis.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 776.8 Td (\(c\) y = 1/x: two branches, in the top-right and) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 764.2 Td (    bottom-left regions; never touches either axis.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 751.6 Td (\(d\) y = 2^x: passes through \(0, 1\) and rises steeply) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 739.0 Td (    to the right, approaching the x-axis to the left.) Tj ET
+0.12 0.23 0.54 rg 40 713.4 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 715.4 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 693.4 Td (-  When solving f\(x\) = k from a graph, draw the horizontal line y = k first.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 676.9 Td (-  A tangent must touch the curve at just the one point locally - draw it with a ruler and read two) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 662.4 Td (   well-separated points on it.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 645.9 Td (-  y = 1/x is never defined at x = 0 and never equals 0 - the axes are asymptotes.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 629.4 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 614.9 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 12 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005455 00000 n 
+0000005601 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+7163
+%%EOF

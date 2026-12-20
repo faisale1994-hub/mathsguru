@@ -1,0 +1,116 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4633 >>
+stream
+0.12 0.23 0.54 rg 0 778 595 64 re f
+BT /F2 13 Tf 1 1 1 rg 50 802 Td (Chapter 3 - Fractions, Decimals and Percentages) Tj ET
+BT /F1 8.5 Tf 1 1 1 rg 50 786 Td (MathsGuru original notes - Cambridge IGCSE Mathematics 0580 - View only) Tj ET
+0 0 0 rg
+BT /F2 16 Tf 0.10 0.21 0.51 rg 50 750.0 Td (Chapter 3: Fractions, Decimals and Percentages) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 729.0 Td (Original notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics) Tj ET
+BT /F1 10.5 Tf 0.35 0.32 0.45 rg 50 714.5 Td (\(0580\) syllabus. Read online - view only.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 692.0 Td (Syllabus references: C1.4, C1.5, C1.6 - Extended adds E1.4, E1.5, E1.6. Tier: Core + Extended.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 672.5 Td (Working with fractions, decimals and percentages: the four operations with fractions, recurring decimals,) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 658.0 Td (converting between fractions, decimals and percentages, and ordering numbers of different types.) Tj ET
+0.12 0.23 0.54 rg 40 630.5 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 632.5 Td (Key ideas) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 610.5 Td (-  To add or subtract fractions, use a common denominator. To multiply, multiply numerators and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 596.0 Td (   denominators. To divide, multiply by the reciprocal of the second fraction.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 579.5 Td (-  Always write fractions in their simplest form \(cancel common factors\).) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 563.0 Td (-  A terminating decimal has a denominator \(in simplest form\) with no prime factors other than 2 and 5.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 546.5 Td (-  Recurring decimals: 0.333... = 1/3, 0.666... = 2/3, 0.142857142857... = 1/7.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 530.0 Td (-  To change a fraction to a percentage, multiply by 100. To change a percentage to a fraction, write it) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 515.5 Td (   over 100 and simplify.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 499.0 Td (-  Mixed numbers: change to improper fractions before multiplying or dividing.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 482.5 Td (-  When ordering, change everything to decimals \(or fractions with a common denominator\) first.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 466.0 Td (-  Use a dot over the repeating digit\(s\) for recurring decimals, e.g. 0.454545... has dots over the 4 and) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 451.5 Td (   the final 5.) Tj ET
+0.12 0.23 0.54 rg 40 427.0 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 429.0 Td (Worked example 1 - Adding fractions) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 407.0 Td (Work out 3/4 + 2/5.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 394.4 Td (The lowest common denominator of 4 and 5 is 20.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 381.8 Td (3/4 = 15/20 and 2/5 = 8/20.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 369.2 Td (         15       8       23) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 356.6 Td (        ----  +  ----  =  ----  =  1 3/20) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 344.0 Td (         20       20       20) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 331.4 Td (Answer: 23/20 \(as a mixed number, 1 3/20\)) Tj ET
+0.12 0.23 0.54 rg 40 305.8 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 307.8 Td (Worked example 2 - Multiplying and dividing fractions) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 285.8 Td (\(a\) 5/6 x 3/10: cancel the 3 with the 6, and the 5 with the 10.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 273.2 Td (    = 1/2 x 1/2 = 1/4) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 260.6 Td (\(b\) 7/8 / 1/4 = 7/8 x 4/1 \(multiply by the reciprocal\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 248.0 Td (    Cancel the 4 with the 8: = 7/2 x 1/1 = 7/2 = 3 1/2) Tj ET
+0.12 0.23 0.54 rg 40 222.4 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 224.4 Td (Worked example 3 - Recurring decimal to fraction) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 202.4 Td (Write 0.363636... as a fraction in its simplest form.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 189.8 Td (Let x = 0.363636...) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 177.2 Td (100x = 36.363636...) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 164.6 Td (100x - x = 36, so 99x = 36.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 152.0 Td (         36) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 139.4 Td (x =  -----------  =  4/11 \(dividing top and bottom by 9\).) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 126.8 Td (         99) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 114.2 Td (Answer: 4/11) Tj ET
+0.12 0.23 0.54 rg 40 88.6 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 90.6 Td (Worked example 4 - Ordering numbers) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 3 - Page 1 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1369 >>
+stream
+BT /F3 9.3 Tf 0 0 0 rg 52 802.0 Td (Write in order, smallest first: 0.6, 5/8, 62%, 0.599.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 789.4 Td (Change all to decimals:) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 776.8 Td (5/8 = 0.625, 62% = 0.62, 0.6 = 0.600, 0.599 stays.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 764.2 Td (Order: 0.599, 0.6, 5/8 \(0.625\), 62% \(0.62\)?) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 751.6 Td (Careful: 0.62 < 0.625, so 62% comes before 5/8.) Tj ET
+BT /F3 9.3 Tf 0 0 0 rg 52 739.0 Td (Answer: 0.599, 0.6, 62%, 5/8.) Tj ET
+0.12 0.23 0.54 rg 40 713.4 3.5 13 re f
+BT /F2 12.5 Tf 0.10 0.21 0.51 rg 50 715.4 Td (Watch out) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 693.4 Td (-  Never add numerators and denominators straight across: 1/2 + 1/3 is 5/6, not 2/5.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 676.9 Td (-  When dividing by a fraction, only the fraction you divide by is turned over.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 660.4 Td (-  0.6 is bigger than 0.599 - compare digit by digit after the decimal point.) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 643.9 Td (Notes and worked examples prepared by MathsGuru for the Cambridge IGCSE Mathematics \(0580\)) Tj ET
+BT /F1 10.5 Tf 0 0 0 rg 50 629.4 Td (syllabus. All questions are original MathsGuru questions.) Tj ET
+BT /F1 8 Tf 0.35 0.38 0.50 rg 50 30 Td (MathsGuru - Cambridge IGCSE Maths 0580 Chapter 3 - Page 2 of 2 - View only, not for download) Tj ET
+
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000005165 00000 n 
+0000005311 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6732
+%%EOF
