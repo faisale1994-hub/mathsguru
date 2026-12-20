@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3499 >>
+stream
+BT /F1 17 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 792.0 Tm (Chapter 2 - Functions) Tj ET
+0.490 0.180 0.070 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Functions \(Pure 1\): composite and inverse functions, domain and range.) Tj ET
+0.490 0.180 0.070 rg 48.0 712.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 717.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 678.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 662.5 Tm (f\(x\) = 3x + 2. Find f\(4\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 648.5 Tm (Substitute x = 4: f\(4\) = 3 x 4 + 2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 635.0 Tm (= 14.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (Answer: 14) Tj ET
+0.930 0.970 0.960 rg 48.0 605.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 608.0 Tm (A: 14) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 582.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 566.0 Tm (f\(x\) = 2x - 5. Find f\(3\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 552.0 Tm (Substitute x = 3: f\(3\) = 2 x 3 - 5.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (= 1.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (Answer: 1) Tj ET
+0.930 0.970 0.960 rg 48.0 509.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 511.5 Tm (A: 1) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 485.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 469.5 Tm (f\(x\) = 5x + 1. Find f\(2\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 455.5 Tm (Substitute x = 2: f\(2\) = 5 x 2 + 1.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 442.0 Tm (= 11.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.5 Tm (Answer: 11) Tj ET
+0.930 0.970 0.960 rg 48.0 412.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 415.0 Tm (A: 11) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 389.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 373.0 Tm (f\(x\) = 4x - 3. Find f\(5\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 359.0 Tm (Substitute x = 5: f\(5\) = 4 x 5 - 3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 345.5 Tm (= 17.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 332.0 Tm (Answer: 17) Tj ET
+0.930 0.970 0.960 rg 48.0 316.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 318.5 Tm (A: 17) Tj ET
+0.490 0.180 0.070 rg 48.0 289.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 294.0 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.5 Tm (- fg\(x\) means f\(g\(x\)\) - apply g first.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 249.0 Tm (- The inverse swaps domain and range.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.5 Tm (- A square term makes the range start at its vertex value.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 222.0 Tm (- f^-1 is found by solving y = f\(x\) for x.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 201.5 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 185.5 Tm (fg and gf are different in general.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge AS & A Level Mathematics 9709 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000003776 00000 n 
+0000003922 00000 n 
+0000003979 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4028
+%%EOF

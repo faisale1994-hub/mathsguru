@@ -1,0 +1,86 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4314 >>
+stream
+BT /F1 17 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 792.0 Tm (Chapter 26 - Momentum) Tj ET
+0.490 0.180 0.070 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Momentum \(Mechanics\): conservation of momentum, collisions and impulse.) Tj ET
+0.490 0.180 0.070 rg 48.0 712.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 717.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 678.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 662.5 Tm (A 2 kg mass moving at 5 m/s collides and sticks to a 3 kg mass moving at 0 m/s \(same) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 648.5 Tm (line\). Find their common velocity.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 634.5 Tm (Momentum before = 2 x 5 + 3 x 0 = 10.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.0 Tm (After: \(2 + 3\) v = 10, so v = 2 m/s.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 607.5 Tm (Answer: 2 m/s) Tj ET
+0.930 0.970 0.960 rg 48.0 591.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 594.0 Tm (A: 2 m/s) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 568.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.0 Tm (A 2 kg mass moving at 3 m/s collides and sticks to a 4 kg mass moving at 0 m/s \(same) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 538.0 Tm (line\). Find their common velocity.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 524.0 Tm (Momentum before = 2 x 3 + 4 x 0 = 6.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 510.5 Tm (After: \(2 + 4\) v = 6, so v = 1 m/s.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 497.0 Tm (Answer: 1 m/s) Tj ET
+0.930 0.970 0.960 rg 48.0 481.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 483.5 Tm (A: 1 m/s) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 457.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 441.5 Tm (A 3 kg mass moving at 6 m/s collides and sticks to a 3 kg mass moving at 0 m/s \(same) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 427.5 Tm (line\). Find their common velocity.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 413.5 Tm (Momentum before = 3 x 6 + 3 x 0 = 18.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 400.0 Tm (After: \(3 + 3\) v = 18, so v = 3 m/s.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 386.5 Tm (Answer: 3 m/s) Tj ET
+0.930 0.970 0.960 rg 48.0 370.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 373.0 Tm (A: 3 m/s) Tj ET
+BT /F1 11 Tf 0.420 0.140 0.050 rg 1 0 0 1 48.0 347.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 331.0 Tm (A 5 kg mass moving at 4 m/s collides and sticks to a 5 kg mass moving at 0 m/s \(same) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 317.0 Tm (line\). Find their common velocity.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 303.0 Tm (Momentum before = 5 x 4 + 5 x 0 = 20.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 289.5 Tm (After: \(5 + 5\) v = 20, so v = 2 m/s.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 276.0 Tm (Answer: 2 m/s) Tj ET
+0.930 0.970 0.960 rg 48.0 260.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 262.5 Tm (A: 2 m/s) Tj ET
+0.490 0.180 0.070 rg 48.0 233.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 238.0 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 206.5 Tm (- Total momentum before = after \(no external impulse\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 193.0 Tm (- Impulse = change in momentum = mv - mu.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 179.5 Tm (- Sticking together: divide total momentum by total mass.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 166.0 Tm (- Momentum is a vector - watch the signs.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 145.5 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 129.5 Tm (Kinetic energy is NOT conserved in a sticking collision.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge AS & A Level Mathematics 9709 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004591 00000 n 
+0000004737 00000 n 
+0000004794 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4843
+%%EOF
