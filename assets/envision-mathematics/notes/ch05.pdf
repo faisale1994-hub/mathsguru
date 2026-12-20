@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3841 >>
+stream
+BT /F1 17 Tf 0.040 0.330 0.310 rg 1 0 0 1 48.0 792.0 Tm (Chapter 5 - Geometry, Measurement and Data) Tj ET
+0.060 0.460 0.430 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.040 0.330 0.310 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in 2D shapes: perimeter, area and circle formulae; 3D) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (shapes: volume and surface area; data handling: charts, frequency tables and cumulative) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (frequency. Work through the examples slowly, then test yourself with the chapter MCQ game.) Tj ET
+0.060 0.460 0.430 rg 48.0 685.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 690.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.040 0.330 0.310 rg 1 0 0 1 48.0 651.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 635.5 Tm (Find the area of a triangle with base 14 cm and height 12 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (Area = 1/2 x 14 x 12 = 84 cm^2.) Tj ET
+0.930 0.950 0.970 rg 48.0 605.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 608.0 Tm (A: 84 cm^2) Tj ET
+BT /F1 11 Tf 0.040 0.330 0.310 rg 1 0 0 1 48.0 582.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 566.0 Tm (Find the volume of a cuboid 12 cm by 7 cm by 5 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 552.0 Tm (Volume = 12 x 7 x 5 = 420 cm^3.) Tj ET
+0.930 0.950 0.970 rg 48.0 536.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 538.5 Tm (A: 420 cm^3) Tj ET
+BT /F1 11 Tf 0.040 0.330 0.310 rg 1 0 0 1 48.0 512.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 496.5 Tm (Values and frequencies: 4\(x2\), 6\(x8\), 8\(x2\), 1\(x1\). Find the mean.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 482.5 Tm (Sum of value x frequency = 73; total frequency = 13.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 469.0 Tm (Mean = 73 / 13 = 5.62.) Tj ET
+0.930 0.950 0.970 rg 48.0 453.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 455.5 Tm (A: 5.62) Tj ET
+BT /F1 11 Tf 0.040 0.330 0.310 rg 1 0 0 1 48.0 429.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 413.5 Tm (Find the area of a triangle with base 19 cm and height 6 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 399.5 Tm (Area = 1/2 x 19 x 6 = 57 cm^2.) Tj ET
+0.930 0.950 0.970 rg 48.0 383.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 386.0 Tm (A: 57 cm^2) Tj ET
+0.060 0.460 0.430 rg 48.0 357.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 361.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 330.0 Tm (- Area of a triangle = 1/2 x base x perpendicular height.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 316.5 Tm (- Circumference of a circle = 2 x pi x r; area = pi x r^2.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 303.0 Tm (- Area of a trapezium = 1/2 \(a + b\) x h.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 289.5 Tm (- Volume of a cuboid = length x width x height.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 276.0 Tm (- Volume of a cylinder = pi x r^2 x h; volume of a prism = cross-section area x length.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.5 Tm (- Volume of a sphere = \(4/3\) pi r^3; volume of a cone = \(1/3\) pi r^2 h.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 242.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 226.0 Tm (Use the PERPENDICULAR height in area formulae, not a slant side.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - enVision Mathematics \(Pearson / Savvas, US\) | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004118 00000 n 
+0000004264 00000 n 
+0000004321 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4370
+%%EOF

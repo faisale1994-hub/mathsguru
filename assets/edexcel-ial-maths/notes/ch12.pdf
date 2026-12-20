@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4108 >>
+stream
+BT /F1 17 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 792.0 Tm (Chapter 12 - Further Pure 3: Vectors, Matrices and Trigonometry) Tj ET
+0.090 0.310 0.390 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in vectors: components, magnitude and operations; matrices:) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (operations, determinants and inverses; trigonometry: SOHCAHTOA, sine and cosine rules. Work) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (through the examples slowly, then test yourself with the chapter MCQ game.) Tj ET
+0.090 0.310 0.390 rg 48.0 685.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 690.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 651.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 635.5 Tm (If u = \(-5, 8\) and v = \(9, 6\), find u + v.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (Add components: \(-5 + 9, 8 + 6\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (= \(4, 14\).) Tj ET
+0.930 0.950 0.970 rg 48.0 592.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 594.5 Tm (A: \(4, 14\)) Tj ET
+BT /F1 11 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 568.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.5 Tm (Find the determinant of the matrix [[4, 5], [4, 2]].) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (det = ad - bc = 4 x 2 - 5 x 4.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (= 8 - 20 = -12.) Tj ET
+0.930 0.950 0.970 rg 48.0 509.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 511.5 Tm (A: -12) Tj ET
+BT /F1 11 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 485.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 469.5 Tm (In a right-angled triangle the side opposite an angle is 8 and the hypotenuse is 17. Find) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 455.5 Tm (sin of the angle as a fraction in its simplest form.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 441.5 Tm (sin = opposite / hypotenuse = 8/17.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.0 Tm (= 8/17.) Tj ET
+0.930 0.950 0.970 rg 48.0 412.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 414.5 Tm (A: 8/17) Tj ET
+BT /F1 11 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 388.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 372.5 Tm (If u = \(0, 4\) and v = \(2, 2\), find u + v.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 358.5 Tm (Add components: \(0 + 2, 4 + 2\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 345.0 Tm (= \(2, 6\).) Tj ET
+0.930 0.950 0.970 rg 48.0 329.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 331.5 Tm (A: \(2, 6\)) Tj ET
+0.090 0.310 0.390 rg 48.0 302.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 307.0 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 275.5 Tm (- Add vectors by adding their components separately.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.0 Tm (- The magnitude of \(a, b\) is sqrt\(a^2 + b^2\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 248.5 Tm (- k\(a, b\) = \(ka, kb\): a scalar stretches the vector.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.0 Tm (- Add matrices of the same size entry by entry.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 221.5 Tm (- det of [[a,b],[c,d]] = ad - bc.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 208.0 Tm (- Multiply row by column; the sizes must match \(inner numbers equal\).) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 187.5 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 171.5 Tm (A vector has both size and direction; its negative reverses direction.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Edexcel International A Level Mathematics | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004385 00000 n 
+0000004531 00000 n 
+0000004588 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4637
+%%EOF

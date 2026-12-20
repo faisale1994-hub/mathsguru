@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4223 >>
+stream
+BT /F1 17 Tf 0.420 0.180 0.040 rg 1 0 0 1 48.0 792.0 Tm (Chapter 8 - Geometry and Trigonometry \(HL\)) Tj ET
+0.570 0.250 0.050 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.420 0.180 0.040 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in vectors: components, magnitude and operations;) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (trigonometry: SOHCAHTOA, sine and cosine rules; coordinate geometry: midpoints, distances) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (and line equations. Work through the examples slowly, then test yourself with the chapter) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 695.5 Tm (MCQ game.) Tj ET
+0.570 0.250 0.050 rg 48.0 672.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 676.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.420 0.180 0.040 rg 1 0 0 1 48.0 638.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 622.0 Tm (If u = \(9, 2\) and v = \(0, 1\), find u + v.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (Add components: \(9 + 0, 2 + 1\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 594.5 Tm (= \(9, 3\).) Tj ET
+0.930 0.950 0.970 rg 48.0 578.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 581.0 Tm (A: \(9, 3\)) Tj ET
+BT /F1 11 Tf 0.420 0.180 0.040 rg 1 0 0 1 48.0 555.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 539.0 Tm (In a right-angled triangle the side opposite an angle is 3 and the hypotenuse is 5. Find) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 525.0 Tm (sin of the angle as a fraction in its simplest form.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 511.0 Tm (sin = opposite / hypotenuse = 3/5.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 497.5 Tm (= 3/5.) Tj ET
+0.930 0.950 0.970 rg 48.0 481.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 484.0 Tm (A: 3/5) Tj ET
+BT /F1 11 Tf 0.420 0.180 0.040 rg 1 0 0 1 48.0 458.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 442.0 Tm (Find the midpoint of the segment joining \(8, 7\) and \(12, 9\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.0 Tm (Midpoint = \(\(8 + 12\)/2, \(7 + 9\)/2\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 414.5 Tm (= \(10, 8\).) Tj ET
+0.930 0.950 0.970 rg 48.0 398.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 401.0 Tm (A: \(10, 8\)) Tj ET
+BT /F1 11 Tf 0.420 0.180 0.040 rg 1 0 0 1 48.0 375.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 359.0 Tm (If u = \(7, 7\) and v = \(7, 5\), find u + v.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 345.0 Tm (Add components: \(7 + 7, 7 + 5\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 331.5 Tm (= \(14, 12\).) Tj ET
+0.930 0.950 0.970 rg 48.0 315.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 318.0 Tm (A: \(14, 12\)) Tj ET
+0.570 0.250 0.050 rg 48.0 289.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 293.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.0 Tm (- Add vectors by adding their components separately.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 248.5 Tm (- The magnitude of \(a, b\) is sqrt\(a^2 + b^2\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.0 Tm (- k\(a, b\) = \(ka, kb\): a scalar stretches the vector.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 221.5 Tm (- sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 208.0 Tm (- Sine rule: a/sin A = b/sin B. Cosine rule: a^2 = b^2 + c^2 - 2bc cos A.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 194.5 Tm (- Use the sine/cosine rules when there is no right angle.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 174.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 158.0 Tm (A vector has both size and direction; its negative reverses direction.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - IB DP Mathematics | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004500 00000 n 
+0000004646 00000 n 
+0000004703 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4752
+%%EOF

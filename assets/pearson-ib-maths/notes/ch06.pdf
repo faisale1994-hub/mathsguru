@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4176 >>
+stream
+BT /F1 17 Tf 0.440 0.140 0.050 rg 1 0 0 1 48.0 792.0 Tm (Chapter 6 - Advanced Calculus, Series and Complex Numbers) Tj ET
+0.600 0.200 0.070 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.440 0.140 0.050 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in series: sums of arithmetic and geometric progressions;) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (complex numbers: arithmetic and the Argand diagram; differentiation: rules, gradients and) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (turning points; integration: rules and definite integrals. Work through the examples) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 695.5 Tm (slowly, then test yourself with the chapter MCQ game.) Tj ET
+0.600 0.200 0.070 rg 48.0 672.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 676.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.440 0.140 0.050 rg 1 0 0 1 48.0 638.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 622.0 Tm (Find the sum of the first 12 terms of the AP 10, 17, 24, ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (Last term = 10 + 11 x 7 = 87.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 594.5 Tm (Sum = 12/2 x \(10 + 87\) = 582.) Tj ET
+0.930 0.950 0.970 rg 48.0 578.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 581.0 Tm (A: 582) Tj ET
+BT /F1 11 Tf 0.440 0.140 0.050 rg 1 0 0 1 48.0 555.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 539.0 Tm (If z = 3 + 7i and w = 6 + 4i, find the real part of z + w.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (Add real parts: 3 + 6 = 9.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 511.5 Tm (z + w = 9 + 11i.) Tj ET
+0.930 0.950 0.970 rg 48.0 495.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 498.0 Tm (A: 9) Tj ET
+BT /F1 11 Tf 0.440 0.140 0.050 rg 1 0 0 1 48.0 472.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 456.0 Tm (Differentiate 4x^4 with respect to x. Give the coefficient of x^3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 442.0 Tm (Bring the power down: 4 x 4 = 16.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.5 Tm (The derivative is 16x^3.) Tj ET
+0.930 0.950 0.970 rg 48.0 412.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 415.0 Tm (A: 16) Tj ET
+BT /F1 11 Tf 0.440 0.140 0.050 rg 1 0 0 1 48.0 389.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 373.0 Tm (Integrate x^4 with respect to x. Give the power of x in the result.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 359.0 Tm (Add 1 to the power: 4 + 1 = 5.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 345.5 Tm (The integral is x^5 / 5 + c.) Tj ET
+0.930 0.950 0.970 rg 48.0 329.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 332.0 Tm (A: 5) Tj ET
+0.600 0.200 0.070 rg 48.0 303.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 307.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 276.0 Tm (- AP sum: S = n/2 x \(first + last\) = n/2 \(2a + \(n-1\)d\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.5 Tm (- GP sum: S = a\(r^n - 1\)/\(r - 1\) for r > 1.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 249.0 Tm (- Sum to infinity of a GP exists only when |r| < 1: S = a/\(1 - r\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.5 Tm (- i^2 = -1. Add real parts and imaginary parts separately.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 222.0 Tm (- The modulus |a + bi| = sqrt\(a^2 + b^2\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 208.5 Tm (- Multiply by the conjugate to divide or to make a real denominator.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 188.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 172.0 Tm (Count the number of terms carefully: from term 1 to term n there are n terms.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Pearson IB Mathematics | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004453 00000 n 
+0000004599 00000 n 
+0000004656 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4705
+%%EOF

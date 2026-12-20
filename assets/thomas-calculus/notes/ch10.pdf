@@ -1,0 +1,81 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3981 >>
+stream
+BT /F1 17 Tf 0.050 0.240 0.130 rg 1 0 0 1 48.0 792.0 Tm (Chapter 10 - Infinite Sequences and Series) Tj ET
+0.080 0.330 0.180 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.050 0.240 0.130 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in series: sums of arithmetic and geometric progressions;) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (sequences: arithmetic and geometric patterns, nth terms; the binomial theorem and Pascal's) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (triangle. Work through the examples slowly, then test yourself with the chapter MCQ game.) Tj ET
+0.080 0.330 0.180 rg 48.0 685.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 690.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.050 0.240 0.130 rg 1 0 0 1 48.0 651.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 635.5 Tm (Find the sum of the first 15 terms of the AP 7, 8, 9, ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (Last term = 7 + 14 x 1 = 21.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (Sum = 15/2 x \(7 + 21\) = 210.) Tj ET
+0.930 0.950 0.970 rg 48.0 592.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 594.5 Tm (A: 210) Tj ET
+BT /F1 11 Tf 0.050 0.240 0.130 rg 1 0 0 1 48.0 568.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.5 Tm (The sequence 15, 21, 27, 33, ... has nth term rule start 15, add 6. Find the 6th term.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (Term n = a + \(n-1\)d = 15 + 5 x 6.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (= 15 + 30 = 45.) Tj ET
+0.930 0.950 0.970 rg 48.0 509.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 511.5 Tm (A: 45) Tj ET
+BT /F1 11 Tf 0.050 0.240 0.130 rg 1 0 0 1 48.0 485.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 469.5 Tm (Find the coefficient of x^3 in the expansion of \(1 + x\)^4.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 455.5 Tm (The coefficient is 4C3 = 4.) Tj ET
+0.930 0.950 0.970 rg 48.0 439.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 442.0 Tm (A: 4) Tj ET
+BT /F1 11 Tf 0.050 0.240 0.130 rg 1 0 0 1 48.0 416.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 400.0 Tm (Find the sum of the first 12 terms of the AP 6, 12, 18, ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 386.0 Tm (Last term = 6 + 11 x 6 = 72.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 372.5 Tm (Sum = 12/2 x \(6 + 72\) = 468.) Tj ET
+0.930 0.950 0.970 rg 48.0 356.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 359.0 Tm (A: 468) Tj ET
+0.080 0.330 0.180 rg 48.0 330.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 334.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 303.0 Tm (- AP sum: S = n/2 x \(first + last\) = n/2 \(2a + \(n-1\)d\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 289.5 Tm (- GP sum: S = a\(r^n - 1\)/\(r - 1\) for r > 1.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 276.0 Tm (- Sum to infinity of a GP exists only when |r| < 1: S = a/\(1 - r\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.5 Tm (- Arithmetic sequence: add the same difference d each time.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 249.0 Tm (- nth term of an arithmetic sequence: a + \(n-1\)d.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.5 Tm (- Geometric sequence: multiply by the same ratio r each time.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 215.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 199.0 Tm (Count the number of terms carefully: from term 1 to term n there are n terms.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Thomas' Calculus \(Pearson\) | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004258 00000 n 
+0000004404 00000 n 
+0000004461 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4510
+%%EOF

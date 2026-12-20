@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4368 >>
+stream
+BT /F1 17 Tf 0.260 0.090 0.530 rg 1 0 0 1 48.0 792.0 Tm (Chapter 18 - Circles, Volume and Graphs) Tj ET
+0.360 0.130 0.710 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.260 0.090 0.530 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in circle theorems and parts of a circle; 3D shapes: volume) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (and surface area; data handling: charts, frequency tables and cumulative frequency. Work) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (through the examples slowly, then test yourself with the chapter MCQ game.) Tj ET
+0.360 0.130 0.710 rg 48.0 685.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 690.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.260 0.090 0.530 rg 1 0 0 1 48.0 651.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 635.5 Tm (An angle at the circumference of a circle is 59 degrees, standing on the same arc as a) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 621.5 Tm (central angle. Find the central angle.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 607.5 Tm (The central angle is twice the circumference angle.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 594.0 Tm (= 2 x 59 = 118 degrees.) Tj ET
+0.930 0.950 0.970 rg 48.0 578.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 580.5 Tm (A: 118 degrees) Tj ET
+BT /F1 11 Tf 0.260 0.090 0.530 rg 1 0 0 1 48.0 554.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 538.5 Tm (Find the volume of a cuboid 12 cm by 6 cm by 3 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 524.5 Tm (Volume = 12 x 6 x 3 = 216 cm^3.) Tj ET
+0.930 0.950 0.970 rg 48.0 508.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 511.0 Tm (A: 216 cm^3) Tj ET
+BT /F1 11 Tf 0.260 0.090 0.530 rg 1 0 0 1 48.0 485.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 469.0 Tm (Values and frequencies: 8\(x8\), 3\(x1\), 6\(x2\), 7\(x4\). Find the mean.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 455.0 Tm (Sum of value x frequency = 107; total frequency = 15.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 441.5 Tm (Mean = 107 / 15 = 7.13.) Tj ET
+0.930 0.950 0.970 rg 48.0 425.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 428.0 Tm (A: 7.13) Tj ET
+BT /F1 11 Tf 0.260 0.090 0.530 rg 1 0 0 1 48.0 402.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 386.0 Tm (An angle at the circumference of a circle is 76 degrees, standing on the same arc as a) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 372.0 Tm (central angle. Find the central angle.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 358.0 Tm (The central angle is twice the circumference angle.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 344.5 Tm (= 2 x 76 = 152 degrees.) Tj ET
+0.930 0.950 0.970 rg 48.0 328.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 331.0 Tm (A: 152 degrees) Tj ET
+0.360 0.130 0.710 rg 48.0 302.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 306.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 275.0 Tm (- The angle at the centre is twice the angle at the circumference.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 261.5 Tm (- Angles in the same segment are equal; the angle in a semicircle is 90 degrees.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 248.0 Tm (- Arc length = \(theta/360\) x 2 pi r; sector area = \(theta/360\) x pi r^2.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 234.5 Tm (- Volume of a cuboid = length x width x height.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 221.0 Tm (- Volume of a cylinder = pi x r^2 x h; volume of a prism = cross-section area x length.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 207.5 Tm (- Volume of a sphere = \(4/3\) pi r^3; volume of a cone = \(1/3\) pi r^2 h.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 187.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 171.0 Tm (The theorem needs the angles to stand on the SAME chord or arc.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - My Pals Are Here Maths \(Singapore\) | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004645 00000 n 
+0000004791 00000 n 
+0000004848 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4897
+%%EOF

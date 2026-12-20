@@ -1,0 +1,85 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4474 >>
+stream
+BT /F1 17 Tf 0.370 0.070 0.190 rg 1 0 0 1 48.0 792.0 Tm (Chapter 5 - Trigonometry and Coordinate Geometry) Tj ET
+0.510 0.090 0.260 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.370 0.070 0.190 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in trigonometry: SOHCAHTOA, sine and cosine rules;) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (coordinate geometry: midpoints, distances and line equations; Pythagoras' theorem in) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (right-angled triangles. Work through the examples slowly, then test yourself with the) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 695.5 Tm (chapter MCQ game.) Tj ET
+0.510 0.090 0.260 rg 48.0 672.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 676.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.370 0.070 0.190 rg 1 0 0 1 48.0 638.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 622.0 Tm (In a right-angled triangle the side opposite an angle is 3 and the hypotenuse is 5. Find) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 608.0 Tm (sin of the angle as a fraction in its simplest form.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 594.0 Tm (sin = opposite / hypotenuse = 3/5.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 580.5 Tm (= 3/5.) Tj ET
+0.930 0.950 0.970 rg 48.0 564.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 567.0 Tm (A: 3/5) Tj ET
+BT /F1 11 Tf 0.370 0.070 0.190 rg 1 0 0 1 48.0 541.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 525.0 Tm (Find the midpoint of the segment joining \(0, 1\) and \(6, 5\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 511.0 Tm (Midpoint = \(\(0 + 6\)/2, \(1 + 5\)/2\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 497.5 Tm (= \(3, 3\).) Tj ET
+0.930 0.950 0.970 rg 48.0 481.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 484.0 Tm (A: \(3, 3\)) Tj ET
+BT /F1 11 Tf 0.370 0.070 0.190 rg 1 0 0 1 48.0 458.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 442.0 Tm (A right-angled triangle has shorter sides 9 cm and 12 cm. Find the hypotenuse.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.0 Tm (c^2 = 9^2 + 12^2 = 81 + 144 = 225.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 414.5 Tm (c = sqrt\(225\) = 15 cm.) Tj ET
+0.930 0.950 0.970 rg 48.0 398.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 401.0 Tm (A: 15 cm) Tj ET
+BT /F1 11 Tf 0.370 0.070 0.190 rg 1 0 0 1 48.0 375.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 359.0 Tm (In a right-angled triangle the side opposite an angle is 5 and the hypotenuse is 13. Find) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 345.0 Tm (sin of the angle as a fraction in its simplest form.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 331.0 Tm (sin = opposite / hypotenuse = 5/13.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 317.5 Tm (= 5/13.) Tj ET
+0.930 0.950 0.970 rg 48.0 301.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 304.0 Tm (A: 5/13) Tj ET
+0.510 0.090 0.260 rg 48.0 275.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 279.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 248.0 Tm (- sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 234.5 Tm (- Sine rule: a/sin A = b/sin B. Cosine rule: a^2 = b^2 + c^2 - 2bc cos A.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 221.0 Tm (- Use the sine/cosine rules when there is no right angle.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 207.5 Tm (- Midpoint: average the x-coordinates and average the y-coordinates.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 194.0 Tm (- Distance = sqrt\(\(x2-x1\)^2 + \(y2-y1\)^2\) - Pythagoras in disguise.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 180.5 Tm (- A line through \(x1, y1\) with gradient m: y - y1 = m\(x - x1\).) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 160.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 144.0 Tm (Label the sides relative to the angle you are using before choosing a ratio.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - IB MYP Mathematics | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004751 00000 n 
+0000004897 00000 n 
+0000004954 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+5003
+%%EOF

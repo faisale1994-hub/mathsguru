@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3899 >>
+stream
+BT /F1 17 Tf 0.380 0.060 0.400 rg 1 0 0 1 48.0 792.0 Tm (Chapter 7 - Number: Indices, Standard Form and Surds) Tj ET
+0.530 0.100 0.550 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.380 0.060 0.400 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in powers, roots and the laws of indices; standard form and) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (very large or small numbers; surds: simplifying and rationalising. Work through the) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (examples slowly, then test yourself with the chapter MCQ game.) Tj ET
+0.530 0.100 0.550 rg 48.0 685.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 690.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.380 0.060 0.400 rg 1 0 0 1 48.0 651.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 635.5 Tm (Simplify 4^4 x 4^2 as a single power.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (Add the indices: 4 + 2 = 6.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (So the answer is 4^6.) Tj ET
+0.930 0.950 0.970 rg 48.0 592.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 594.5 Tm (A: 4^6) Tj ET
+BT /F1 11 Tf 0.380 0.060 0.400 rg 1 0 0 1 48.0 568.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.5 Tm (Write 969,999 in standard form.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (Move the decimal point 5 places to the left.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (The value is 9.7 x 10^5.) Tj ET
+0.930 0.950 0.970 rg 48.0 509.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 511.5 Tm (A: 9.7 x 10^5) Tj ET
+BT /F1 11 Tf 0.380 0.060 0.400 rg 1 0 0 1 48.0 485.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 469.5 Tm (Simplify sqrt\(147\) as a surd in its simplest form.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 455.5 Tm (147 = 49 x 3, and sqrt\(49\) = 7.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 442.0 Tm (So sqrt\(147\) = 7 sqrt\(3\).) Tj ET
+0.930 0.950 0.970 rg 48.0 426.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 428.5 Tm (A: 7 sqrt\(3\)) Tj ET
+BT /F1 11 Tf 0.380 0.060 0.400 rg 1 0 0 1 48.0 402.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 386.5 Tm (Simplify 4^3 x 4^4 as a single power.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 372.5 Tm (Add the indices: 3 + 4 = 7.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 359.0 Tm (So the answer is 4^7.) Tj ET
+0.930 0.950 0.970 rg 48.0 343.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 345.5 Tm (A: 4^7) Tj ET
+0.530 0.100 0.550 rg 48.0 316.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 321.0 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 289.5 Tm (- a^m x a^n = a^\(m+n\); a^m / a^n = a^\(m-n\); \(a^m\)^n = a^\(mn\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 276.0 Tm (- a^0 = 1 and a^\(-n\) = 1/a^n.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.5 Tm (- a^\(1/n\) is the nth root of a.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 249.0 Tm (- Standard form is a x 10^n with 1 <= a < 10.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.5 Tm (- A positive index moves the decimal point to the right.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 222.0 Tm (- A negative index means a number smaller than 1.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 201.5 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 185.5 Tm (Indices only combine like this when the BASES are the same.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Maths Progress \(Pearson UK Secondary\) | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004176 00000 n 
+0000004322 00000 n 
+0000004379 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4428
+%%EOF

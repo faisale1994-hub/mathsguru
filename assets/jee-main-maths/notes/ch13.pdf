@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4241 >>
+stream
+BT /F1 17 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 792.0 Tm (Chapter 13 - Statistics and Probability) Tj ET
+0.250 0.380 0.070 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in statistics: averages, spread and choosing the right) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (measure; probability: basics, combined events and expected frequency; data handling:) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (charts, frequency tables and cumulative frequency. Work through the examples slowly, then) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 695.5 Tm (test yourself with the chapter MCQ game.) Tj ET
+0.250 0.380 0.070 rg 48.0 672.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 676.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 638.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 622.0 Tm (Find the mean of: 15, 2, 9, 6.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (Total = 32. There are 4 values.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 594.5 Tm (Mean = 32 / 4 = 8.) Tj ET
+0.930 0.950 0.970 rg 48.0 578.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 581.0 Tm (A: 8) Tj ET
+BT /F1 11 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 555.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 539.0 Tm (A bag has 9 red and 4 blue balls. One ball is taken at random. Find P\(red\) as a simplified) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 525.0 Tm (fraction.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 511.0 Tm (P\(red\) = 9 / 13.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 497.5 Tm (Simplify: 9/13.) Tj ET
+0.930 0.950 0.970 rg 48.0 481.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 484.0 Tm (A: 9/13) Tj ET
+BT /F1 11 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 458.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 442.0 Tm (Values and frequencies: 4\(x8\), 7\(x6\), 5\(x7\), 3\(x8\). Find the mean.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.0 Tm (Sum of value x frequency = 133; total frequency = 29.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 414.5 Tm (Mean = 133 / 29 = 4.59.) Tj ET
+0.930 0.950 0.970 rg 48.0 398.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 401.0 Tm (A: 4.59) Tj ET
+BT /F1 11 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 375.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 359.0 Tm (Find the mean of: 17, 14, 12, 9.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 345.0 Tm (Total = 52. There are 4 values.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 331.5 Tm (Mean = 52 / 4 = 13.) Tj ET
+0.930 0.950 0.970 rg 48.0 315.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 318.0 Tm (A: 13) Tj ET
+0.250 0.380 0.070 rg 48.0 289.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 293.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.0 Tm (- Mean = total of values / number of values.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 248.5 Tm (- Median is the middle value when the data is in order; mode is the most frequent.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.0 Tm (- Range = largest - smallest; it measures spread, not average.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 221.5 Tm (- P\(event\) = \(favourable outcomes\) / \(total equally likely outcomes\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 208.0 Tm (- P\(not A\) = 1 - P\(A\). Probabilities always lie between 0 and 1.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 194.5 Tm (- Expected frequency = probability x number of trials.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 174.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 158.0 Tm (The mean is affected by extreme values; the median is not.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Comprehensive Mathematics for JEE Main \(McGraw Hill\) | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004518 00000 n 
+0000004664 00000 n 
+0000004721 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4770
+%%EOF

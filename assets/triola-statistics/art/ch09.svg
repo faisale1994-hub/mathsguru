@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#9f1239"/><stop offset="1" stop-color="#e11d48"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<text x="770" y="330" font-family="Georgia,serif" font-size="330" font-weight="700" fill="#ffffff" opacity="0.13" text-anchor="end">9</text>
+<g transform="translate(56,52)"><rect x="0.0" y="72.0" width="21.599999999999998" height="48.0" fill="#fbbf24"/><rect x="31.200000000000003" y="36.0" width="21.599999999999998" height="84.0" fill="#fbbf24"/><rect x="62.400000000000006" y="54.0" width="21.599999999999998" height="66.0" fill="#fbbf24"/><rect x="93.60000000000001" y="12.0" width="21.599999999999998" height="108.0" fill="#fbbf24"/></g>
+<text x="56" y="248" font-family="Georgia,serif" font-size="40" font-weight="700" fill="#ffffff">Chapter 9</text>
+<foreignObject x="56" y="262" width="600" height="110"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Georgia,serif;font-size:31px;line-height:1.25;color:#ffffff">Inferences from Two Samples</div></foreignObject>
+<g><rect x="56" y="382" width="330" height="40" rx="20" fill="#f59e0b"/><text x="221" y="409" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Pearson · Triola Statistics</text></g>
+</svg>

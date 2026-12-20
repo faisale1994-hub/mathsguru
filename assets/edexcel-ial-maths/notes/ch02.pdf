@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4073 >>
+stream
+BT /F1 17 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 792.0 Tm (Chapter 2 - Pure 2: Logarithms, Binomial Series and Trigonometry) Tj ET
+0.090 0.310 0.390 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in logarithms and exponentials: laws and equations; the) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (binomial theorem and Pascal's triangle; series: sums of arithmetic and geometric) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (progressions; trigonometry: SOHCAHTOA, sine and cosine rules. Work through the examples) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 695.5 Tm (slowly, then test yourself with the chapter MCQ game.) Tj ET
+0.090 0.310 0.390 rg 48.0 672.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 676.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 638.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 622.0 Tm (Find log base 10 of 1000.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (10^3 = 1000, so the log is 3.) Tj ET
+0.930 0.950 0.970 rg 48.0 592.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 594.5 Tm (A: 3) Tj ET
+BT /F1 11 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 568.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.5 Tm (Find the coefficient of x^1 in the expansion of \(1 + x\)^6.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (The coefficient is 6C1 = 6.) Tj ET
+0.930 0.950 0.970 rg 48.0 522.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 525.0 Tm (A: 6) Tj ET
+BT /F1 11 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 499.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 483.0 Tm (Find the sum of the first 12 terms of the AP 11, 20, 29, ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 469.0 Tm (Last term = 11 + 11 x 9 = 110.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 455.5 Tm (Sum = 12/2 x \(11 + 110\) = 726.) Tj ET
+0.930 0.950 0.970 rg 48.0 439.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 442.0 Tm (A: 726) Tj ET
+BT /F1 11 Tf 0.060 0.220 0.280 rg 1 0 0 1 48.0 416.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 400.0 Tm (In a right-angled triangle the side opposite an angle is 8 and the hypotenuse is 17. Find) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 386.0 Tm (sin of the angle as a fraction in its simplest form.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 372.0 Tm (sin = opposite / hypotenuse = 8/17.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 358.5 Tm (= 8/17.) Tj ET
+0.930 0.950 0.970 rg 48.0 342.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 345.0 Tm (A: 8/17) Tj ET
+0.090 0.310 0.390 rg 48.0 316.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 320.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 289.0 Tm (- log\(ab\) = log a + log b; log\(a/b\) = log a - log b; log\(a^n\) = n log a.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 275.5 Tm (- ln and log base 10 both follow the same laws.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.0 Tm (- a^x = b is solved by taking logs: x = log b / log a.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 248.5 Tm (- \(a + b\)^n expands with coefficients from row n of Pascal's triangle.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.0 Tm (- The general term is nCr a^\(n-r\) b^r.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 221.5 Tm (- Row n of Pascal's triangle sums to 2^n.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 201.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 185.0 Tm (There is no rule for log\(a + b\): it cannot be split.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Edexcel International A Level Mathematics | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004350 00000 n 
+0000004496 00000 n 
+0000004553 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4602
+%%EOF

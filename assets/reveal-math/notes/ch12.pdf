@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4261 >>
+stream
+BT /F1 17 Tf 0.020 0.250 0.390 rg 1 0 0 1 48.0 792.0 Tm (Chapter 12 - Sequences, Series and Probability) Tj ET
+0.030 0.350 0.530 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.020 0.250 0.390 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in sequences: arithmetic and geometric patterns, nth terms;) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (series: sums of arithmetic and geometric progressions; probability: basics, combined events) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (and expected frequency; counting: permutations, combinations and the multiplication) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 695.5 Tm (principle. Work through the examples slowly, then test yourself with the chapter MCQ game.) Tj ET
+0.030 0.350 0.530 rg 48.0 672.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 676.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.020 0.250 0.390 rg 1 0 0 1 48.0 638.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 622.0 Tm (The sequence 15, 18, 21, 24, ... has nth term rule start 15, add 3. Find the 15th term.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (Term n = a + \(n-1\)d = 15 + 14 x 3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 594.5 Tm (= 15 + 42 = 57.) Tj ET
+0.930 0.950 0.970 rg 48.0 578.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 581.0 Tm (A: 57) Tj ET
+BT /F1 11 Tf 0.020 0.250 0.390 rg 1 0 0 1 48.0 555.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 539.0 Tm (Find the sum of the first 20 terms of the AP 2, 8, 14, ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (Last term = 2 + 19 x 6 = 116.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 511.5 Tm (Sum = 20/2 x \(2 + 116\) = 1180.) Tj ET
+0.930 0.950 0.970 rg 48.0 495.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 498.0 Tm (A: 1180) Tj ET
+BT /F1 11 Tf 0.020 0.250 0.390 rg 1 0 0 1 48.0 472.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 456.0 Tm (A bag has 5 red and 6 blue balls. One ball is taken at random. Find P\(red\) as a simplified) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 442.0 Tm (fraction.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.0 Tm (P\(red\) = 5 / 11.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 414.5 Tm (Simplify: 5/11.) Tj ET
+0.930 0.950 0.970 rg 48.0 398.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 401.0 Tm (A: 5/11) Tj ET
+BT /F1 11 Tf 0.020 0.250 0.390 rg 1 0 0 1 48.0 375.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 359.0 Tm (Find the value of 8! \(factorial\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 345.0 Tm (8! = 8 x 7 x 6 x 5 x 4 x 3 x 2 x 1.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 331.5 Tm (= 40320.) Tj ET
+0.930 0.950 0.970 rg 48.0 315.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 318.0 Tm (A: 40320) Tj ET
+0.030 0.350 0.530 rg 48.0 289.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 293.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.0 Tm (- Arithmetic sequence: add the same difference d each time.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 248.5 Tm (- nth term of an arithmetic sequence: a + \(n-1\)d.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.0 Tm (- Geometric sequence: multiply by the same ratio r each time.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 221.5 Tm (- AP sum: S = n/2 x \(first + last\) = n/2 \(2a + \(n-1\)d\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 208.0 Tm (- GP sum: S = a\(r^n - 1\)/\(r - 1\) for r > 1.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 194.5 Tm (- Sum to infinity of a GP exists only when |r| < 1: S = a/\(1 - r\).) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 174.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 158.0 Tm (The nth-term formula counts the FIRST term as n = 1.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Reveal Math \(McGraw Hill\) | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004538 00000 n 
+0000004684 00000 n 
+0000004741 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4790
+%%EOF

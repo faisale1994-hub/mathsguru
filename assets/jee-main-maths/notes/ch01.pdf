@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4151 >>
+stream
+BT /F1 17 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 792.0 Tm (Chapter 1 - Sets, Relations and Functions) Tj ET
+0.250 0.380 0.070 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in sets and Venn diagrams: notation, unions and) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (intersections; functions: notation, composition and inverses. Work through the examples) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (slowly, then test yourself with the chapter MCQ game.) Tj ET
+0.250 0.380 0.070 rg 48.0 685.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 690.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 651.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 635.5 Tm (In a class, 11 students play football, 18 play cricket and 6 play both. How many play) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 621.5 Tm (football or cricket?) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 607.5 Tm (n\(F or C\) = n\(F\) + n\(C\) - n\(both\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 594.0 Tm (= 11 + 18 - 6 = 23.) Tj ET
+0.930 0.950 0.970 rg 48.0 578.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 580.5 Tm (A: 23) Tj ET
+BT /F1 11 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 554.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 538.5 Tm (f\(x\) = 4x + 11. Find f\(5\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 524.5 Tm (Substitute x = 5: f\(5\) = 4 x 5 + 11.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 511.0 Tm (= 31.) Tj ET
+0.930 0.950 0.970 rg 48.0 495.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 497.5 Tm (A: 31) Tj ET
+BT /F1 11 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 471.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 455.5 Tm (In a class, 18 students play football, 13 play cricket and 5 play both. How many play) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 441.5 Tm (football or cricket?) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 427.5 Tm (n\(F or C\) = n\(F\) + n\(C\) - n\(both\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 414.0 Tm (= 18 + 13 - 5 = 26.) Tj ET
+0.930 0.950 0.970 rg 48.0 398.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 400.5 Tm (A: 26) Tj ET
+BT /F1 11 Tf 0.180 0.280 0.050 rg 1 0 0 1 48.0 374.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 358.5 Tm (f\(x\) = 5x + 11. Find f\(8\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 344.5 Tm (Substitute x = 8: f\(8\) = 5 x 8 + 11.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 331.0 Tm (= 51.) Tj ET
+0.930 0.950 0.970 rg 48.0 315.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 317.5 Tm (A: 51) Tj ET
+0.250 0.380 0.070 rg 48.0 288.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 293.0 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 261.5 Tm (- A union B contains everything in A or B \(or both\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 248.0 Tm (- A intersection B contains only what is in both A and B.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 234.5 Tm (- n\(A\) means the number of elements in set A.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 221.0 Tm (- f\(a\) means substitute x = a into the rule for f.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 207.5 Tm (- fg\(x\) means apply g first, then f: fg\(x\) = f\(g\(x\)\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 194.0 Tm (- The inverse f^-1 undoes f: swap x and y, then rearrange.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 173.5 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 157.5 Tm (Elements in the overlap are counted in BOTH sets, so subtract them once.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Comprehensive Mathematics for JEE Main \(McGraw Hill\) | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004428 00000 n 
+0000004574 00000 n 
+0000004631 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4680
+%%EOF
