@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4017 >>
+stream
+BT /F1 17 Tf 0.360 0.080 0.380 rg 1 0 0 1 48.0 792.0 Tm (Chapter 24 - Probability Generating Functions) Tj ET
+0.440 0.100 0.460 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.360 0.080 0.380 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Probability generating functions: pgf properties, means and variances from derivatives, and) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (standard pgfs.) Tj ET
+0.440 0.100 0.460 rg 48.0 699.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 703.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.360 0.080 0.380 rg 1 0 0 1 48.0 665.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 649.0 Tm (X has P\(X = 0\) = 1/2, P\(X = 1\) = 1/3, P\(X = 2\) = 1/6. Using G'\(1\) = E\(X\) for its pgf, find) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 635.0 Tm (E\(X\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.0 Tm (E\(X\) = sum x P\(X = x\) = 2/3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 607.5 Tm (Answer: 2/3) Tj ET
+0.930 0.970 0.960 rg 48.0 591.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 594.0 Tm (A: 2/3) Tj ET
+BT /F1 11 Tf 0.360 0.080 0.380 rg 1 0 0 1 48.0 568.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.0 Tm (X has P\(X = 0\) = 1/4, P\(X = 1\) = 1/2, P\(X = 2\) = 1/4. Using G'\(1\) = E\(X\) for its pgf, find) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 538.0 Tm (E\(X\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 524.0 Tm (E\(X\) = sum x P\(X = x\) = 1.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 510.5 Tm (Answer: 1) Tj ET
+0.930 0.970 0.960 rg 48.0 494.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 497.0 Tm (A: 1) Tj ET
+BT /F1 11 Tf 0.360 0.080 0.380 rg 1 0 0 1 48.0 471.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 455.0 Tm (X has P\(X = 0\) = 2/5, P\(X = 1\) = 2/5, P\(X = 2\) = 1/5. Using G'\(1\) = E\(X\) for its pgf, find) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 441.0 Tm (E\(X\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 427.0 Tm (E\(X\) = sum x P\(X = x\) = 4/5.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 413.5 Tm (Answer: 4/5) Tj ET
+0.930 0.970 0.960 rg 48.0 397.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 400.0 Tm (A: 4/5) Tj ET
+BT /F1 11 Tf 0.360 0.080 0.380 rg 1 0 0 1 48.0 374.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 358.0 Tm (X has P\(X = 0\) = 1/2, P\(X = 1\) = 1/3, P\(X = 2\) = 1/6. Its pgf satisfies Var\(X\) = G''\(1\) +) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 344.0 Tm (G'\(1\) - \(G'\(1\)\)^2. Find Var\(X\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 330.0 Tm (E\(X\) = 2/3 and E\(X\(X - 1\)\) = 1/3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 316.5 Tm (Var = E\(X^2\) - E\(X\)^2 = 5/9.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 303.0 Tm (Answer: 5/9) Tj ET
+0.930 0.970 0.960 rg 48.0 287.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 289.5 Tm (A: 5/9) Tj ET
+0.440 0.100 0.460 rg 48.0 260.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 265.0 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 233.5 Tm (- G\(t\) = sum P\(X = x\) t^x; G\(1\) = 1.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 220.0 Tm (- E\(X\) = G'\(1\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 206.5 Tm (- Var\(X\) = G''\(1\) + G'\(1\) - \(G'\(1\)\)^2.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 193.0 Tm (- Independent sums: pgfs multiply.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 172.5 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 156.5 Tm (P\(X = 0\) = G\(0\) - read it straight off the pgf.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge AS & A Level Further Mathematics 9231 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004294 00000 n 
+0000004440 00000 n 
+0000004497 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4546
+%%EOF
