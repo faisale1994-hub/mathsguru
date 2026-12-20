@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4263 >>
+stream
+BT /F1 17 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 792.0 Tm (Chapter 12 - Statistics and Probability) Tj ET
+0.060 0.460 0.420 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Estimated means from grouped data, probability trees for two events, and Venn diagrams.) Tj ET
+0.060 0.460 0.420 rg 48.0 712.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 717.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 678.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 662.5 Tm (Find the mean of the grouped data with midpoints 10, 20, 30, 40 and frequencies 4, 9, 5,) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 648.5 Tm (2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 634.5 Tm (Sum of \(midpoint x frequency\) = 450. Total frequency = 20.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.0 Tm (Estimated mean = 450 / 20 = 45/2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 607.5 Tm (Answer: 45/2) Tj ET
+0.930 0.970 0.960 rg 48.0 591.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 594.0 Tm (A: 45/2) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 568.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.0 Tm (Find the mean of the grouped data with midpoints 0, 10, 20, 30 and frequencies 3, 8, 6, 3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.0 Tm (Sum of \(midpoint x frequency\) = 290. Total frequency = 20.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 524.5 Tm (Estimated mean = 290 / 20 = 29/2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 511.0 Tm (Answer: 29/2) Tj ET
+0.930 0.970 0.960 rg 48.0 495.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 497.5 Tm (A: 29/2) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 471.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 455.5 Tm (Find the mean of the grouped data with midpoints 5, 15, 25, 35 and frequencies 6, 5, 7, 2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 441.5 Tm (Sum of \(midpoint x frequency\) = 350. Total frequency = 20.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.0 Tm (Estimated mean = 350 / 20 = 35/2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 414.5 Tm (Answer: 35/2) Tj ET
+0.930 0.970 0.960 rg 48.0 398.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 401.0 Tm (A: 35/2) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 375.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 359.0 Tm (Find the mean of the grouped data with midpoints 20, 40, 60, 80 and frequencies 2, 7, 8,) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 345.0 Tm (3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 331.0 Tm (Sum of \(midpoint x frequency\) = 1040. Total frequency = 20.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 317.5 Tm (Estimated mean = 1040 / 20 = 52.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 304.0 Tm (Answer: 52) Tj ET
+0.930 0.970 0.960 rg 48.0 288.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 290.5 Tm (A: 52) Tj ET
+0.060 0.460 0.420 rg 48.0 261.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 266.0 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 234.5 Tm (- Grouped mean uses class midpoints: sum\(midpoint x frequency\) / total frequency.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 221.0 Tm (- AND along a tree branch: multiply. OR across branches: add.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 207.5 Tm (- Venn rule: n\(A or B\) = n\(A\) + n\(B\) - n\(A and B\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 194.0 Tm (- Probabilities on each pair of tree branches sum to 1.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 173.5 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 157.5 Tm (The grouped-data mean is an ESTIMATE - the exact values inside each class are unknown.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge Lower Secondary Mathematics 0862 - Stage 9 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004540 00000 n 
+0000004686 00000 n 
+0000004743 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4792
+%%EOF

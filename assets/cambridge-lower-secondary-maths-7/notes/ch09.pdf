@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4114 >>
+stream
+BT /F1 17 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 792.0 Tm (Chapter 9 - Shapes, Area and Volume) Tj ET
+0.060 0.460 0.420 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Areas of rectangles, triangles, parallelograms and trapezia, volumes of cuboids, circles,) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (and 2D shape properties.) Tj ET
+0.060 0.460 0.420 rg 48.0 699.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 703.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 665.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 649.0 Tm (Find the area and perimeter of a rectangle 8 cm by 5 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 635.0 Tm (Area = 8 x 5 = 40 cm^2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (Perimeter = 2 x \(8 + 5\) = 26 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (Answer: Area 40 cm^2, Perimeter 26 cm) Tj ET
+0.930 0.970 0.960 rg 48.0 592.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 594.5 Tm (A: Area 40 cm^2, Perimeter 26 cm) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 568.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.5 Tm (Find the area and perimeter of a rectangle 12 cm by 4 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (Area = 12 x 4 = 48 cm^2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (Perimeter = 2 x \(12 + 4\) = 32 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 511.5 Tm (Answer: Area 48 cm^2, Perimeter 32 cm) Tj ET
+0.930 0.970 0.960 rg 48.0 495.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 498.0 Tm (A: Area 48 cm^2, Perimeter 32 cm) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 472.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 456.0 Tm (Find the area and perimeter of a rectangle 7 cm by 6 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 442.0 Tm (Area = 7 x 6 = 42 cm^2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.5 Tm (Perimeter = 2 x \(7 + 6\) = 26 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 415.0 Tm (Answer: Area 42 cm^2, Perimeter 26 cm) Tj ET
+0.930 0.970 0.960 rg 48.0 399.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 401.5 Tm (A: Area 42 cm^2, Perimeter 26 cm) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 375.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 359.5 Tm (Find the area and perimeter of a rectangle 15 cm by 3 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 345.5 Tm (Area = 15 x 3 = 45 cm^2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 332.0 Tm (Perimeter = 2 x \(15 + 3\) = 36 cm.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 318.5 Tm (Answer: Area 45 cm^2, Perimeter 36 cm) Tj ET
+0.930 0.970 0.960 rg 48.0 302.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 305.0 Tm (A: Area 45 cm^2, Perimeter 36 cm) Tj ET
+0.060 0.460 0.420 rg 48.0 276.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 280.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 249.0 Tm (- Area of a triangle = 1/2 x base x height.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.5 Tm (- Area of a trapezium = 1/2 x \(a + b\) x h.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 222.0 Tm (- Volume of a cuboid = length x width x height \(units cubed\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 208.5 Tm (- Circumference = 2 x pi x r; interior angle sum = \(n - 2\) x 180.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 188.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 172.0 Tm (Area is measured in square units \(cm^2\) and volume in cubic units \(cm^3\) - label them.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge Lower Secondary Mathematics 0862 - Stage 7 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004391 00000 n 
+0000004537 00000 n 
+0000004594 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4643
+%%EOF

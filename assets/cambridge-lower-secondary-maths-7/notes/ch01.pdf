@@ -1,0 +1,85 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 4185 >>
+stream
+BT /F1 17 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 792.0 Tm (Chapter 1 - Integers, Powers and Roots) Tj ET
+0.060 0.460 0.420 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Negative numbers, factors, multiples, primes, squares, cubes and roots - the building) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (blocks of all number work - together with the order of operations.) Tj ET
+0.060 0.460 0.420 rg 48.0 699.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 703.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 665.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 649.0 Tm (What are the HCF and LCM of 12 and 18?) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 635.0 Tm (Prime factorise: 12 and 18 share HCF 6.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (LCM = 12 x 18 / 6 = 36.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (Answer: HCF = 6, LCM = 36) Tj ET
+0.930 0.970 0.960 rg 48.0 592.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 594.5 Tm (A: HCF 6, LCM 36) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 568.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.5 Tm (What are the HCF and LCM of 16 and 24?) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (Prime factorise: 16 and 24 share HCF 8.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (LCM = 16 x 24 / 8 = 48.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 511.5 Tm (Answer: HCF = 8, LCM = 48) Tj ET
+0.930 0.970 0.960 rg 48.0 495.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 498.0 Tm (A: HCF 8, LCM 48) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 472.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 456.0 Tm (What are the HCF and LCM of 20 and 30?) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 442.0 Tm (Prime factorise: 20 and 30 share HCF 10.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.5 Tm (LCM = 20 x 30 / 10 = 60.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 415.0 Tm (Answer: HCF = 10, LCM = 60) Tj ET
+0.930 0.970 0.960 rg 48.0 399.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 401.5 Tm (A: HCF 10, LCM 60) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 375.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 359.5 Tm (What are the HCF and LCM of 28 and 42?) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 345.5 Tm (Prime factorise: 28 and 42 share HCF 14.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 332.0 Tm (LCM = 28 x 42 / 14 = 84.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 318.5 Tm (Answer: HCF = 14, LCM = 84) Tj ET
+0.930 0.970 0.960 rg 48.0 302.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 305.0 Tm (A: HCF 14, LCM 84) Tj ET
+0.060 0.460 0.420 rg 48.0 276.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 280.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 249.0 Tm (- HCF is the largest factor shared by two numbers; LCM is the smallest multiple they) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 62.0 235.5 Tm (share.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 222.0 Tm (- Squares: n^2 = n x n. Cubes: n^3 = n x n x n. Roots undo powers.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 208.5 Tm (- Same signs add/multiply to positive results; different signs give negatives when) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 62.0 195.0 Tm (multiplying.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 181.5 Tm (- BIDMAS: Brackets, Indices, Divide/Multiply, Add/Subtract.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 161.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 145.0 Tm (Do not work left to right blindly - 3 + 4 x 2 is 11, not 14.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge Lower Secondary Mathematics 0862 - Stage 7 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004462 00000 n 
+0000004608 00000 n 
+0000004665 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4714
+%%EOF

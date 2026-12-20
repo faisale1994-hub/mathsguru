@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3446 >>
+stream
+BT /F1 17 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 792.0 Tm (Chapter 6 - Expressions and Formulae) Tj ET
+0.060 0.460 0.420 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Expanding and factorising single brackets, substituting negative values, and rearranging) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (simple formulae.) Tj ET
+0.060 0.460 0.420 rg 48.0 699.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 703.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 665.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 649.0 Tm (Expand 3\(x + 2\) + 5.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 635.0 Tm (3\(x + 2\) = 3x + 6. Then add 5.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (Answer: 3x + 11) Tj ET
+0.930 0.970 0.960 rg 48.0 605.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 608.0 Tm (A: 3x + 11) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 582.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 566.0 Tm (Expand 2\(x + 4\) + 3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 552.0 Tm (2\(x + 4\) = 2x + 8. Then add 3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (Answer: 2x + 11) Tj ET
+0.930 0.970 0.960 rg 48.0 522.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 525.0 Tm (A: 2x + 11) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 499.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 483.0 Tm (Expand 5\(x + 3\) + 2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 469.0 Tm (5\(x + 3\) = 5x + 15. Then add 2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 455.5 Tm (Answer: 5x + 17) Tj ET
+0.930 0.970 0.960 rg 48.0 439.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 442.0 Tm (A: 5x + 17) Tj ET
+BT /F1 11 Tf 0.040 0.380 0.350 rg 1 0 0 1 48.0 416.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 400.0 Tm (Expand 4\(x + 5\) + 1.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 386.0 Tm (4\(x + 5\) = 4x + 20. Then add 1.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 372.5 Tm (Answer: 4x + 21) Tj ET
+0.930 0.970 0.960 rg 48.0 356.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 359.0 Tm (A: 4x + 21) Tj ET
+0.060 0.460 0.420 rg 48.0 330.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 334.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 303.0 Tm (- Factorising takes out the highest common factor of every term.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 289.5 Tm (- Substitute negatives in brackets: 3x at x = -2 is 3 x \(-2\) = -6.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 276.0 Tm (- Powers before addition: t^2 + 5 at t = 3 is 9 + 5 = 14.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.5 Tm (- Rearrange a formula with the same balancing steps as an equation.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 242.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 226.0 Tm (Check factorising by expanding back: 3\(2x + 4\) must give 6x + 12.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge Lower Secondary Mathematics 0862 - Stage 8 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000003723 00000 n 
+0000003869 00000 n 
+0000003926 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+3975
+%%EOF
