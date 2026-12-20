@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3342 >>
+stream
+BT /F1 17 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 792.0 Tm (Chapter 6 - Logarithmic and Exponential Functions) Tj ET
+0.500 0.110 0.160 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Logarithm laws, solving exponential equations with logarithms, and log equations that) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (reduce to quadratics.) Tj ET
+0.500 0.110 0.160 rg 48.0 699.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 703.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 665.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 649.0 Tm (Evaluate log_2\(32\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 635.0 Tm (32 = 2^5, so the log is the power.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (Answer: 5) Tj ET
+0.930 0.970 0.960 rg 48.0 605.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 608.0 Tm (A: 5) Tj ET
+BT /F1 11 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 582.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 566.0 Tm (Evaluate log_2\(256\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 552.0 Tm (256 = 2^8, so the log is the power.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (Answer: 8) Tj ET
+0.930 0.970 0.960 rg 48.0 522.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 525.0 Tm (A: 8) Tj ET
+BT /F1 11 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 499.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 483.0 Tm (Evaluate log_3\(81\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 469.0 Tm (81 = 3^4, so the log is the power.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 455.5 Tm (Answer: 4) Tj ET
+0.930 0.970 0.960 rg 48.0 439.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 442.0 Tm (A: 4) Tj ET
+BT /F1 11 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 416.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 400.0 Tm (Evaluate log_5\(125\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 386.0 Tm (125 = 5^3, so the log is the power.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 372.5 Tm (Answer: 3) Tj ET
+0.930 0.970 0.960 rg 48.0 356.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 359.0 Tm (A: 3) Tj ET
+0.500 0.110 0.160 rg 48.0 330.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 334.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 303.0 Tm (- log a + log b = log\(ab\); log a - log b = log\(a/b\); n log a = log\(a^n\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 289.5 Tm (- Solve a^x = b by taking logs: x = log b / log a.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 276.0 Tm (- Reject log-equation roots that make an argument <= 0.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.5 Tm (- log_b\(b\) = 1 and log_b\(1\) = 0.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 242.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 226.0 Tm (log\(a + b\) is NOT log a + log b.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge O Level Additional Mathematics 4037 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000003619 00000 n 
+0000003765 00000 n 
+0000003822 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+3871
+%%EOF

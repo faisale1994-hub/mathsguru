@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3782 >>
+stream
+BT /F1 17 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 792.0 Tm (Chapter 12 - Series) Tj ET
+0.500 0.110 0.160 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Series: arithmetic and geometric progressions - nth term, sum of n terms, and the sum to) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (infinity of a GP.) Tj ET
+0.500 0.110 0.160 rg 48.0 699.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 703.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 665.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 649.0 Tm (An AP has first term 3 and common difference 4. Find the 12th term.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 635.0 Tm (u_n = a + \(n - 1\)d = 3 + 11 x 4.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (= 47.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (Answer: 47) Tj ET
+0.930 0.970 0.960 rg 48.0 592.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 594.5 Tm (A: 47) Tj ET
+BT /F1 11 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 568.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.5 Tm (An AP has first term 7 and common difference 5. Find the 15th term.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (u_n = a + \(n - 1\)d = 7 + 14 x 5.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (= 77.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 511.5 Tm (Answer: 77) Tj ET
+0.930 0.970 0.960 rg 48.0 495.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 498.0 Tm (A: 77) Tj ET
+BT /F1 11 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 472.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 456.0 Tm (An AP has first term 20 and common difference -3. Find the 10th term.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 442.0 Tm (u_n = a + \(n - 1\)d = 20 + 9 x -3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.5 Tm (= -7.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 415.0 Tm (Answer: -7) Tj ET
+0.930 0.970 0.960 rg 48.0 399.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 401.5 Tm (A: -7) Tj ET
+BT /F1 11 Tf 0.420 0.080 0.120 rg 1 0 0 1 48.0 375.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 359.5 Tm (An AP has first term 2 and common difference 7. Find the 20th term.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 345.5 Tm (u_n = a + \(n - 1\)d = 2 + 19 x 7.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 332.0 Tm (= 135.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 318.5 Tm (Answer: 135) Tj ET
+0.930 0.970 0.960 rg 48.0 302.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 305.0 Tm (A: 135) Tj ET
+0.500 0.110 0.160 rg 48.0 276.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 280.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 249.0 Tm (- AP: u_n = a + \(n-1\)d; S_n = \(n/2\)\(2a + \(n-1\)d\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.5 Tm (- GP: u_n = a r^\(n-1\); S_n = a\(r^n - 1\)/\(r - 1\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 222.0 Tm (- Sum to infinity = a/\(1 - r\), only when |r| < 1.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 208.5 Tm (- Sum 1..n = n\(n+1\)/2.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 188.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 172.0 Tm (Count terms carefully: from a to the nth term there are n terms.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge O Level Additional Mathematics 4037 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004059 00000 n 
+0000004205 00000 n 
+0000004262 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4311
+%%EOF
