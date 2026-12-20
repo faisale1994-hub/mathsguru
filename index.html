@@ -539,6 +539,7 @@
           <a href="https://drive.google.com/file/d/1Fcla-GZkGcn_7wriES-sihKwiuqnqr3n/view?usp=drivesdk">⬇️ Download for Windows</a>
         </div>
         <p>© 2026 MathsGuru. Made for FSc maths students.</p>
+        <p id="fp-test" style="font-size:12px;opacity:.55">Device ID (test): …</p>
         <div class="mg-ad" role="complementary" aria-label="Advertisement">
           <span class="mg-ad-label">Advertisement</span>
           <div class="mg-ad-slot">
@@ -605,6 +606,26 @@
     var n = name.replace("Math ", "");
     window.location.href = "maths-" + n + ".html?tab=" + kind;
   }
+</script>
+<script defer src="assets/fp.min.js"></script>
+<script>
+  /* FingerprintJS TEST (added 2026-12-20, Sunny's order): computes this
+     device/browser's visitor ID from browser signals (not cookies) and
+     shows it in the footer (#fp-test) so the test can be verified by hand:
+     clear cookies, reload, the ID should stay the same. Also stores the ID
+     in localStorage as mg_fp_id for a future account-device count. Test
+     only — nothing is sent anywhere. Library: FingerprintJS v3.4.2 (MIT). */
+  document.addEventListener("DOMContentLoaded", function () {
+    try {
+      if (!window.FingerprintJS) return;
+      FingerprintJS.load().then(function (fp) { return fp.get(); }).then(function (res) {
+        try { localStorage.setItem("mg_fp_id", res.visitorId); } catch (e) {}
+        var el = document.getElementById("fp-test");
+        if (el) el.textContent = "Device ID (test): " + res.visitorId;
+        if (window.console) console.log("MathsGuru device ID (test):", res.visitorId);
+      }).catch(function () {});
+    } catch (e) {}
+  });
 </script>
   </body>
 </html>
