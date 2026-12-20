@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3825 >>
+stream
+BT /F1 17 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 792.0 Tm (Chapter 20 - Similarity and Symmetry) Tj ET
+0.080 0.330 0.180 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Similar figures, length/area/volume scale factors, and symmetry of 2D shapes.) Tj ET
+0.080 0.330 0.180 rg 48.0 712.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 717.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 678.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 662.5 Tm (Two similar triangles have corresponding sides 4 cm and 6 cm. What is the scale factor of) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 648.5 Tm (the enlargement?) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 634.5 Tm (Scale factor = 6 / 4 = 3/2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.0 Tm (Answer: 3/2) Tj ET
+0.930 0.970 0.960 rg 48.0 605.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 607.5 Tm (A: 3/2) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 581.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 565.5 Tm (Two similar triangles have corresponding sides 5 cm and 10 cm. What is the scale factor of) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 551.5 Tm (the enlargement?) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 537.5 Tm (Scale factor = 10 / 5 = 2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 524.0 Tm (Answer: 2) Tj ET
+0.930 0.970 0.960 rg 48.0 508.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 510.5 Tm (A: 2) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 484.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 468.5 Tm (Two similar triangles have corresponding sides 3 cm and 9 cm. What is the scale factor of) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 454.5 Tm (the enlargement?) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 440.5 Tm (Scale factor = 9 / 3 = 3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 427.0 Tm (Answer: 3) Tj ET
+0.930 0.970 0.960 rg 48.0 411.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 413.5 Tm (A: 3) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 387.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 371.5 Tm (Two similar triangles have corresponding sides 6 cm and 8 cm. What is the scale factor of) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 357.5 Tm (the enlargement?) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 343.5 Tm (Scale factor = 8 / 6 = 4/3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 330.0 Tm (Answer: 4/3) Tj ET
+0.930 0.970 0.960 rg 48.0 314.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 316.5 Tm (A: 4/3) Tj ET
+0.080 0.330 0.180 rg 48.0 287.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 292.0 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 260.5 Tm (- Lengths scale by k, areas by k^2, volumes by k^3.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 247.0 Tm (- Corresponding sides of similar shapes are in the same ratio.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 233.5 Tm (- A regular n-gon has n lines of symmetry and rotational order n.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 220.0 Tm (- Congruent means exactly the same size and shape.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 199.5 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 183.5 Tm (Do not multiply an area by k - areas scale by k squared.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge O Level Mathematics 4024 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004102 00000 n 
+0000004248 00000 n 
+0000004305 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4354
+%%EOF

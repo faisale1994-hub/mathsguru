@@ -1,0 +1,80 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3979 >>
+stream
+BT /F1 17 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 792.0 Tm (Chapter 31 - Scatter Diagrams, Cumulative Frequency and Histograms) Tj ET
+0.080 0.330 0.180 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Scatter diagrams and correlation, lines of best fit, cumulative frequency curves with) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (quartiles, and histograms with frequency density.) Tj ET
+0.080 0.330 0.180 rg 48.0 699.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 703.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 665.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 649.0 Tm (On a scatter diagram, points on a scatter diagram slope upwards to the right. This shows) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 635.0 Tm (...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.0 Tm (Match the pattern to the correlation type.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 607.5 Tm (Answer: positive correlation) Tj ET
+0.930 0.970 0.960 rg 48.0 591.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 594.0 Tm (A: positive correlation) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 568.0 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.0 Tm (On a scatter diagram, points slope downwards to the right. This shows ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.0 Tm (Match the pattern to the correlation type.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 524.5 Tm (Answer: negative correlation) Tj ET
+0.930 0.970 0.960 rg 48.0 508.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 511.0 Tm (A: negative correlation) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 485.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 469.0 Tm (On a scatter diagram, points are scattered with no pattern. This shows ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 455.0 Tm (Match the pattern to the correlation type.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 441.5 Tm (Answer: no correlation) Tj ET
+0.930 0.970 0.960 rg 48.0 425.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 428.0 Tm (A: no correlation) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 402.0 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 386.0 Tm (On a scatter diagram, a line of best fit. This shows ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 372.0 Tm (Match the pattern to the correlation type.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 358.5 Tm (Answer: a line through the middle of the points, following the trend) Tj ET
+0.930 0.970 0.960 rg 48.0 342.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 345.0 Tm (A: a line through the middle of the points, following the trend) Tj ET
+0.080 0.330 0.180 rg 48.0 316.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 320.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 289.0 Tm (- Upward trend = positive correlation; downward = negative.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 275.5 Tm (- A line of best fit follows the trend through the middle of the points.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.0 Tm (- Median and quartiles are read from the cumulative frequency curve; IQR = Q3 - Q1.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 248.5 Tm (- Histogram: frequency = frequency density x class width.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 228.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 212.0 Tm (Correlation does not prove that one variable causes the other.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge O Level Mathematics 4024 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004256 00000 n 
+0000004402 00000 n 
+0000004459 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4508
+%%EOF

@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3800 >>
+stream
+BT /F1 17 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 792.0 Tm (Chapter 14 - Sequences and Proportion) Tj ET
+0.080 0.330 0.180 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Arithmetic and geometric sequences with nth terms, and direct and inverse proportion in) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (algebraic form.) Tj ET
+0.080 0.330 0.180 rg 48.0 699.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 703.5 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 665.0 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 649.0 Tm (Find the nth term of the sequence 4, 9, 14, ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 635.0 Tm (Difference 5, so the rule contains 5n.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (nth term = 5n - 1.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (Answer: 5n - 1) Tj ET
+0.930 0.970 0.960 rg 48.0 592.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 594.5 Tm (A: 5n - 1) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 568.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.5 Tm (Find the nth term of the sequence 7, 10, 13, ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (Difference 3, so the rule contains 3n.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (nth term = 3n + 4.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 511.5 Tm (Answer: 3n + 4) Tj ET
+0.930 0.970 0.960 rg 48.0 495.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 498.0 Tm (A: 3n + 4) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 472.0 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 456.0 Tm (Find the nth term of the sequence 12, 8, 4, ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 442.0 Tm (Difference -4, so the rule contains -4n.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 428.5 Tm (nth term = -4n + 16.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 415.0 Tm (Answer: -4n + 16) Tj ET
+0.930 0.970 0.960 rg 48.0 399.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 401.5 Tm (A: -4n + 16) Tj ET
+BT /F1 11 Tf 0.060 0.280 0.150 rg 1 0 0 1 48.0 375.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 359.5 Tm (Find the nth term of the sequence 3, 11, 19, ...) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 345.5 Tm (Difference 8, so the rule contains 8n.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 332.0 Tm (nth term = 8n - 5.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 318.5 Tm (Answer: 8n - 5) Tj ET
+0.930 0.970 0.960 rg 48.0 302.5 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 305.0 Tm (A: 8n - 5) Tj ET
+0.080 0.330 0.180 rg 48.0 276.0 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 280.5 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 249.0 Tm (- nth term = difference x n + \(first term - difference\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.5 Tm (- Geometric sequences multiply by a common ratio.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 222.0 Tm (- Direct: y = kx. Inverse: xy = k.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 208.5 Tm (- Find k from a known pair of values first.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 188.0 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 172.0 Tm (In inverse proportion, do not scale y the same way as x.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge O Level Mathematics 4024 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004077 00000 n 
+0000004223 00000 n 
+0000004280 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4329
+%%EOF
