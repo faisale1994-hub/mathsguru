@@ -1,0 +1,1165 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [9 0 R 11 0 R 13 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /ShadingType 2 /ColorSpace /DeviceRGB /Coords [0 0 595 0] /Function << /FunctionType 2 /Domain [0 1] /C0 [0.486 0.227 0.929] /C1 [0.859 0.153 0.467] /N 1 >> /Extend [true true] >>
+endobj
+8 0 obj
+<< /Type /ExtGState /ca 0.05 /CA 0.05 >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> /Shading << /S1 7 0 R >> /ExtGState << /GS0 8 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 24845 >>
+stream
+q /GS0 gs 0.486 0.227 0.929 rg BT /F2 25 Tf 0.8192 0.5737 -0.5737 0.8192 -40 180 Tm (Muhammad Faisal Ejaz \(Maths\)) Tj ET Q
+q /GS0 gs 0.486 0.227 0.929 rg BT /F2 25 Tf 0.8192 0.5737 -0.5737 0.8192 60 430 Tm (Muhammad Faisal Ejaz \(Maths\)) Tj ET Q
+q /GS0 gs 0.486 0.227 0.929 rg BT /F2 25 Tf 0.8192 0.5737 -0.5737 0.8192 -20 660 Tm (Muhammad Faisal Ejaz \(Maths\)) Tj ET Q
+0.118 0.161 0.231 rg 54.0 779.0 m 157.4 779.0 l 161.84 779.0 165.4 782.58 165.4 787.0 c 165.4 788.0 l 165.4 792.42 161.84 796.0 157.4 796.0 c 54.0 796.0 l 49.58 796.0 46.0 792.42 46.0 788.0 c 46.0 787.0 l 46.0 782.58 49.58 779.0 54.0 779.0 c h
+ f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 56.0 783.5 Td (CAMBRIDGE PRIMARY 6) Tj ET
+0.486 0.227 0.929 rg 181.4 779.0 m 227.4 779.0 l 231.78 779.0 235.4 782.58 235.4 787.0 c 235.4 788.0 l 235.4 792.42 231.78 796.0 227.4 796.0 c 181.4 796.0 l 177.00 796.0 173.4 792.42 173.4 788.0 c 173.4 787.0 l 173.4 782.58 177.00 779.0 181.4 779.0 c h
+ f
+BT /F2 8 Tf 1.000 1.000 1.000 rg 183.4 783.5 Td (MathsGuru) Tj ET
+0.984 0.749 0.141 rg 251.4 779.0 m 344.9 779.0 l 349.30 779.0 352.9 782.58 352.9 787.0 c 352.9 788.0 l 352.9 792.42 349.30 796.0 344.9 796.0 c 251.4 796.0 l 246.94 796.0 243.4 792.42 243.4 788.0 c 243.4 787.0 l 243.4 782.58 246.94 779.0 251.4 779.0 c h
+ f
+BT /F2 8 Tf 0.150 0.120 0.020 rg 253.4 783.5 Td (WORKED SOLUTIONS) Tj ET
+q 60.0 672.0 m 535.0 672.0 l 542.73 672.0 549.0 678.27 549.0 686.0 c 549.0 754.0 l 549.0 761.73 542.73 768.0 535.0 768.0 c 60.0 768.0 l 52.27 768.0 46.0 761.73 46.0 754.0 c 46.0 686.0 l 46.0 678.27 52.27 672.0 60.0 672.0 c h
+ W n /S1 sh Q
+1 1 1 rg 76.0 692.0 m 110.0 692.0 l 116.63 692.0 122.0 697.37 122.0 704.0 c 122.0 738.0 l 122.0 744.63 116.63 750.0 110.0 750.0 c 76.0 750.0 l 69.37 750.0 64.0 744.63 64.0 738.0 c 64.0 704.0 l 64.0 697.37 69.37 692.0 76.0 692.0 c h
+ f
+BT /F2 32 Tf 0.486 0.227 0.929 rg 80.0 708.0 Td (6) Tj ET
+BT /F2 19.5 Tf 1 1 1 rg 138.0 722.0 Td (Chapter 11 \227 Position and Transformation) Tj ET
+BT /F1 9 Tf 1 1 1 rg 138.0 700.0 Td (Cambridge Primary Mathematics Stage 6 \225 Complete step-by-step solutions \227 every answer checked.) Tj ET
+0.910 0.945 0.992 rg 54.0 613.6 m 541.0 613.6 l 545.42 613.6 549.0 617.18 549.0 621.6 c 549.0 652.0 l 549.0 656.42 545.42 660.0 541.0 660.0 c 54.0 660.0 l 49.58 660.0 46.0 656.42 46.0 652.0 c 46.0 621.6 l 46.0 617.18 49.58 613.6 54.0 613.6 c h
+ f
+0.550 0.720 0.950 RG 1 w 54.0 613.6 m 541.0 613.6 l 545.42 613.6 549.0 617.18 549.0 621.6 c 549.0 652.0 l 549.0 656.42 545.42 660.0 541.0 660.0 c 54.0 660.0 l 49.58 660.0 46.0 656.42 46.0 652.0 c 46.0 621.6 l 46.0 617.18 49.58 613.6 54.0 613.6 c h
+ S
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 58.0 641.9 Td (How) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 83.2 641.9 Td (to) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 95.4 641.9 Td (use) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 116.2 641.9 Td (this) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 136.5 641.9 Td (unit:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 160.4 641.9 Td (We) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 179.1 641.9 Td (learn) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 205.4 641.9 Td (about) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 234.6 641.9 Td (position) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 273.7 641.9 Td (and) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 294.1 641.9 Td (transformation) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 364.1 641.9 Td (with) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 385.7 641.9 Td (clear) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 411.4 641.9 Td (steps,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 443.5 641.9 Td (friendly) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 480.2 641.9 Td (examples) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 58.0 627.2 Td (and) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 78.4 627.2 Td (lots) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 97.7 627.2 Td (of) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 109.4 627.2 Td (practice,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 153.1 627.2 Td (following) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 196.9 627.2 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 214.4 627.2 Td (Cambridge) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 268.7 627.2 Td (Primary) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 307.8 627.2 Td (Mathematics) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 370.2 627.2 Td (framework) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 422.1 627.2 Td (for) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 437.3 627.2 Td (Stage) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 467.6 627.2 Td (6.) Tj ET
+0.985 0.985 0.990 rg 54.0 574.6 m 541.0 574.6 l 545.42 574.6 549.0 578.18 549.0 582.6 c 549.0 597.6 l 549.0 602.02 545.42 605.6 541.0 605.6 c 54.0 605.6 l 49.58 605.6 46.0 602.02 46.0 597.6 c 46.0 582.6 l 46.0 578.18 49.58 574.6 54.0 574.6 c h
+ f
+0.800 0.800 0.860 RG 1 w 54.0 574.6 m 541.0 574.6 l 545.42 574.6 549.0 578.18 549.0 582.6 c 549.0 597.6 l 549.0 602.02 545.42 605.6 541.0 605.6 c 54.0 605.6 l 49.58 605.6 46.0 602.02 46.0 597.6 c 46.0 582.6 l 46.0 578.18 49.58 574.6 54.0 574.6 c h
+ S
+BT /F2 10.0 Tf 0.120 0.120 0.140 rg 58.0 588.0 Td (In) Tj ET
+BT /F2 10.0 Tf 0.120 0.120 0.140 rg 69.6 588.0 Td (this) Tj ET
+BT /F2 10.0 Tf 0.120 0.120 0.140 rg 88.9 588.0 Td (chapter:) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 130.0 588.0 Td (Coordinates) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 186.7 588.0 Td (\225) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 195.0 588.0 Td (Translation) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 247.2 588.0 Td (\225) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 255.6 588.0 Td (Reflection) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 302.8 588.0 Td (\225) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 311.2 588.0 Td (Rotation) Tj ET
+0.898 0.961 0.906 rg 54.0 479.6 m 541.0 479.6 l 545.42 479.6 549.0 483.18 549.0 487.6 c 549.0 558.6 l 549.0 563.02 545.42 566.6 541.0 566.6 c 54.0 566.6 l 49.58 566.6 46.0 563.02 46.0 558.6 c 46.0 487.6 l 46.0 483.18 49.58 479.6 54.0 479.6 c h
+ f
+0.350 0.650 0.400 RG 1 w 54.0 479.6 m 541.0 479.6 l 545.42 479.6 549.0 483.18 549.0 487.6 c 549.0 558.6 l 549.0 563.02 545.42 566.6 541.0 566.6 c 54.0 566.6 l 49.58 566.6 46.0 563.02 46.0 558.6 c 46.0 487.6 l 46.0 483.18 49.58 479.6 54.0 479.6 c h
+ S
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 58.0 549.0 Td (MathsGuru-authored:) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 158.3 549.0 Td (these) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 185.6 549.0 Td (notes,) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 216.7 549.0 Td (worked) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 251.7 549.0 Td (solutions) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 293.9 549.0 Td (and) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 313.4 549.0 Td (practice) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 351.2 549.0 Td (questions) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 396.8 549.0 Td (are) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 414.0 549.0 Td (original) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 449.0 549.0 Td (material) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 487.4 549.0 Td (written) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 519.6 549.0 Td (by) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 58.0 535.0 Td (MathsGuru) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 110.2 535.0 Td (for) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 124.7 535.0 Td (the) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 141.4 535.0 Td (Cambridge) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 193.1 535.0 Td (Primary) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 230.3 535.0 Td (Mathematics) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 289.7 535.0 Td (curriculum) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 338.6 535.0 Td (framework) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 388.1 535.0 Td (\(0096\),) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 425.9 535.0 Td (following) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 467.5 535.0 Td (this) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 485.9 535.0 Td (stage's) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 58.0 521.0 Td (strands) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 93.6 521.0 Td (and) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 113.0 521.0 Td (learning) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 151.4 521.0 Td (objectives.) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 201.4 521.0 Td (Cambridge) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 253.1 521.0 Td (does) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 277.5 521.0 Td (not) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 294.2 521.0 Td (publish) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 328.7 521.0 Td (a) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 337.0 521.0 Td (free) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 357.0 521.0 Td (teacher) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 393.2 521.0 Td (guide) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 420.4 521.0 Td (for) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 434.8 521.0 Td (this) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 453.2 521.0 Td (framework) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 502.6 521.0 Td (and) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 522.1 521.0 Td (no) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 58.0 507.0 Td (teacher) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 94.1 507.0 Td (guide) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 121.4 507.0 Td (is) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 131.4 507.0 Td (on) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 145.3 507.0 Td (file,) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 164.7 507.0 Td (so) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 178.1 507.0 Td (nothing) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 213.6 507.0 Td (here) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 236.4 507.0 Td (is) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 246.4 507.0 Td (copied) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 278.7 507.0 Td (from) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 301.4 507.0 Td (a) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 309.8 507.0 Td (Cambridge) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 361.5 507.0 Td (book.) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 388.7 507.0 Td (Every) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 417.0 507.0 Td (answer) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 452.1 507.0 Td (is) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 462.1 507.0 Td (worked) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 497.1 507.0 Td (step) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 518.7 507.0 Td (by) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 58.0 493.0 Td (step) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 79.7 493.0 Td (and) Tj ET
+BT /F1 10.0 Tf 0.120 0.120 0.140 rg 99.1 493.0 Td (checked.) Tj ET
+q 59.0 439.6 m 137.1 439.6 l 144.24 439.6 150.1 445.42 150.1 452.6 c 150.1 452.6 l 150.1 459.78 144.24 465.6 137.1 465.6 c 59.0 465.6 l 51.82 465.6 46.0 459.78 46.0 452.6 c 46.0 452.6 l 46.0 445.42 51.82 439.6 59.0 439.6 c h
+ W n /S1 sh Q
+BT /F2 12.5 Tf 1 1 1 rg 59.0 447.6 Td (Exercise 11A) Tj ET
+0.984 0.749 0.141 rg 379.4 439.6 m 536.0 439.6 l 543.18 439.6 549.0 445.42 549.0 452.6 c 549.0 452.6 l 549.0 459.78 543.18 465.6 536.0 465.6 c 379.4 465.6 l 372.21 465.6 366.4 459.78 366.4 452.6 c 366.4 452.6 l 366.4 445.42 372.21 439.6 379.4 439.6 c h
+ f
+BT /F2 9 Tf 0.15 0.12 0.02 rg 377.4 448.1 Td (POSITION AND TRANSFORMATION) Tj ET
+0.486 0.227 0.929 rg 64.0 414.6 m 64.00 419.6 60.0 423.60 55.0 423.6 c 50.0 423.60 46.00 419.6 46.0 414.6 c 46.00 409.6 50.0 405.60 55.0 405.6 c 60.0 405.60 64.00 409.6 64.0 414.6 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 410.6 Td (1) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 412.5 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 412.5 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 412.5 Td (at) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 121.6 412.5 Td (\(4,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 142.5 412.5 Td (2\)) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 154.0 412.5 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 165.0 412.5 Td (reflected) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 210.6 412.5 Td (in) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 222.2 412.5 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 240.6 412.5 Td (vertical) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 278.7 412.5 Td (mirror) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 310.7 412.5 Td (line) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 330.9 412.5 Td (x) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 339.4 412.5 Td (=) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 348.8 412.5 Td (7.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 361.0 412.5 Td (What) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 389.9 412.5 Td (are) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 408.9 412.5 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 427.3 412.5 Td (coordinates) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 487.8 412.5 Td (of) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 500.0 412.5 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 514.0 412.5 Td (image?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 395.8 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 395.8 Td (point) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 118.7 395.8 Td (is) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 129.2 395.8 Td (3) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 138.0 395.8 Td (squares) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 178.2 395.8 Td (from) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 202.1 395.8 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 219.7 395.8 Td (mirror) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 250.0 395.8 Td (line,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 273.3 395.8 Td (so) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 287.3 395.8 Td (its) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 300.7 395.8 Td (image) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 332.3 395.8 Td (is) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 342.8 395.8 Td (3) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 351.5 395.8 Td (squares) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 391.8 395.8 Td (on) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 406.4 395.8 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 423.9 395.8 Td (other) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 450.7 395.8 Td (side.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 380.1 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 380.1 Td (y-coordinate) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 156.3 380.1 Td (stays) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.8 380.1 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 201.3 380.1 Td (same.) Tj ET
+0.905 0.965 0.915 rg 80.0 348.8 m 541.0 348.8 l 545.42 348.8 549.0 352.38 549.0 356.8 c 549.0 367.5 l 549.0 371.92 545.42 375.5 541.0 375.5 c 80.0 375.5 l 75.58 375.5 72.0 371.92 72.0 367.5 c 72.0 356.8 l 72.0 352.38 75.58 348.8 80.0 348.8 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 358.4 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 358.4 Td (\(10,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 152.8 358.4 Td (2\)) Tj ET
+0.486 0.227 0.929 rg 64.0 329.8 m 64.00 334.8 60.0 338.80 55.0 338.8 c 50.0 338.80 46.00 334.8 46.0 329.8 c 46.00 324.8 50.0 320.80 55.0 320.8 c 60.0 320.80 64.00 324.8 64.0 329.8 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 325.8 Td (2) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 327.7 Td (On) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 89.8 327.7 Td (a) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 98.9 327.7 Td (grid,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 124.7 327.7 Td (a) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 133.8 327.7 Td (boat) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 158.4 327.7 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 169.3 327.7 Td (5) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 178.4 327.7 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 220.9 327.7 Td (along) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 251.1 327.7 Td (and) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 272.6 327.7 Td (3) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 281.7 327.7 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 324.2 327.7 Td (up) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 339.5 327.7 Td (from) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 364.6 327.7 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 383.0 327.7 Td (corner.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 420.6 327.7 Td (Write) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 449.5 327.7 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 463.5 327.7 Td (coordinates.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 311.0 Td (Coordinates) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 131.5 311.0 Td (are) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 149.6 311.0 Td (written) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.5 311.0 Td (\(along,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 223.1 311.0 Td (up\):) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 243.0 311.0 Td (across) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 276.8 311.0 Td (first,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 300.8 311.0 Td (then) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 324.1 311.0 Td (up.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 295.3 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 295.3 Td (coordinates) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 150.2 295.3 Td (are) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 168.3 295.3 Td (\(5,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 188.1 295.3 Td (3\).) Tj ET
+0.905 0.965 0.915 rg 80.0 264.0 m 541.0 264.0 l 545.42 264.0 549.0 267.58 549.0 272.0 c 549.0 282.7 l 549.0 287.12 545.42 290.7 541.0 290.7 c 80.0 290.7 l 75.58 290.7 72.0 287.12 72.0 282.7 c 72.0 272.0 l 72.0 267.58 75.58 264.0 80.0 264.0 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 273.6 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 273.6 Td (\(5,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 147.0 273.6 Td (3\)) Tj ET
+0.486 0.227 0.929 rg 64.0 245.0 m 64.00 250.0 60.0 254.00 55.0 254.0 c 50.0 254.00 46.00 250.0 46.0 245.0 c 46.00 240.0 50.0 236.00 55.0 236.0 c 60.0 236.00 64.00 240.0 64.0 245.0 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 241.0 Td (3) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 242.9 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 242.9 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 242.9 Td (at) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 121.6 242.9 Td (\(6,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 142.5 242.9 Td (7\)) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 154.0 242.9 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 165.0 242.9 Td (reflected) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 210.6 242.9 Td (in) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 222.2 242.9 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 240.6 242.9 Td (vertical) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 278.7 242.9 Td (mirror) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 310.7 242.9 Td (line) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 330.9 242.9 Td (x) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 339.4 242.9 Td (=) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 348.8 242.9 Td (10.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 367.2 242.9 Td (What) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 396.1 242.9 Td (are) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 415.1 242.9 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 433.5 242.9 Td (coordinates) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 494.0 242.9 Td (of) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 506.2 242.9 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 520.2 242.9 Td (image?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 226.2 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 226.2 Td (point) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 118.7 226.2 Td (is) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 129.2 226.2 Td (4) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 138.0 226.2 Td (squares) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 178.2 226.2 Td (from) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 202.1 226.2 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 219.7 226.2 Td (mirror) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 250.0 226.2 Td (line,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 273.3 226.2 Td (so) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 287.3 226.2 Td (its) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 300.7 226.2 Td (image) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 332.3 226.2 Td (is) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 342.8 226.2 Td (4) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 351.5 226.2 Td (squares) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 391.8 226.2 Td (on) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 406.4 226.2 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 423.9 226.2 Td (other) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 450.7 226.2 Td (side.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 210.5 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 210.5 Td (y-coordinate) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 156.3 210.5 Td (stays) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.8 210.5 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 201.3 210.5 Td (same.) Tj ET
+0.905 0.965 0.915 rg 80.0 179.2 m 541.0 179.2 l 545.42 179.2 549.0 182.78 549.0 187.2 c 549.0 197.9 l 549.0 202.32 545.42 205.9 541.0 205.9 c 80.0 205.9 l 75.58 205.9 72.0 202.32 72.0 197.9 c 72.0 187.2 l 72.0 182.78 75.58 179.2 80.0 179.2 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 188.8 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 188.8 Td (\(14,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 152.8 188.8 Td (7\)) Tj ET
+0.486 0.227 0.929 rg 64.0 160.2 m 64.00 165.2 60.0 169.20 55.0 169.2 c 50.0 169.20 46.00 165.2 46.0 160.2 c 46.00 155.2 50.0 151.20 55.0 151.2 c 60.0 151.20 64.00 155.2 64.0 160.2 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 156.2 Td (4) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 158.1 Td (You) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 94.7 158.1 Td (face) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 118.7 158.1 Td (west.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 147.6 158.1 Td (You) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 170.3 158.1 Td (turn) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 192.4 158.1 Td (clockwise) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 242.9 158.1 Td (by) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 257.6 158.1 Td (a) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 266.7 158.1 Td (45-degree) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 323.1 158.1 Td (turn.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 348.3 158.1 Td (Which) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 382.2 158.1 Td (direction) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 427.1 158.1 Td (do) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 442.4 158.1 Td (you) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 463.3 158.1 Td (face) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 487.3 158.1 Td (now?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 141.4 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 141.4 Td (compass) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 137.9 141.4 Td (points) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 168.9 141.4 Td (in) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 180.0 141.4 Td (order) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 207.4 141.4 Td (are:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 228.4 141.4 Td (north,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 259.3 141.4 Td (north-east,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 316.2 141.4 Td (east,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 343.1 141.4 Td (south-east,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 401.8 141.4 Td (south,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 434.4 141.4 Td (south-west,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 494.8 141.4 Td (west,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 126.7 Td (north-west.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 111.0 Td (Turning) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 110.5 111.0 Td (clockwise) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 158.4 111.0 Td (from) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 182.3 111.0 Td (west) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 206.8 111.0 Td (by) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 220.8 111.0 Td (a) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 229.5 111.0 Td (45-degree) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 283.0 111.0 Td (turn) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 304.0 111.0 Td (points) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 334.9 111.0 Td (you) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 354.7 111.0 Td (to) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 366.4 111.0 Td (north-west.) Tj ET
+0.905 0.965 0.915 rg 80.0 79.7 m 541.0 79.7 l 545.42 79.7 549.0 83.28 549.0 87.7 c 549.0 98.4 l 549.0 102.82 545.42 106.4 541.0 106.4 c 80.0 106.4 l 75.58 106.4 72.0 102.82 72.0 98.4 c 72.0 87.7 l 72.0 83.28 75.58 79.7 80.0 79.7 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 89.3 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 89.3 Td (north-west) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.5 rg 46 28 Td (MathsGuru \225 Cambridge Primary Maths \225 Stage 6 \225 Chapter 11 Solutions) Tj ET
+0.486 0.227 0.929 rg 533.0 20.0 m 545.0 20.0 l 547.21 20.0 549.0 21.79 549.0 24.0 c 549.0 33.0 l 549.0 35.21 547.21 37.0 545.0 37.0 c 533.0 37.0 l 530.79 37.0 529.0 35.21 529.0 33.0 c 529.0 24.0 l 529.0 21.79 530.79 20.0 533.0 20.0 c h
+ f
+BT /F2 9.5 Tf 1 1 1 rg 536.2 25 Td (1) Tj ET
+
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> /Shading << /S1 7 0 R >> /ExtGState << /GS0 8 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 27272 >>
+stream
+q /GS0 gs 0.486 0.227 0.929 rg BT /F2 25 Tf 0.8192 0.5737 -0.5737 0.8192 -40 180 Tm (Muhammad Faisal Ejaz \(Maths\)) Tj ET Q
+q /GS0 gs 0.486 0.227 0.929 rg BT /F2 25 Tf 0.8192 0.5737 -0.5737 0.8192 60 430 Tm (Muhammad Faisal Ejaz \(Maths\)) Tj ET Q
+q /GS0 gs 0.486 0.227 0.929 rg BT /F2 25 Tf 0.8192 0.5737 -0.5737 0.8192 -20 660 Tm (Muhammad Faisal Ejaz \(Maths\)) Tj ET Q
+0.486 0.227 0.929 rg 64.0 785.0 m 64.00 790.0 60.0 794.00 55.0 794.0 c 50.0 794.00 46.00 790.0 46.0 785.0 c 46.00 780.0 50.0 776.00 55.0 776.0 c 60.0 776.00 64.00 780.0 64.0 785.0 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 781.0 Td (5) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 782.9 Td (You) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 94.7 782.9 Td (face) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 118.7 782.9 Td (south.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 151.9 782.9 Td (You) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 174.6 782.9 Td (turn) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 196.7 782.9 Td (clockwise) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 247.3 782.9 Td (by) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 261.9 782.9 Td (a) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 271.0 782.9 Td (45-degree) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 327.5 782.9 Td (turn.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 352.7 782.9 Td (Which) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 386.5 782.9 Td (direction) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 431.5 782.9 Td (do) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 446.8 782.9 Td (you) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 467.6 782.9 Td (face) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 491.6 782.9 Td (now?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 766.2 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 766.2 Td (compass) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 137.9 766.2 Td (points) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 168.9 766.2 Td (in) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 180.0 766.2 Td (order) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 207.4 766.2 Td (are:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 228.4 766.2 Td (north,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 259.3 766.2 Td (north-east,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 316.2 766.2 Td (east,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 343.1 766.2 Td (south-east,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 401.8 766.2 Td (south,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 434.4 766.2 Td (south-west,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 494.8 766.2 Td (west,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 751.5 Td (north-west.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 735.8 Td (Turning) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 110.5 735.8 Td (clockwise) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 158.4 735.8 Td (from) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 182.3 735.8 Td (south) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 210.9 735.8 Td (by) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 224.9 735.8 Td (a) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 233.6 735.8 Td (45-degree) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 287.1 735.8 Td (turn) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 308.1 735.8 Td (points) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 339.0 735.8 Td (you) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 358.8 735.8 Td (to) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 370.5 735.8 Td (south-west.) Tj ET
+0.905 0.965 0.915 rg 80.0 704.5 m 541.0 704.5 l 545.42 704.5 549.0 708.08 549.0 712.5 c 549.0 723.2 l 549.0 727.62 545.42 731.2 541.0 731.2 c 80.0 731.2 l 75.58 731.2 72.0 727.62 72.0 723.2 c 72.0 712.5 l 72.0 708.08 75.58 704.5 80.0 704.5 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 714.1 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 714.1 Td (south-west) Tj ET
+0.486 0.227 0.929 rg 64.0 685.5 m 64.00 690.5 60.0 694.50 55.0 694.5 c 50.0 694.50 46.00 690.5 46.0 685.5 c 46.00 680.5 50.0 676.50 55.0 676.5 c 60.0 676.50 64.00 680.5 64.0 685.5 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 681.5 Td (6) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 683.4 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 683.4 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 683.4 Td (at) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 121.6 683.4 Td (\(6,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 142.5 683.4 Td (2\)) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 154.0 683.4 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 165.0 683.4 Td (translated) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 216.8 683.4 Td (3) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 225.9 683.4 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 268.4 683.4 Td (left) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 286.2 683.4 Td (and) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 307.6 683.4 Td (4) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 316.8 683.4 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 359.3 683.4 Td (up.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 377.6 683.4 Td (What) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 406.5 683.4 Td (are) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 425.5 683.4 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 439.6 683.4 Td (new) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 462.9 683.4 Td (coordinates?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 666.7 Td (Moving) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 108.8 666.7 Td (left) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 125.7 666.7 Td (changes) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 168.3 666.7 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 185.8 666.7 Td (first) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 205.6 666.7 Td (coordinate:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 260.5 666.7 Td (6) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 269.3 666.7 Td (-) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 278.3 666.7 Td (3) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 287.1 666.7 Td (=) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 296.1 666.7 Td (3.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 651.0 Td (Moving) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 108.8 651.0 Td (up) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 123.4 651.0 Td (changes) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 166.0 651.0 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.5 651.0 Td (second) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 220.2 651.0 Td (coordinate:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 275.1 651.0 Td (2) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 283.9 651.0 Td (+) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 290.3 651.0 Td (4) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 299.0 651.0 Td (=) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 308.1 651.0 Td (6.) Tj ET
+0.905 0.965 0.915 rg 80.0 619.7 m 541.0 619.7 l 545.42 619.7 549.0 623.28 549.0 627.7 c 549.0 638.4 l 549.0 642.82 545.42 646.4 541.0 646.4 c 80.0 646.4 l 75.58 646.4 72.0 642.82 72.0 638.4 c 72.0 627.7 l 72.0 623.28 75.58 619.7 80.0 619.7 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 629.3 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 629.3 Td (\(3,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 147.0 629.3 Td (6\)) Tj ET
+0.486 0.227 0.929 rg 64.0 600.7 m 64.00 605.7 60.0 609.70 55.0 609.7 c 50.0 609.70 46.00 605.7 46.0 600.7 c 46.00 595.7 50.0 591.70 55.0 591.7 c 60.0 591.70 64.00 595.7 64.0 600.7 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 596.7 Td (7) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 598.6 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 598.6 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 598.6 Td (at) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 121.6 598.6 Td (\(5,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 142.5 598.6 Td (4\)) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 154.0 598.6 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 165.0 598.6 Td (reflected) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 210.6 598.6 Td (in) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 222.2 598.6 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 240.6 598.6 Td (horizontal) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 291.7 598.6 Td (mirror) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 323.7 598.6 Td (line) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 343.9 598.6 Td (y) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 352.4 598.6 Td (=) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 361.8 598.6 Td (5.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 374.0 598.6 Td (What) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 402.9 598.6 Td (are) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 421.9 598.6 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 440.3 598.6 Td (coordinates) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 500.8 598.6 Td (of) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 513.0 598.6 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 527.0 598.6 Td (image?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 581.9 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 581.9 Td (point) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 118.7 581.9 Td (is) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 129.2 581.9 Td (1) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 138.0 581.9 Td (squares) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 178.2 581.9 Td (from) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 202.1 581.9 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 219.7 581.9 Td (mirror) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 250.0 581.9 Td (line,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 273.3 581.9 Td (so) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 287.3 581.9 Td (its) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 300.7 581.9 Td (image) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 332.3 581.9 Td (is) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 342.8 581.9 Td (1) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 351.5 581.9 Td (squares) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 391.8 581.9 Td (on) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 406.4 581.9 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 423.9 581.9 Td (other) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 450.7 581.9 Td (side.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 566.2 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 566.2 Td (x-coordinate) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 156.3 566.2 Td (stays) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.8 566.2 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 201.3 566.2 Td (same.) Tj ET
+0.905 0.965 0.915 rg 80.0 534.9 m 541.0 534.9 l 545.42 534.9 549.0 538.48 549.0 542.9 c 549.0 553.6 l 549.0 558.02 545.42 561.6 541.0 561.6 c 80.0 561.6 l 75.58 561.6 72.0 558.02 72.0 553.6 c 72.0 542.9 l 72.0 538.48 75.58 534.9 80.0 534.9 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 544.5 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 544.5 Td (\(5,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 147.0 544.5 Td (6\)) Tj ET
+0.486 0.227 0.929 rg 64.0 515.9 m 64.00 520.9 60.0 524.90 55.0 524.9 c 50.0 524.90 46.00 520.9 46.0 515.9 c 46.00 510.9 50.0 506.90 55.0 506.9 c 60.0 506.90 64.00 510.9 64.0 515.9 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 511.9 Td (8) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 513.8 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 513.8 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 513.8 Td (has) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 130.3 513.8 Td (coordinates) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 190.7 513.8 Td (\(8,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 211.6 513.8 Td (7\).) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 226.2 513.8 Td (How) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 251.4 513.8 Td (many) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 281.5 513.8 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 324.1 513.8 Td (up) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 339.3 513.8 Td (from) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 364.5 513.8 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 382.9 513.8 Td (corner) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 417.4 513.8 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 428.3 513.8 Td (it?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 497.1 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 497.1 Td (second) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 129.8 497.1 Td (number) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 168.3 497.1 Td (in) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 179.4 497.1 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 196.9 497.1 Td (coordinates) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 254.1 497.1 Td (tells) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 275.7 497.1 Td (how) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 297.9 497.1 Td (far) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 313.0 497.1 Td (up.) Tj ET
+0.905 0.965 0.915 rg 80.0 465.8 m 541.0 465.8 l 545.42 465.8 549.0 469.38 549.0 473.8 c 549.0 484.5 l 549.0 488.92 545.42 492.5 541.0 492.5 c 80.0 492.5 l 75.58 492.5 72.0 488.92 72.0 484.5 c 72.0 473.8 l 72.0 469.38 75.58 465.8 80.0 465.8 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 475.4 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 475.4 Td (7) Tj ET
+0.486 0.227 0.929 rg 64.0 446.8 m 64.00 451.8 60.0 455.80 55.0 455.8 c 50.0 455.80 46.00 451.8 46.0 446.8 c 46.00 441.8 50.0 437.80 55.0 437.8 c 60.0 437.80 64.00 441.8 64.0 446.8 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 442.8 Td (9) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 444.7 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 444.7 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 444.7 Td (at) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 121.6 444.7 Td (\(2,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 142.5 444.7 Td (1\)) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 154.0 444.7 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 165.0 444.7 Td (translated) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 216.8 444.7 Td (5) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 225.9 444.7 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 268.4 444.7 Td (right) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 293.0 444.7 Td (and) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 314.4 444.7 Td (5) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 323.6 444.7 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 366.1 444.7 Td (up.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 384.4 444.7 Td (What) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 413.3 444.7 Td (are) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 432.3 444.7 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 446.4 444.7 Td (new) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 469.7 444.7 Td (coordinates?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 428.0 Td (Moving) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 108.8 428.0 Td (right) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 132.1 428.0 Td (changes) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 174.7 428.0 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 192.2 428.0 Td (first) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 212.1 428.0 Td (coordinate:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 266.9 428.0 Td (2) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 275.7 428.0 Td (+) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 282.1 428.0 Td (5) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 290.9 428.0 Td (=) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 299.9 428.0 Td (7.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 412.3 Td (Moving) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 108.8 412.3 Td (up) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 123.4 412.3 Td (changes) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 166.0 412.3 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.5 412.3 Td (second) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 220.2 412.3 Td (coordinate:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 275.1 412.3 Td (1) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 283.9 412.3 Td (+) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 290.3 412.3 Td (5) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 299.0 412.3 Td (=) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 308.1 412.3 Td (6.) Tj ET
+0.905 0.965 0.915 rg 80.0 381.0 m 541.0 381.0 l 545.42 381.0 549.0 384.58 549.0 389.0 c 549.0 399.7 l 549.0 404.12 545.42 407.7 541.0 407.7 c 80.0 407.7 l 75.58 407.7 72.0 404.12 72.0 399.7 c 72.0 389.0 l 72.0 384.58 75.58 381.0 80.0 381.0 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 390.6 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 390.6 Td (\(7,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 147.0 390.6 Td (6\)) Tj ET
+0.486 0.227 0.929 rg 64.0 362.0 m 64.00 367.0 60.0 371.00 55.0 371.0 c 50.0 371.00 46.00 367.0 46.0 362.0 c 46.00 357.0 50.0 353.00 55.0 353.0 c 60.0 353.00 64.00 357.0 64.0 362.0 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 48.8 358.0 Td (10) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 359.9 Td (You) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 94.7 359.9 Td (face) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 118.7 359.9 Td (south-east.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 179.4 359.9 Td (You) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 202.2 359.9 Td (turn) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 224.3 359.9 Td (clockwise) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 274.8 359.9 Td (by) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 289.5 359.9 Td (a) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 298.6 359.9 Td (quarter) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 336.8 359.9 Td (turn) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 358.8 359.9 Td (\(90) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 381.6 359.9 Td (degrees\).) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 430.3 359.9 Td (Which) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 464.1 359.9 Td (direction) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 509.1 359.9 Td (do) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 524.4 359.9 Td (you) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 545.2 359.9 Td (face) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 345.2 Td (now?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 328.5 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 328.5 Td (compass) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 137.9 328.5 Td (points) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 168.9 328.5 Td (in) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 180.0 328.5 Td (order) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 207.4 328.5 Td (are:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 228.4 328.5 Td (north,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 259.3 328.5 Td (north-east,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 316.2 328.5 Td (east,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 343.1 328.5 Td (south-east,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 401.8 328.5 Td (south,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 434.4 328.5 Td (south-west,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 494.8 328.5 Td (west,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 313.8 Td (north-west.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 298.1 Td (Turning) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 110.5 298.1 Td (clockwise) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 158.4 298.1 Td (from) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 182.3 298.1 Td (south-east) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 236.9 298.1 Td (by) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 250.9 298.1 Td (a) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 259.6 298.1 Td (quarter) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 295.8 298.1 Td (turn) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 316.8 298.1 Td (\(90) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 338.4 298.1 Td (degrees\)) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 381.6 298.1 Td (points) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 412.5 298.1 Td (you) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 432.4 298.1 Td (to) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 444.0 298.1 Td (south-west.) Tj ET
+0.905 0.965 0.915 rg 80.0 266.8 m 541.0 266.8 l 545.42 266.8 549.0 270.38 549.0 274.8 c 549.0 285.5 l 549.0 289.92 545.42 293.5 541.0 293.5 c 80.0 293.5 l 75.58 293.5 72.0 289.92 72.0 285.5 c 72.0 274.8 l 72.0 270.38 75.58 266.8 80.0 266.8 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 276.4 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 276.4 Td (south-west) Tj ET
+q 59.0 222.8 m 137.1 222.8 l 144.24 222.8 150.1 228.62 150.1 235.8 c 150.1 235.8 l 150.1 242.98 144.24 248.8 137.1 248.8 c 59.0 248.8 l 51.82 248.8 46.0 242.98 46.0 235.8 c 46.0 235.8 l 46.0 228.62 51.82 222.8 59.0 222.8 c h
+ W n /S1 sh Q
+BT /F2 12.5 Tf 1 1 1 rg 59.0 230.8 Td (Exercise 11B) Tj ET
+0.984 0.749 0.141 rg 285.0 222.8 m 536.0 222.8 l 543.18 222.8 549.0 228.62 549.0 235.8 c 549.0 235.8 l 549.0 242.98 543.18 248.8 536.0 248.8 c 285.0 248.8 l 277.86 248.8 272.0 242.98 272.0 235.8 c 272.0 235.8 l 272.0 228.62 277.86 222.8 285.0 222.8 c h
+ f
+BT /F2 9 Tf 0.15 0.12 0.02 rg 283.0 231.3 Td (POSITION AND TRANSFORMATION \227 MORE PRACTICE) Tj ET
+0.486 0.227 0.929 rg 64.0 197.8 m 64.00 202.8 60.0 206.80 55.0 206.8 c 50.0 206.80 46.00 202.8 46.0 197.8 c 46.00 192.8 50.0 188.80 55.0 188.8 c 60.0 188.80 64.00 192.8 64.0 197.8 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 193.8 Td (1) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 195.7 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 195.7 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 195.7 Td (at) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 121.6 195.7 Td (\(3,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 142.5 195.7 Td (6\)) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 154.0 195.7 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 165.0 195.7 Td (translated) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 216.8 195.7 Td (5) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 225.9 195.7 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 268.4 195.7 Td (right) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 293.0 195.7 Td (and) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 314.4 195.7 Td (1) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 323.6 195.7 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 366.1 195.7 Td (up.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 384.4 195.7 Td (What) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 413.3 195.7 Td (are) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 432.3 195.7 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 446.4 195.7 Td (new) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 469.7 195.7 Td (coordinates?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 179.0 Td (Moving) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 108.8 179.0 Td (right) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 132.1 179.0 Td (changes) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 174.7 179.0 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 192.2 179.0 Td (first) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 212.1 179.0 Td (coordinate:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 266.9 179.0 Td (3) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 275.7 179.0 Td (+) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 282.1 179.0 Td (5) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 290.9 179.0 Td (=) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 299.9 179.0 Td (8.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 163.3 Td (Moving) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 108.8 163.3 Td (up) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 123.4 163.3 Td (changes) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 166.0 163.3 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.5 163.3 Td (second) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 220.2 163.3 Td (coordinate:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 275.1 163.3 Td (6) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 283.9 163.3 Td (+) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 290.3 163.3 Td (1) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 299.0 163.3 Td (=) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 308.1 163.3 Td (7.) Tj ET
+0.905 0.965 0.915 rg 80.0 132.0 m 541.0 132.0 l 545.42 132.0 549.0 135.58 549.0 140.0 c 549.0 150.7 l 549.0 155.12 545.42 158.7 541.0 158.7 c 80.0 158.7 l 75.58 158.7 72.0 155.12 72.0 150.7 c 72.0 140.0 l 72.0 135.58 75.58 132.0 80.0 132.0 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 141.6 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 141.6 Td (\(8,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 147.0 141.6 Td (7\)) Tj ET
+0.486 0.227 0.929 rg 64.0 113.0 m 64.00 118.0 60.0 122.00 55.0 122.0 c 50.0 122.00 46.00 118.0 46.0 113.0 c 46.00 108.0 50.0 104.00 55.0 104.0 c 60.0 104.00 64.00 108.0 64.0 113.0 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 109.0 Td (2) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 110.9 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 110.9 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 110.9 Td (at) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 121.6 110.9 Td (\(1,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 142.5 110.9 Td (8\)) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 154.0 110.9 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 165.0 110.9 Td (reflected) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 210.6 110.9 Td (in) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 222.2 110.9 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 240.6 110.9 Td (horizontal) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 291.7 110.9 Td (mirror) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 323.7 110.9 Td (line) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 343.9 110.9 Td (y) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 352.4 110.9 Td (=) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 361.8 110.9 Td (9.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 374.0 110.9 Td (What) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 402.9 110.9 Td (are) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 421.9 110.9 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 440.3 110.9 Td (coordinates) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 500.8 110.9 Td (of) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 513.0 110.9 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 527.0 110.9 Td (image?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 94.2 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 94.2 Td (point) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 118.7 94.2 Td (is) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 129.2 94.2 Td (1) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 138.0 94.2 Td (squares) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 178.2 94.2 Td (from) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 202.1 94.2 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 219.7 94.2 Td (mirror) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 250.0 94.2 Td (line,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 273.3 94.2 Td (so) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 287.3 94.2 Td (its) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 300.7 94.2 Td (image) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 332.3 94.2 Td (is) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 342.8 94.2 Td (1) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 351.5 94.2 Td (squares) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 391.8 94.2 Td (on) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 406.4 94.2 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 423.9 94.2 Td (other) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 450.7 94.2 Td (side.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 78.5 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 78.5 Td (x-coordinate) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 156.3 78.5 Td (stays) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.8 78.5 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 201.3 78.5 Td (same.) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.5 rg 46 28 Td (MathsGuru \225 Cambridge Primary Maths \225 Stage 6 \225 Chapter 11 Solutions) Tj ET
+0.486 0.227 0.929 rg 533.0 20.0 m 545.0 20.0 l 547.21 20.0 549.0 21.79 549.0 24.0 c 549.0 33.0 l 549.0 35.21 547.21 37.0 545.0 37.0 c 533.0 37.0 l 530.79 37.0 529.0 35.21 529.0 33.0 c 529.0 24.0 l 529.0 21.79 530.79 20.0 533.0 20.0 c h
+ f
+BT /F2 9.5 Tf 1 1 1 rg 536.2 25 Td (2) Tj ET
+
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> /Shading << /S1 7 0 R >> /ExtGState << /GS0 8 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 24250 >>
+stream
+q /GS0 gs 0.486 0.227 0.929 rg BT /F2 25 Tf 0.8192 0.5737 -0.5737 0.8192 -40 180 Tm (Muhammad Faisal Ejaz \(Maths\)) Tj ET Q
+q /GS0 gs 0.486 0.227 0.929 rg BT /F2 25 Tf 0.8192 0.5737 -0.5737 0.8192 60 430 Tm (Muhammad Faisal Ejaz \(Maths\)) Tj ET Q
+q /GS0 gs 0.486 0.227 0.929 rg BT /F2 25 Tf 0.8192 0.5737 -0.5737 0.8192 -20 660 Tm (Muhammad Faisal Ejaz \(Maths\)) Tj ET Q
+0.905 0.965 0.915 rg 80.0 769.3 m 541.0 769.3 l 545.42 769.3 549.0 772.88 549.0 777.3 c 549.0 788.0 l 549.0 792.42 545.42 796.0 541.0 796.0 c 80.0 796.0 l 75.58 796.0 72.0 792.42 72.0 788.0 c 72.0 777.3 l 72.0 772.88 75.58 769.3 80.0 769.3 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 778.9 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 778.9 Td (\(1,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 147.0 778.9 Td (10\)) Tj ET
+0.486 0.227 0.929 rg 64.0 750.3 m 64.00 755.3 60.0 759.30 55.0 759.3 c 50.0 759.30 46.00 755.3 46.0 750.3 c 46.00 745.3 50.0 741.30 55.0 741.3 c 60.0 741.30 64.00 745.3 64.0 750.3 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 746.3 Td (3) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 748.2 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 748.2 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 748.2 Td (at) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 121.6 748.2 Td (\(2,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 142.5 748.2 Td (2\)) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 154.0 748.2 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 165.0 748.2 Td (reflected) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 210.6 748.2 Td (in) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 222.2 748.2 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 240.6 748.2 Td (horizontal) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 291.7 748.2 Td (mirror) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 323.7 748.2 Td (line) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 343.9 748.2 Td (y) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 352.4 748.2 Td (=) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 361.8 748.2 Td (4.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 374.0 748.2 Td (What) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 402.9 748.2 Td (are) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 421.9 748.2 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 440.3 748.2 Td (coordinates) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 500.8 748.2 Td (of) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 513.0 748.2 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 527.0 748.2 Td (image?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 731.5 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 731.5 Td (point) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 118.7 731.5 Td (is) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 129.2 731.5 Td (2) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 138.0 731.5 Td (squares) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 178.2 731.5 Td (from) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 202.1 731.5 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 219.7 731.5 Td (mirror) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 250.0 731.5 Td (line,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 273.3 731.5 Td (so) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 287.3 731.5 Td (its) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 300.7 731.5 Td (image) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 332.3 731.5 Td (is) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 342.8 731.5 Td (2) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 351.5 731.5 Td (squares) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 391.8 731.5 Td (on) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 406.4 731.5 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 423.9 731.5 Td (other) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 450.7 731.5 Td (side.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 715.8 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 715.8 Td (x-coordinate) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 156.3 715.8 Td (stays) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.8 715.8 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 201.3 715.8 Td (same.) Tj ET
+0.905 0.965 0.915 rg 80.0 684.5 m 541.0 684.5 l 545.42 684.5 549.0 688.08 549.0 692.5 c 549.0 703.2 l 549.0 707.62 545.42 711.2 541.0 711.2 c 80.0 711.2 l 75.58 711.2 72.0 707.62 72.0 703.2 c 72.0 692.5 l 72.0 688.08 75.58 684.5 80.0 684.5 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 694.1 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 694.1 Td (\(2,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 147.0 694.1 Td (6\)) Tj ET
+0.486 0.227 0.929 rg 64.0 665.5 m 64.00 670.5 60.0 674.50 55.0 674.5 c 50.0 674.50 46.00 670.5 46.0 665.5 c 46.00 660.5 50.0 656.50 55.0 656.5 c 60.0 656.50 64.00 660.5 64.0 665.5 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 661.5 Td (4) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 663.4 Td (On) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 89.8 663.4 Td (a) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 98.9 663.4 Td (grid,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 124.7 663.4 Td (a) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 133.8 663.4 Td (boat) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 158.4 663.4 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 169.3 663.4 Td (3) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 178.4 663.4 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 220.9 663.4 Td (along) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 251.1 663.4 Td (and) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 272.6 663.4 Td (2) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 281.7 663.4 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 324.2 663.4 Td (up) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 339.5 663.4 Td (from) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 364.6 663.4 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 383.0 663.4 Td (corner.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 420.6 663.4 Td (Write) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 449.5 663.4 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 463.5 663.4 Td (coordinates.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 646.7 Td (Coordinates) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 131.5 646.7 Td (are) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 149.6 646.7 Td (written) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.5 646.7 Td (\(along,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 223.1 646.7 Td (up\):) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 243.0 646.7 Td (across) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 276.8 646.7 Td (first,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 300.8 646.7 Td (then) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 324.1 646.7 Td (up.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 631.0 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 631.0 Td (coordinates) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 150.2 631.0 Td (are) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 168.3 631.0 Td (\(3,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 188.1 631.0 Td (2\).) Tj ET
+0.905 0.965 0.915 rg 80.0 599.7 m 541.0 599.7 l 545.42 599.7 549.0 603.28 549.0 607.7 c 549.0 618.4 l 549.0 622.82 545.42 626.4 541.0 626.4 c 80.0 626.4 l 75.58 626.4 72.0 622.82 72.0 618.4 c 72.0 607.7 l 72.0 603.28 75.58 599.7 80.0 599.7 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 609.3 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 609.3 Td (\(3,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 147.0 609.3 Td (2\)) Tj ET
+0.486 0.227 0.929 rg 64.0 580.7 m 64.00 585.7 60.0 589.70 55.0 589.7 c 50.0 589.70 46.00 585.7 46.0 580.7 c 46.00 575.7 50.0 571.70 55.0 571.7 c 60.0 571.70 64.00 575.7 64.0 580.7 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 576.7 Td (5) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 578.6 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 578.6 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 578.6 Td (has) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 130.3 578.6 Td (coordinates) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 190.7 578.6 Td (\(2,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 211.6 578.6 Td (4\).) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 226.2 578.6 Td (How) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 251.4 578.6 Td (many) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 281.5 578.6 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 324.1 578.6 Td (up) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 339.3 578.6 Td (from) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 364.5 578.6 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 382.9 578.6 Td (corner) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 417.4 578.6 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 428.3 578.6 Td (it?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 561.9 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 561.9 Td (second) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 129.8 561.9 Td (number) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 168.3 561.9 Td (in) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 179.4 561.9 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 196.9 561.9 Td (coordinates) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 254.1 561.9 Td (tells) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 275.7 561.9 Td (how) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 297.9 561.9 Td (far) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 313.0 561.9 Td (up.) Tj ET
+0.905 0.965 0.915 rg 80.0 530.6 m 541.0 530.6 l 545.42 530.6 549.0 534.18 549.0 538.6 c 549.0 549.3 l 549.0 553.72 545.42 557.3 541.0 557.3 c 80.0 557.3 l 75.58 557.3 72.0 553.72 72.0 549.3 c 72.0 538.6 l 72.0 534.18 75.58 530.6 80.0 530.6 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 540.2 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 540.2 Td (4) Tj ET
+0.486 0.227 0.929 rg 64.0 511.6 m 64.00 516.6 60.0 520.60 55.0 520.6 c 50.0 520.60 46.00 516.6 46.0 511.6 c 46.00 506.6 50.0 502.60 55.0 502.6 c 60.0 502.60 64.00 506.6 64.0 511.6 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 507.6 Td (6) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 509.5 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 509.5 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 509.5 Td (at) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 121.6 509.5 Td (\(7,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 142.5 509.5 Td (8\)) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 154.0 509.5 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 165.0 509.5 Td (translated) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 216.8 509.5 Td (3) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 225.9 509.5 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 268.4 509.5 Td (right) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 293.0 509.5 Td (and) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 314.4 509.5 Td (4) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 323.6 509.5 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 366.1 509.5 Td (up.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 384.4 509.5 Td (What) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 413.3 509.5 Td (are) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 432.3 509.5 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 446.4 509.5 Td (new) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 469.7 509.5 Td (coordinates?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 492.8 Td (Moving) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 108.8 492.8 Td (right) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 132.1 492.8 Td (changes) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 174.7 492.8 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 192.2 492.8 Td (first) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 212.1 492.8 Td (coordinate:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 266.9 492.8 Td (7) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 275.7 492.8 Td (+) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 282.1 492.8 Td (3) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 290.9 492.8 Td (=) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 299.9 492.8 Td (10.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 477.1 Td (Moving) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 108.8 477.1 Td (up) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 123.4 477.1 Td (changes) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 166.0 477.1 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.5 477.1 Td (second) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 220.2 477.1 Td (coordinate:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 275.1 477.1 Td (8) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 283.9 477.1 Td (+) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 290.3 477.1 Td (4) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 299.0 477.1 Td (=) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 308.1 477.1 Td (12.) Tj ET
+0.905 0.965 0.915 rg 80.0 445.8 m 541.0 445.8 l 545.42 445.8 549.0 449.38 549.0 453.8 c 549.0 464.5 l 549.0 468.92 545.42 472.5 541.0 472.5 c 80.0 472.5 l 75.58 472.5 72.0 468.92 72.0 464.5 c 72.0 453.8 l 72.0 449.38 75.58 445.8 80.0 445.8 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 455.4 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 455.4 Td (\(10,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 152.8 455.4 Td (12\)) Tj ET
+0.486 0.227 0.929 rg 64.0 426.8 m 64.00 431.8 60.0 435.80 55.0 435.8 c 50.0 435.80 46.00 431.8 46.0 426.8 c 46.00 421.8 50.0 417.80 55.0 417.8 c 60.0 417.80 64.00 421.8 64.0 426.8 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 422.8 Td (7) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 424.7 Td (On) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 89.8 424.7 Td (a) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 98.9 424.7 Td (grid,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 124.7 424.7 Td (a) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 133.8 424.7 Td (star) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 155.3 424.7 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 166.2 424.7 Td (6) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 175.3 424.7 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 217.8 424.7 Td (along) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 248.0 424.7 Td (and) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 269.5 424.7 Td (3) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 278.6 424.7 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 321.1 424.7 Td (up) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 336.4 424.7 Td (from) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 361.5 424.7 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 379.9 424.7 Td (corner.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 417.5 424.7 Td (Write) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 446.4 424.7 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 460.4 424.7 Td (coordinates.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 408.0 Td (Coordinates) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 131.5 408.0 Td (are) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 149.6 408.0 Td (written) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.5 408.0 Td (\(along,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 223.1 408.0 Td (up\):) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 243.0 408.0 Td (across) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 276.8 408.0 Td (first,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 300.8 408.0 Td (then) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 324.1 408.0 Td (up.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 392.3 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 392.3 Td (coordinates) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 150.2 392.3 Td (are) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 168.3 392.3 Td (\(6,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 188.1 392.3 Td (3\).) Tj ET
+0.905 0.965 0.915 rg 80.0 361.0 m 541.0 361.0 l 545.42 361.0 549.0 364.58 549.0 369.0 c 549.0 379.7 l 549.0 384.12 545.42 387.7 541.0 387.7 c 80.0 387.7 l 75.58 387.7 72.0 384.12 72.0 379.7 c 72.0 369.0 l 72.0 364.58 75.58 361.0 80.0 361.0 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 370.6 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 370.6 Td (\(6,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 147.0 370.6 Td (3\)) Tj ET
+0.486 0.227 0.929 rg 64.0 342.0 m 64.00 347.0 60.0 351.00 55.0 351.0 c 50.0 351.00 46.00 347.0 46.0 342.0 c 46.00 337.0 50.0 333.00 55.0 333.0 c 60.0 333.00 64.00 337.0 64.0 342.0 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 338.0 Td (8) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 339.9 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 339.9 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 339.9 Td (has) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 130.3 339.9 Td (coordinates) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 190.7 339.9 Td (\(6,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 211.6 339.9 Td (9\).) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 226.2 339.9 Td (How) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 251.4 339.9 Td (many) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 281.5 339.9 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 324.1 339.9 Td (up) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 339.3 339.9 Td (from) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 364.5 339.9 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 382.9 339.9 Td (corner) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 417.4 339.9 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 428.3 339.9 Td (it?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 323.2 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 323.2 Td (second) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 129.8 323.2 Td (number) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 168.3 323.2 Td (in) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 179.4 323.2 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 196.9 323.2 Td (coordinates) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 254.1 323.2 Td (tells) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 275.7 323.2 Td (how) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 297.9 323.2 Td (far) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 313.0 323.2 Td (up.) Tj ET
+0.905 0.965 0.915 rg 80.0 291.9 m 541.0 291.9 l 545.42 291.9 549.0 295.48 549.0 299.9 c 549.0 310.6 l 549.0 315.02 545.42 318.6 541.0 318.6 c 80.0 318.6 l 75.58 318.6 72.0 315.02 72.0 310.6 c 72.0 299.9 l 72.0 295.48 75.58 291.9 80.0 291.9 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 301.5 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 301.5 Td (9) Tj ET
+0.486 0.227 0.929 rg 64.0 272.9 m 64.00 277.9 60.0 281.90 55.0 281.9 c 50.0 281.90 46.00 277.9 46.0 272.9 c 46.00 267.9 50.0 263.90 55.0 263.9 c 60.0 263.90 64.00 267.9 64.0 272.9 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 51.9 268.9 Td (9) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 270.8 Td (A) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 82.3 270.8 Td (point) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 109.4 270.8 Td (at) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 121.6 270.8 Td (\(3,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 142.5 270.8 Td (3\)) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 154.0 270.8 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 165.0 270.8 Td (translated) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 216.8 270.8 Td (1) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 225.9 270.8 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 268.4 270.8 Td (right) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 293.0 270.8 Td (and) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 314.4 270.8 Td (3) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 323.6 270.8 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 366.1 270.8 Td (down.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 398.7 270.8 Td (What) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 427.6 270.8 Td (are) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 446.6 270.8 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 460.6 270.8 Td (new) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 484.0 270.8 Td (coordinates?) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 254.1 Td (Moving) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 108.8 254.1 Td (right) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 132.1 254.1 Td (changes) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 174.7 254.1 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 192.2 254.1 Td (first) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 212.1 254.1 Td (coordinate:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 266.9 254.1 Td (3) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 275.7 254.1 Td (+) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 282.1 254.1 Td (1) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 290.9 254.1 Td (=) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 299.9 254.1 Td (4.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 238.4 Td (Moving) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 108.8 238.4 Td (down) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 136.8 238.4 Td (changes) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 179.4 238.4 Td (the) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 196.9 238.4 Td (second) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 233.7 238.4 Td (coordinate:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 288.5 238.4 Td (3) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 297.3 238.4 Td (-) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 306.3 238.4 Td (3) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 315.1 238.4 Td (=) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 324.1 238.4 Td (0.) Tj ET
+0.905 0.965 0.915 rg 80.0 207.1 m 541.0 207.1 l 545.42 207.1 549.0 210.68 549.0 215.1 c 549.0 225.8 l 549.0 230.22 545.42 233.8 541.0 233.8 c 80.0 233.8 l 75.58 233.8 72.0 230.22 72.0 225.8 c 72.0 215.1 l 72.0 210.68 75.58 207.1 80.0 207.1 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 216.7 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 216.7 Td (\(4,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 147.0 216.7 Td (0\)) Tj ET
+0.486 0.227 0.929 rg 64.0 188.1 m 64.00 193.1 60.0 197.10 55.0 197.1 c 50.0 197.10 46.00 193.1 46.0 188.1 c 46.00 183.1 50.0 179.10 55.0 179.1 c 60.0 179.10 64.00 183.1 64.0 188.1 c
+ f
+BT /F2 10.5 Tf 1 1 1 rg 48.8 184.1 Td (10) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 72.0 186.0 Td (On) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 89.8 186.0 Td (a) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 98.9 186.0 Td (grid,) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 124.7 186.0 Td (a) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 133.8 186.0 Td (house) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 167.0 186.0 Td (is) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 178.0 186.0 Td (5) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 187.1 186.0 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 229.6 186.0 Td (along) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 259.7 186.0 Td (and) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 281.2 186.0 Td (9) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 290.3 186.0 Td (squares) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 332.8 186.0 Td (up) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 348.1 186.0 Td (from) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 373.3 186.0 Td (the) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 391.7 186.0 Td (corner.) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 429.3 186.0 Td (Write) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 458.1 186.0 Td (its) Tj ET
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 472.2 186.0 Td (coordinates.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 169.3 Td (Coordinates) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 131.5 169.3 Td (are) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 149.6 169.3 Td (written) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 183.5 169.3 Td (\(along,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 223.1 169.3 Td (up\):) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 243.0 169.3 Td (across) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 276.8 169.3 Td (first,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 300.8 169.3 Td (then) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 324.1 169.3 Td (up.) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 72.0 153.6 Td (The) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 93.0 153.6 Td (coordinates) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 150.2 153.6 Td (are) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 168.3 153.6 Td (\(5,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 188.1 153.6 Td (9\).) Tj ET
+0.905 0.965 0.915 rg 80.0 122.3 m 541.0 122.3 l 545.42 122.3 549.0 125.88 549.0 130.3 c 549.0 141.0 l 549.0 145.42 545.42 149.0 541.0 149.0 c 80.0 149.0 l 75.58 149.0 72.0 145.42 72.0 141.0 c 72.0 130.3 l 72.0 125.88 75.58 122.3 80.0 122.3 c h
+ f
+BT /F2 10.5 Tf 0.120 0.120 0.140 rg 84.0 131.9 Td (Answer:) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 127.1 131.9 Td (\(5,) Tj ET
+BT /F1 10.5 Tf 0.120 0.120 0.140 rg 147.0 131.9 Td (9\)) Tj ET
+BT /F1 8 Tf 0.45 0.45 0.5 rg 46 28 Td (MathsGuru \225 Cambridge Primary Maths \225 Stage 6 \225 Chapter 11 Solutions) Tj ET
+0.486 0.227 0.929 rg 533.0 20.0 m 545.0 20.0 l 547.21 20.0 549.0 21.79 549.0 24.0 c 549.0 33.0 l 549.0 35.21 547.21 37.0 545.0 37.0 c 533.0 37.0 l 530.79 37.0 529.0 35.21 529.0 33.0 c 529.0 24.0 l 529.0 21.79 530.79 20.0 533.0 20.0 c h
+ f
+BT /F2 9.5 Tf 1 1 1 rg 536.2 25 Td (3) Tj ET
+
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000129 00000 n 
+0000000226 00000 n 
+0000000328 00000 n 
+0000000423 00000 n 
+0000000523 00000 n 
+0000000721 00000 n 
+0000000777 00000 n 
+0000000987 00000 n 
+0000025886 00000 n 
+0000026097 00000 n 
+0000053423 00000 n 
+0000053634 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+77938
+%%EOF
