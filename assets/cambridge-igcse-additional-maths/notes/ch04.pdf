@@ -1,0 +1,78 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3346 >>
+stream
+BT /F1 17 Tf 0.150 0.140 0.440 rg 1 0 0 1 48.0 792.0 Tm (Chapter 4 - Equations, Inequalities and Graphs) Tj ET
+0.190 0.180 0.510 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.150 0.140 0.440 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (Modulus equations, quadratic inequalities, and intersections of a line and a curve.) Tj ET
+0.190 0.180 0.510 rg 48.0 712.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 717.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.150 0.140 0.440 rg 1 0 0 1 48.0 678.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 662.5 Tm (Solve |x - 3| = 7.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 648.5 Tm (x - 3 = 7 or x - 3 = -7.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 635.0 Tm (Answer: x = -4 or x = 10) Tj ET
+0.930 0.970 0.960 rg 48.0 619.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 621.5 Tm (A: x = -4 or x = 10) Tj ET
+BT /F1 11 Tf 0.150 0.140 0.440 rg 1 0 0 1 48.0 595.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 579.5 Tm (Solve |x - 5| = 2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 565.5 Tm (x - 5 = 2 or x - 5 = -2.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 552.0 Tm (Answer: x = 3 or x = 7) Tj ET
+0.930 0.970 0.960 rg 48.0 536.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 538.5 Tm (A: x = 3 or x = 7) Tj ET
+BT /F1 11 Tf 0.150 0.140 0.440 rg 1 0 0 1 48.0 512.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 496.5 Tm (Solve |x - 8| = 11.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 482.5 Tm (x - 8 = 11 or x - 8 = -11.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 469.0 Tm (Answer: x = -3 or x = 19) Tj ET
+0.930 0.970 0.960 rg 48.0 453.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 455.5 Tm (A: x = -3 or x = 19) Tj ET
+BT /F1 11 Tf 0.150 0.140 0.440 rg 1 0 0 1 48.0 429.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 413.5 Tm (Solve |x - 4| = 9.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 399.5 Tm (x - 4 = 9 or x - 4 = -9.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 386.0 Tm (Answer: x = -5 or x = 13) Tj ET
+0.930 0.970 0.960 rg 48.0 370.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.300 0.100 rg 1 0 0 1 52.0 372.5 Tm (A: x = -5 or x = 13) Tj ET
+0.190 0.180 0.510 rg 48.0 343.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 348.0 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 316.5 Tm (- |x - a| = b splits into x - a = b and x - a = -b.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 303.0 Tm (- x^2 + bx + c < 0 holds between the roots.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 289.5 Tm (- Line-curve intersections come from equating the two y expressions.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 276.0 Tm (- Always draw the parabola's shape to read off an inequality.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 255.5 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 239.5 Tm (For > 0 the solution is OUTSIDE the roots - two separate ranges.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Cambridge IGCSE Additional Mathematics 0606 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000003623 00000 n 
+0000003769 00000 n 
+0000003826 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+3875
+%%EOF
