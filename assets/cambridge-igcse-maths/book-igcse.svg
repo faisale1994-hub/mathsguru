@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Chapter 0 - Cambridge IGCSE Mathematics 0580 illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#bg)"/>
+  <circle cx="712" cy="26" r="120" fill="#fff" opacity="0.08"/>
+  <circle cx="60" cy="300" r="130" fill="#fff" opacity="0.06"/>
+  <circle cx="468" cy="238" r="54" fill="#f59e0b" opacity="0.16"/>
+  <text x="38" y="262" font-size="104" font-weight="900" fill="#fff" opacity="0.22" font-family="Verdana, Geneva, sans-serif">0580</text>
+  <g><rect x="38" y="34" width="300" height="34" rx="17" fill="#fff" opacity="0.20"/><text x="188" y="57" font-size="15" font-weight="700" letter-spacing="2" fill="#fff" text-anchor="middle" font-family="Verdana, Geneva, sans-serif">IGCSE MATHEMATICS 0580</text></g>
+  <g transform="translate(452,18) scale(0.92)" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M44 36 V244 H316" /><path d="M84 48 C96 168 128 214 171 214 C214 214 246 168 258 48" fill="none"/><path d="M171 214 V244" stroke-dasharray="8 8" stroke-width="4"/></g>
+</svg>
