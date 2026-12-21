@@ -2,3 +2,16 @@
 /* Menu scroll fix 2026-12-18: burger + maths menus scroll within the viewport on phones */
 .mg-burger-menu{max-height:calc(100dvh - 72px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 .nav-maths-menu{max-height:calc(100dvh - 72px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+/* PDF reader full-screen + sharp-zoom fix (2026-12-21): the open panel owns the whole screen — slim one-line header, intro paragraph hidden, pager/action bars slim and pinned under the flexing viewer, viewer takes all remaining height so pages open large. */
+.pdf-panel{padding:8px;overflow:hidden}
+.pdf-panel>p:not(.pdf-dl-status){display:none}
+.pdf-reader-bar{flex:none;flex-wrap:nowrap;gap:8px;margin-bottom:6px}
+.pdf-reader-bar h3{flex:1 1 auto;min-width:0;margin:0;font-size:1rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pdf-reader-bar .btn{flex:none;margin-top:0;padding:6px 10px;font-size:.88rem;white-space:nowrap}
+.pdf-viewer{flex:1 1 auto;min-height:0;padding:8px;gap:10px;border-radius:10px}
+.pdf-pager{flex:none;margin-top:8px;gap:8px}
+.pdf-pager .btn{padding:6px 10px;font-size:.88rem}
+.pdf-pager .pdf-goto input{width:58px;padding:6px 7px}
+.pdf-panel-actions{flex:none;margin-top:8px;gap:8px}
+.pdf-panel-actions .btn{padding:6px 10px;font-size:.88rem}
+.pdf-panel .pdf-dl-status{flex:none;margin:4px 0 0}
