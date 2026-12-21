@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3856 >>
+stream
+BT /F1 17 Tf 0.320 0.050 0.050 rg 1 0 0 1 48.0 792.0 Tm (Chapter 2 - Functions) Tj ET
+0.420 0.080 0.080 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.320 0.050 0.050 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in functions: notation, composition and inverses; graphs of) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (functions: gradients, intercepts and curves. Work through the examples slowly, then test) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (yourself with the chapter MCQ game.) Tj ET
+0.420 0.080 0.080 rg 48.0 685.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 690.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.320 0.050 0.050 rg 1 0 0 1 48.0 651.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 635.5 Tm (f\(x\) = 2x + 1. Find f\(9\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (Substitute x = 9: f\(9\) = 2 x 9 + 1.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (= 19.) Tj ET
+0.930 0.950 0.970 rg 48.0 592.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 594.5 Tm (A: 19) Tj ET
+BT /F1 11 Tf 0.320 0.050 0.050 rg 1 0 0 1 48.0 568.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.5 Tm (Find the gradient of the line through \(3, 2\) and \(6, 17\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (Gradient = \(17 - 2\) / \(6 - 3\) = 15 / 3.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (= 5.) Tj ET
+0.930 0.950 0.970 rg 48.0 509.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 511.5 Tm (A: 5) Tj ET
+BT /F1 11 Tf 0.320 0.050 0.050 rg 1 0 0 1 48.0 485.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 469.5 Tm (f\(x\) = 4x + 7. Find f\(5\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 455.5 Tm (Substitute x = 5: f\(5\) = 4 x 5 + 7.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 442.0 Tm (= 27.) Tj ET
+0.930 0.950 0.970 rg 48.0 426.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 428.5 Tm (A: 27) Tj ET
+BT /F1 11 Tf 0.320 0.050 0.050 rg 1 0 0 1 48.0 402.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 386.5 Tm (Find the gradient of the line through \(1, 0\) and \(7, 24\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 372.5 Tm (Gradient = \(24 - 0\) / \(7 - 1\) = 24 / 6.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 359.0 Tm (= 4.) Tj ET
+0.930 0.950 0.970 rg 48.0 343.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 345.5 Tm (A: 4) Tj ET
+0.420 0.080 0.080 rg 48.0 316.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 321.0 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 289.5 Tm (- f\(a\) means substitute x = a into the rule for f.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 276.0 Tm (- fg\(x\) means apply g first, then f: fg\(x\) = f\(g\(x\)\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.5 Tm (- The inverse f^-1 undoes f: swap x and y, then rearrange.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 249.0 Tm (- For y = mx + c, m is the gradient and c is the y-intercept.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.5 Tm (- Gradient = \(change in y\) / \(change in x\).) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 222.0 Tm (- Parallel lines have equal gradients; perpendicular gradients multiply to -1.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 201.5 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 185.5 Tm (fg\(x\) is NOT f\(x\) times g\(x\).) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - Comprehensive Mathematics Class XII \(Laxmi\) | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004133 00000 n 
+0000004279 00000 n 
+0000004336 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4385
+%%EOF
