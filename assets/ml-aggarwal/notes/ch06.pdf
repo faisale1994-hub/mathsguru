@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+4 0 obj
+<< /Length 3901 >>
+stream
+BT /F1 17 Tf 0.030 0.180 0.230 rg 1 0 0 1 48.0 792.0 Tm (Chapter 6 - Factorisation) Tj ET
+0.040 0.240 0.300 rg 48.0 780.0 499.0 2.2 re f
+BT /F1 10 Tf 0.030 0.180 0.230 rg 1 0 0 1 48.0 751.0 Tm (IN THIS CHAPTER) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 736.0 Tm (This chapter builds your skills in expanding brackets and factorising expressions;) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 722.5 Tm (quadratic equations: factorising, the formula and graphs. Work through the examples slowly,) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 709.0 Tm (then test yourself with the chapter MCQ game.) Tj ET
+0.040 0.240 0.300 rg 48.0 685.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 690.0 Tm (WORKED EXAMPLES) Tj ET
+BT /F1 11 Tf 0.030 0.180 0.230 rg 1 0 0 1 48.0 651.5 Tm (EXAMPLE 1) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 635.5 Tm (Expand 7\(x + 2\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 621.5 Tm (Multiply both terms by 7.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 608.0 Tm (7\(x + 2\) = 7x + 14.) Tj ET
+0.930 0.950 0.970 rg 48.0 592.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 594.5 Tm (A: 7x + 14) Tj ET
+BT /F1 11 Tf 0.030 0.180 0.230 rg 1 0 0 1 48.0 568.5 Tm (EXAMPLE 2) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 552.5 Tm (Solve x^2 - 17x + 72 = 0. Give the larger root.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 538.5 Tm (Factorise: \(x - 9\)\(x - 8\) = 0.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 525.0 Tm (So x = 9 or x = 8; the larger root is 9.) Tj ET
+0.930 0.950 0.970 rg 48.0 509.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 511.5 Tm (A: 9) Tj ET
+BT /F1 11 Tf 0.030 0.180 0.230 rg 1 0 0 1 48.0 485.5 Tm (EXAMPLE 3) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 469.5 Tm (Expand 6\(x + 2\).) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 455.5 Tm (Multiply both terms by 6.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 442.0 Tm (6\(x + 2\) = 6x + 12.) Tj ET
+0.930 0.950 0.970 rg 48.0 426.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 428.5 Tm (A: 6x + 12) Tj ET
+BT /F1 11 Tf 0.030 0.180 0.230 rg 1 0 0 1 48.0 402.5 Tm (EXAMPLE 4) Tj ET
+BT /F1 11 Tf 0.080 0.080 0.200 rg 1 0 0 1 48.0 386.5 Tm (Solve x^2 - 6x + 9 = 0. Give the larger root.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 372.5 Tm (Factorise: \(x - 3\)\(x - 3\) = 0.) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 359.0 Tm (So x = 3 or x = 3; the larger root is 3.) Tj ET
+0.930 0.950 0.970 rg 48.0 343.0 499.0 15.0 re f
+BT /F1 11 Tf 0.050 0.200 0.300 rg 1 0 0 1 52.0 345.5 Tm (A: 3) Tj ET
+0.040 0.240 0.300 rg 48.0 316.5 499.0 19.0 re f
+BT /F1 10 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.0 321.0 Tm (KEY POINTS) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 289.5 Tm (- Multiply every term inside the bracket by the term outside.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 276.0 Tm (- Factorising is the reverse: take out the highest common factor.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 262.5 Tm (- \(x + a\)\(x + b\) = x^2 + \(a+b\)x + ab.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 249.0 Tm (- Factorise into two brackets whose product gives the constant term.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 235.5 Tm (- Each bracket equal to zero gives one solution.) Tj ET
+BT /F2 10 Tf 0.100 0.100 0.100 rg 1 0 0 1 52.0 222.0 Tm (- The quadratic formula works for every quadratic equation.) Tj ET
+BT /F1 10 Tf 0.750 0.200 0.100 rg 1 0 0 1 48.0 201.5 Tm (WATCH OUT) Tj ET
+BT /F2 10 Tf 0.150 0.150 0.150 rg 1 0 0 1 48.0 185.5 Tm (A term outside the bracket multiplies EVERY term inside it.) Tj ET
+BT /F3 8 Tf 0.4 0.4 0.4 rg 1 0 0 1 48 30 Tm (MathsGuru - ML Aggarwal Understanding ICSE Mathematics Class 10 | Muhammad Faisal Ejaz \(Maths\)  |  Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000080 00000 n 
+0000000152 00000 n 
+0000000225 00000 n 
+0000004178 00000 n 
+0000004324 00000 n 
+0000004381 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4430
+%%EOF
