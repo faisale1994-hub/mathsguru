@@ -13,6 +13,49 @@
 
       function unitCount(u) { var n = 0; u.exercises.forEach(function (e) { n += e.qs.length; }); return n; }
 
+      /* Render {{frac:numerator:denominator}} markup (used throughout the
+         MCQ banks) as a stacked fraction via the site .frac style.
+         Handles fractions nested inside a numerator/denominator.
+         All other text is inserted as plain text nodes. */
+      function appendMath(el, text) {
+        text = String(text);
+        var marker = "{{frac:";
+        var i = 0;
+        while (i < text.length) {
+          var start = text.indexOf(marker, i);
+          if (start === -1) {
+            el.appendChild(document.createTextNode(text.slice(i)));
+            return;
+          }
+          if (start > i) el.appendChild(document.createTextNode(text.slice(i, start)));
+          /* find the matching }} for this {{frac:, counting nested ones */
+          var depth = 1, j = start + marker.length, colon = -1;
+          while (j < text.length && depth > 0) {
+            if (text.substr(j, marker.length) === marker) { depth++; j += marker.length; }
+            else if (text.substr(j, 2) === "}}") { depth--; if (depth > 0) j += 2; }
+            else {
+              if (depth === 1 && colon === -1 && text[j] === ":") colon = j;
+              j++;
+            }
+          }
+          if (depth !== 0 || colon === -1) {
+            /* malformed markup: show it as-is rather than dropping text */
+            el.appendChild(document.createTextNode(text.slice(start)));
+            return;
+          }
+          var frac = document.createElement("span");
+          frac.className = "frac";
+          var num = document.createElement("span");
+          appendMath(num, text.slice(start + marker.length, colon));
+          var den = document.createElement("span");
+          appendMath(den, text.slice(colon + 1, j));
+          frac.appendChild(num);
+          frac.appendChild(den);
+          el.appendChild(frac);
+          i = j + 2;
+        }
+      }
+
       /* unit accordion with exercise chips */
       var unitsHost = $("mcqUnits");
       MCQ_BOOK.forEach(function (u, ui) {
@@ -138,7 +181,7 @@
           var qno = document.createElement("span");
           qno.className = "qno"; qno.textContent = "Q" + (curIdx + 1) + ".";
           qt.appendChild(qno);
-          qt.appendChild(document.createTextNode(item.q));
+          appendMath(qt, item.q);
           if (entry.label) {
             var tag = document.createElement("span");
             tag.className = "extag"; tag.textContent = entry.label;
@@ -156,7 +199,7 @@
             var letter = document.createElement("span");
             letter.className = "letter"; letter.textContent = LETTERS[oi];
             b.appendChild(letter);
-            b.appendChild(document.createTextNode(optText));
+            appendMath(b, optText);
             if (cur.mode === "key") {
               b.disabled = true;
               if (oi === item.a) b.classList.add("correct");
@@ -175,14 +218,14 @@
           });
           box.appendChild(opts);
           if (cur.mode === "key") {
-            verdict.textContent = "Correct answer: " + LETTERS[item.a] + " — " + item.o[item.a];
+            verdict.textContent = ""; verdict.appendChild(document.createTextNode("Correct answer: " + LETTERS[item.a] + " — ")); appendMath(verdict, item.o[item.a]);
             verdict.className = "mcq-verdict show good";
           } else if (myPick !== -1) {
             if (myPick === item.a) {
               verdict.textContent = "\u2713 Correct — the answer is " + LETTERS[item.a] + ".";
               verdict.className = "mcq-verdict show good";
             } else {
-              verdict.textContent = "\u2717 Not quite — the correct answer is " + LETTERS[item.a] + ": " + item.o[item.a];
+              verdict.textContent = ""; verdict.appendChild(document.createTextNode("\u2717 Not quite — the correct answer is " + LETTERS[item.a] + ": ")); appendMath(verdict, item.o[item.a]);
               verdict.className = "mcq-verdict show bad";
             }
           }
