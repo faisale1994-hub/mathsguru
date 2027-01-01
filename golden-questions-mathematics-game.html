@@ -98,6 +98,17 @@
   .err{background:var(--badbg);color:var(--bad);border-radius:14px;padding:14px;font-weight:800;text-align:center}
   footer{position:relative;z-index:2;text-align:center;color:#8b7bb5;font-weight:700;font-size:13px;padding:0 12px 18px}
 </style>
+<style id="golden-game-mobile-fix">
+@media (max-width:640px){
+ .wrap{padding:12px 12px 30px}
+ .chgrid{grid-template-columns:1fr!important}
+ .chbtn,.bookbtn,.opt{width:100%!important;box-sizing:border-box}
+ .bookrow{flex-direction:column}
+ .back{width:100%;text-align:center;box-sizing:border-box;margin-left:0}
+ .btnrow{flex-direction:column}
+ .btnrow button{width:100%}
+}
+</style>
 </head>
 <body>
 <div id="watermark" aria-hidden="true"></div>
@@ -109,7 +120,7 @@
 
 <div class="wrap">
   <!-- PICKER -->
-  <section class="screen" id="screen-pick">
+  <section class="screen active" id="screen-pick">
     <h1 class="title">Choose your book &amp; chapter</h1>
     <p class="sub">20+ questions per chapter · ⏱ 20 seconds each · ❤ 3 lives · 🔥 streaks earn bonus points</p>
     <div class="bookrow" id="bookRow"></div>
@@ -181,7 +192,7 @@
 </div>
 <footer>MathsGuru · Golden Questions on Mathematics by Misbah Khalid — chapter-wise MCQ practice, original questions written for the book's own contents</footer>
 
-<script src="assets/golden-questions-games/bank-goldenquestions.js"></script>
+<script src="assets/golden-questions-games/bank-goldenquestions.js?v=3"></script>
 <script>
 "use strict";
 /* Chapter topic icons — the same small icons as the chapter cards on
@@ -373,6 +384,7 @@ $("btnChapters").onclick = () => { setWatermark(null); renderPicker(curBook); };
 const backParam = QS.get("back");
 if (backParam) $("backLink").href = backParam;
 
+try{
 const bookParam = (QS.get("book") || "").toLowerCase();
 const chParam = parseInt(QS.get("ch"), 10);
 if (BANKS[bookParam] && chParam >= 1 && BANKS[bookParam].chapters.some(c => c.n === chParam)){
@@ -381,6 +393,11 @@ if (BANKS[bookParam] && chParam >= 1 && BANKS[bookParam].chapters.some(c => c.n 
   renderPicker(bookParam);
 } else {
   renderPicker("goldenquestions");
+}
+}catch(err){
+  document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));
+  document.getElementById("screen-pick").classList.add("active");
+  document.getElementById("pickErr").innerHTML='<div class="err">Game could not start. <a href="golden-questions-mathematics-game.html?v=3&book=goldenquestions">Tap here to reload the game</a></div>';
 }
 </script>
 </body>
