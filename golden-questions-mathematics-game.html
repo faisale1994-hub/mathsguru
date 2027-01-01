@@ -258,7 +258,7 @@ function startGame(book, n){
   const ch = data.chapters.find(c => c.n === n);
   if (!ch) { renderPicker(book); return; }
   curBook = book; curCh = ch;
-  questions = shuffle(ch.mcqs);
+  questions = shuffle(ch.mcqs || ch.questions || []);
   qi = 0; score = 0; streak = 0; bestStreak = 0; lives = 3; correctCount = 0;
   $("gmIco").innerHTML = iconFor(book, n);
   $("gmTitle").textContent = BANKS[book].title + " · " + ch.title;
